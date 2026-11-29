@@ -1,0 +1,15 @@
+flowchart LR
+    A["1. Red local\nServidor invisible e IP 'impostora' (impresora)"] --> B["2. Consola iLO\nAcceso remoto fuera de banda"]
+    B --> C["3. Almacenamiento\nControlador RAID y ajuste AHCI"]
+    C --> D["4. Ubuntu Server\nInstalacion limpia y despliegue IA"]
+    D --> E["5. Apagon 20 nov\nFluctuacion electrica y fallo Docker"]
+    E --> F["6. Recuperacion\nIntegridad containerd, Ollama y Open WebUI intactos"]
+    F --> G["7. Protocolo 22 nov\nRunbook de recuperacion ante incidentes"]
+    G --> H["8. Mantenimiento 29 nov\nApagado: bateria firmware y DMAR por verificar"]
+
+    classDef adlDark fill:#102A43,stroke:#102A43,color:#FFFFFF
+    classDef adlTeal fill:#087F8C,stroke:#06636D,color:#FFFFFF
+    classDef adlGold fill:#FFF9EB,stroke:#F4B942,color:#102A43
+    class A,B,C,D adlDark
+    class E,F,G adlTeal
+    class H adlGold

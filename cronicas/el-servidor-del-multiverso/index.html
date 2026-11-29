@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102A43">
+  <title>¿En qué multiverso está conectado ese bendito servidor? | Crónicas ADL</title>
+  <meta name="description" content="Crónica de un profesor necio, un HP ProLiant desmemoriado y las aventuras de construir inteligencia artificial en Santa Marta.">
+  <link rel="canonical" href="https://ljarias.github.io/cronicas/el-servidor-del-multiverso/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Crónicas ADL — Arias Data Lab">
+  <meta property="og:title" content="¿En qué multiverso está conectado ese bendito servidor?">
+  <meta property="og:description" content="Crónica de un profesor necio, un HP ProLiant desmemoriado y las aventuras de construir inteligencia artificial en Santa Marta.">
+  <meta property="og:url" content="https://ljarias.github.io/cronicas/el-servidor-del-multiverso/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="¿En qué multiverso está conectado ese bendito servidor?">
+  <meta name="twitter:description" content="Crónica de un profesor necio, un HP ProLiant desmemoriado y las aventuras de construir inteligencia artificial en Santa Marta.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../banco-problemas-caribe/assets/favicon-32.png">
+  <link rel="stylesheet" href="../../assets/brand/adl-tokens.css">
+  <link rel="stylesheet" href="../cronicas.css">
+</head>
+<body>
+<div class="reading-progress" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-reading-progress>
+  <div class="reading-progress__fill" data-reading-progress-fill></div>
+</div>
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+<header class="c-header">
+  <div class="c-container c-header__inner">
+    <a class="c-brand" href="../../cronicas/" aria-label="Crónicas ADL — Portada de la revista digital">
+      <span class="c-brand__mark">
+        <img src="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" alt="" width="34" height="34">
+      </span>
+      <span class="c-brand__text">
+        <span class="c-brand__title">Crónicas ADL</span>
+        <span class="c-brand__sub">Arias Data Lab · Historias detrás de la innovación</span>
+      </span>
+    </a>
+    <nav class="c-nav" aria-label="Navegación de Crónicas ADL">
+      <a class="c-nav__link" href="../../">Portal ADL</a>
+      <a class="c-nav__link" href="../../cronicas/">Edición 01</a>
+      <a class="c-nav__link" href="../../cronicas/el-servidor-del-multiverso/" aria-current="page">Crónica 001</a>
+      <a class="c-nav__link" href="../../cronicas/de-donde-salio-confortlab/">Crónica 002</a>
+      <button type="button" class="c-theme-btn" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo oscuro">
+        <span aria-hidden="true">◐</span>
+        <span data-theme-label>Modo oscuro</span>
+      </button>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <div class="c-container">
+    <nav class="c-breadcrumb" aria-label="Ruta de navegación">
+      <ol>
+        <li><a href="../../">Inicio</a></li>
+        <li><a href="../">Crónicas ADL</a></li>
+        <li aria-current="page">Crónica 001</li>
+      </ol>
+    </nav>
+
+    <header class="c-story-cover ">
+      <div class="c-story-cover__grid">
+        <div>
+          <p class="c-eyebrow">Crónica 001 · Crónicas ADL | Historias detrás de la innovación</p>
+          <h1>¿En qué multiverso está conectado ese bendito servidor?</h1>
+          <p class="c-story-cover__deck">Crónica de un profesor necio, un HP ProLiant desmemoriado y las aventuras de construir inteligencia artificial en Santa Marta.</p>
+          <div class="c-story-cover__meta">
+            <span class="c-story-cover__badge" data-reading-time>7 min de lectura (1497 palabras)</span>
+            <span>Por Leonardo Arias-Alemán</span>
+            <span>Santa Marta, Colombia · Noviembre 2026</span>
+          </div>
+        </div>
+        <div class="c-story-cover__monogram" aria-hidden="true">
+          <img src="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" alt="" width="54" height="54">
+          <span>Edición 01</span>
+        </div>
+      </div>
+      <p class="c-story-cover__art-note">Portada tipográfica · Crónicas ADL. Ilustración editorial de identidad; fotografías del mantenimiento físico del equipo pendientes de registro tras el reemplazo de batería.</p>
+    </header>
+
+    <div class="c-share-bar" role="region" aria-label="Herramientas para compartir">
+      <span class="c-share-bar__info">Enlace permanente listo para compartir</span>
+      <div class="c-share-bar__actions">
+        <a class="c-btn c-btn--accent" data-share-whatsapp href="https://wa.me/?text=https://ljarias.github.io/cronicas/el-servidor-del-multiverso/" target="_blank" rel="noopener noreferrer">Compartir por WhatsApp ↗</a>
+        <button type="button" class="c-btn c-btn--outline" data-copy-link>Copiar enlace</button>
+        <span class="c-copy-feedback" data-copy-feedback aria-live="polite"></span>
+      </div>
+    </div>
+
+    <details class="c-toc-mobile">
+      <summary>Índice de lectura de esta crónica</summary>
+      <nav aria-label="Índice móvil de la crónica">
+        <ul class="c-toc-list">
+          <li><a href="#la-ingenuidad-de-creer-que-todo-seria-facil">La ingenuidad de creer que todo sería fácil</a></li>
+          <li><a href="#dia-uno-y-esta-vaina-por-que-no-aparece-en-la-red">Día uno: ¿y esta vaina por qué no aparece en la red?</a></li>
+          <li><a href="#la-impostora">La impostora</a></li>
+          <li><a href="#dia-dos-encontramos-a-ant-man">Día dos: encontramos a Ant-Man</a></li>
+          <li><a href="#eche-y-el-disco-duro">Eche… ¿y el disco duro?</a></li>
+          <li><a href="#santa-marta-entra-en-escena">Santa Marta entra en escena</a></li>
+          <li><a href="#los-fantasmas-del-hp">Los fantasmas del HP</a></li>
+          <li><a href="#una-pila-que-estaba-dando-sus-ultimos-suspiros">Una pila que estaba dando sus últimos suspiros</a></li>
+          <li><a href="#el-apagon-que-nos-enseno-ingenieria">El apagón que nos enseñó ingeniería</a></li>
+          <li><a href="#cuando-las-desgracias-se-convierten-en-procedimientos">Cuando las desgracias se convierten en procedimientos</a></li>
+          <li><a href="#y-donde-esta-hoy-el-condenado-servidor">¿Y dónde está hoy el condenado servidor?</a></li>
+          <li><a href="#cronologia">Cronología y esquema técnico</a></li>
+        </ul>
+      </nav>
+    </details>
+
+    <div class="c-article-layout">
+      <aside class="c-toc-sidebar" aria-label="Índice de lectura">
+        <p class="c-toc-sidebar__title">En esta crónica</p>
+        <nav aria-label="Secciones de la crónica">
+          <ul class="c-toc-list">
+          <li><a href="#la-ingenuidad-de-creer-que-todo-seria-facil">La ingenuidad de creer que todo sería fácil</a></li>
+          <li><a href="#dia-uno-y-esta-vaina-por-que-no-aparece-en-la-red">Día uno: ¿y esta vaina por qué no aparece en la red?</a></li>
+          <li><a href="#la-impostora">La impostora</a></li>
+          <li><a href="#dia-dos-encontramos-a-ant-man">Día dos: encontramos a Ant-Man</a></li>
+          <li><a href="#eche-y-el-disco-duro">Eche… ¿y el disco duro?</a></li>
+          <li><a href="#santa-marta-entra-en-escena">Santa Marta entra en escena</a></li>
+          <li><a href="#los-fantasmas-del-hp">Los fantasmas del HP</a></li>
+          <li><a href="#una-pila-que-estaba-dando-sus-ultimos-suspiros">Una pila que estaba dando sus últimos suspiros</a></li>
+          <li><a href="#el-apagon-que-nos-enseno-ingenieria">El apagón que nos enseñó ingeniería</a></li>
+          <li><a href="#cuando-las-desgracias-se-convierten-en-procedimientos">Cuando las desgracias se convierten en procedimientos</a></li>
+          <li><a href="#y-donde-esta-hoy-el-condenado-servidor">¿Y dónde está hoy el condenado servidor?</a></li>
+          <li><a href="#cronologia">Cronología y esquema técnico</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div>
+        <article class="c-prose" data-reading-body>
+          <div class="c-prose__inner">
+            <p class="c-prose__kicker">Crónicas ADL | Historias detrás de la innovación</p>
+        <h2 id="la-ingenuidad-de-creer-que-todo-seria-facil">La ingenuidad de creer que todo sería fácil</h2>
+        <p>Todo comenzó con una decisión aparentemente sensata.</p>
+        <p>Me llevaría el servidor del colegio a casa para configurarlo con tranquilidad, instalar nuestra plataforma de inteligencia artificial, realizar algunas pruebas y regresar con todo funcionando.</p>
+        <p>El protagonista era un HP ProLiant ML310e Gen8 v2, un servidor veterano al que habíamos decidido darle una segunda oportunidad.</p>
+        <p>Teníamos un modelo de inteligencia artificial, una arquitectura de software, bibliotecas de conocimiento, aplicaciones, documentación y un paquete de instalación de casi diez gigabytes preparado para la migración.</p>
+        <p>Hasta habíamos realizado cuarenta pruebas satisfactorias en nuestro laboratorio Windows.</p>
+        <p>¿Qué podía salir mal?</p>
+        <p>Pues prácticamente todo.</p>
+        <h2 id="dia-uno-y-esta-vaina-por-que-no-aparece-en-la-red">Día uno: ¿y esta vaina por qué no aparece en la red?</h2>
+        <p>Conecté el servidor, lo encendí y me dispuse a buscarlo desde mi computador.</p>
+        <p>Nada.</p>
+        <p>Volví a buscarlo.</p>
+        <p>Nada.</p>
+        <p>«Eche, ¿pero esta vaina por qué no aparece?».</p>
+        <p>Comenzó entonces una de esas investigaciones informáticas en las que uno va descartando hipótesis mientras pierde progresivamente la paciencia.</p>
+        <p>¿Será el cable?</p>
+        <p>¿Será el puerto?</p>
+        <p>¿Será el router?</p>
+        <p>¿Será la configuración de Ubuntu?</p>
+        <p>¿Será que el computador está conectado por Wi-Fi y el servidor por cable?</p>
+        <p>Cambiamos conexiones, revisamos configuraciones, exploramos la red y probamos diferentes posibilidades.</p>
+        <p>Hasta decidimos abandonar el router y conectar el servidor directamente al módem.</p>
+        <p>Tampoco.</p>
+        <p>A esas alturas, tenía la impresión de que el HP estaba conectado a una red perfectamente funcional.</p>
+        <p>El pequeño inconveniente era que esa red parecía pertenecer a otro universo.</p>
+        <h2 id="la-impostora">La impostora</h2>
+        <p>En algún momento encontramos una dirección IP que coincidía con los antecedentes de configuración del servidor.</p>
+        <p>¡Por fin!</p>
+        <p>Procedimos a identificar el dispositivo.</p>
+        <p>Era una impresora HP.</p>
+        <p>Ni siquiera habíamos conseguido encontrar al servidor y ya teníamos un caso de suplantación de identidad tecnológica.</p>
+        <p>Desconectamos la impresora, desapareció aquella dirección y volvimos prácticamente al punto de partida.</p>
+        <p>El servidor seguía encendido, sus ventiladores funcionaban y sus luces indicaban que algo estaba ocurriendo en su interior.</p>
+        <p>Pero para nosotros continuaba siendo una máquina fantasma.</p>
+        <h2 id="dia-dos-encontramos-a-ant-man">Día dos: encontramos a Ant-Man</h2>
+        <p>Fue entonces cuando comenzamos a explorar una tecnología de administración remota incorporada en estos servidores: iLO, <em>Integrated Lights-Out</em>.</p>
+        <p>En términos sencillos, una especie de computador dentro del computador que permite administrar el servidor independientemente de su sistema operativo.</p>
+        <p>Recuperar el acceso a su consola nos permitió, finalmente, observar qué estaba ocurriendo. También actualizamos aquel componente durante la recuperación.</p>
+        <p>¡El condenado estaba vivo!</p>
+        <p>Habíamos dedicado tantas horas a localizarlo que encontrar a Ant-Man en el mundo cuántico comenzaba a parecerme una tarea relativamente sencilla.</p>
+        <p>Por fin podíamos ver lo que sucedía durante el arranque.</p>
+        <p>Y entonces apareció el siguiente problema.</p>
+        <h2 id="eche-y-el-disco-duro">Eche… ¿y el disco duro?</h2>
+        <p>El servidor no encontraba una unidad desde la cual iniciar el sistema operativo.</p>
+        <p>¿Cómo así?</p>
+        <p>Si funcionaba perfectamente cuando lo apagué en el colegio.</p>
+        <p>¿Lo habría golpeado durante el traslado?</p>
+        <p>¿Se habría soltado algún cable?</p>
+        <p>¿Se había dañado el disco?</p>
+        <p>Después de revisar la configuración del almacenamiento y el controlador RAID, comenzamos a comprender que el problema no necesariamente era la desaparición física del disco.</p>
+        <p>El servidor tenía dificultades para reconocerlo correctamente.</p>
+        <p>Finalmente, modificamos la configuración de almacenamiento y conseguimos realizar una instalación limpia de Ubuntu Server.</p>
+        <p>Y así, después de casi tres días de aventuras, pudimos comenzar a hacer aquello para lo cual había traído el servidor a casa.</p>
+        <p>Configurar la inteligencia artificial.</p>
+        <p>Tres días para llegar al punto donde ingenuamente había pensado comenzar la primera tarde.</p>
+        <h2 id="santa-marta-entra-en-escena">Santa Marta entra en escena</h2>
+        <p>Cuando uno desarrolla tecnología en Santa Marta, existe una variable adicional que no suele aparecer en los manuales de ingeniería de software.</p>
+        <p>La energía eléctrica.</p>
+        <p>Aquí uno no solamente se pregunta si el código funciona.</p>
+        <p>También se pregunta si habrá luz cuando termine de ejecutarse.</p>
+        <p>Y cuando ya comenzábamos a recuperar cierta estabilidad, llegaron las fluctuaciones eléctricas y los apagones.</p>
+        <p>El servidor volvió a darnos problemas.</p>
+        <p>En diferentes momentos regresaron las dificultades de conectividad y reconocimiento del almacenamiento.</p>
+        <p>Decidimos reservarle una dirección IP en el módem para evitar que, cada vez que reiniciara, tuviéramos que emprender una nueva expedición por el universo de las redes informáticas.</p>
+        <p>Aquella máquina empezaba a necesitar más cuidados que una mascota recién operada.</p>
+        <h2 id="los-fantasmas-del-hp">Los fantasmas del HP</h2>
+        <p>Entonces comenzaron a aparecer unos mensajes particularmente inquietantes durante el arranque.</p>
+        <p>DMAR.</p>
+        <p>Errores relacionados con la gestión del acceso directo a memoria.</p>
+        <p>De esos mensajes que uno lee, vuelve a leer, consulta documentación técnica y termina mirando el equipo con la misma desconfianza con la que alguien observa una habitación cuando escucha un ruido extraño en una casa aparentemente vacía.</p>
+        <p>Los mensajes no impedían necesariamente que Ubuntu funcionara, pero eran otra señal de que había aspectos del hardware y su configuración que debíamos investigar.</p>
+        <p>Y mientras tanto, el problema del almacenamiento seguía haciendo apariciones intermitentes.</p>
+        <p>Esto ya no parecía una casualidad.</p>
+        <h2 id="una-pila-que-estaba-dando-sus-ultimos-suspiros">Una pila que estaba dando sus últimos suspiros</h2>
+        <p>Entre las posibles causas apareció un componente diminuto, económico y aparentemente insignificante.</p>
+        <p>La batería que ayuda a conservar la configuración del firmware del servidor.</p>
+        <p>Nuestra principal sospecha era que sus últimos suspiros estaban provocando pérdidas de configuración cuando el equipo permanecía sin alimentación eléctrica.</p>
+        <p>En otras palabras, el veterano HP parecía estar sufriendo episodios de amnesia tecnológica.</p>
+        <p>Se apagaba y, al despertar, aparentemente olvidaba cómo debía reconocer su almacenamiento.</p>
+        <p>Imagínese la ironía.</p>
+        <p>Estábamos intentando construir un sistema de inteligencia artificial capaz de consultar bibliotecas de conocimiento, recuperar información y ayudar a los estudiantes a aprender.</p>
+        <p>Y el aparato encargado de alojarlo parecía tener dificultades para recordar dónde estaban sus propios discos.</p>
+        <p>La sustitución de aquella batería quedó identificada como una intervención necesaria antes de continuar utilizando el servidor.</p>
+        <p>Todavía debemos realizarla y comprobar si efectivamente resuelve la recurrencia del problema.</p>
+        <h2 id="el-apagon-que-nos-enseno-ingenieria">El apagón que nos enseñó ingeniería</h2>
+        <p>El 20 de noviembre ocurrió otro episodio que terminaría cambiando nuestra manera de entender el proyecto.</p>
+        <p>Una fluctuación de voltaje seguida de un corte eléctrico dejó varios componentes de nuestra plataforma fuera de servicio.</p>
+        <p>Ubuntu logró volver a iniciar, pero parte de nuestro ecosistema de inteligencia artificial no.</p>
+        <p>Docker presentaba errores.</p>
+        <p>Los contenedores no arrancaban correctamente.</p>
+        <p>El portal estudiantil había dejado de funcionar.</p>
+        <p>Y nuestras pendejaditas digitales, todas ellas delicadamente sincronizadas, habían decidido declararse en huelga.</p>
+        <p>Lo primero que debíamos evitar era hacer lo que resulta tremendamente tentador cuando algo deja de funcionar:</p>
+        <p>Borrar todo y comenzar nuevamente.</p>
+        <p>Porque allí estaban nuestros modelos, documentos, colecciones de conocimiento, configuraciones y semanas de trabajo.</p>
+        <p>Comenzamos a revisar la integridad de los componentes y encontramos que uno de los ejecutables responsables del funcionamiento de los contenedores no coincidía con la información de verificación de su paquete original.</p>
+        <p>Reinstalamos exactamente la misma versión del componente afectado.</p>
+        <p>Sin eliminar las bibliotecas.</p>
+        <p>Sin descargar nuevamente todos los modelos.</p>
+        <p>Sin reconstruir innecesariamente toda la plataforma.</p>
+        <p>Recuperamos Ollama y Open WebUI conservando sus datos originales.</p>
+        <p>El portal estudiantil todavía necesitó una investigación adicional, porque recuperar una parte del sistema no significaba que las demás estuvieran funcionando correctamente.</p>
+        <p>Y precisamente allí comprendimos algo fundamental.</p>
+        <p>No bastaba con construir una inteligencia artificial que funcionara.</p>
+        <p>Teníamos que construir una inteligencia artificial que pudiéramos recuperar cuando dejara de funcionar.</p>
+        <blockquote class="c-pullquote"><p>«No bastaba con construir una inteligencia artificial que funcionara. Teníamos que construir una inteligencia artificial que pudiéramos recuperar cuando dejara de funcionar.»</p><footer>Lección central · Crónica 001</footer></blockquote>
+        <h2 id="cuando-las-desgracias-se-convierten-en-procedimientos">Cuando las desgracias se convierten en procedimientos</h2>
+        <p>De aquella experiencia nació un protocolo de recuperación ante incidentes.</p>
+        <p>Documentamos qué revisar primero, cómo identificar un componente dañado, en qué orden recuperar los servicios, cómo verificar las bibliotecas, qué información preservar y qué pruebas realizar antes de considerar recuperado el sistema.</p>
+        <p>Aprendimos que no debemos confundir un servicio encendido con un servicio funcional.</p>
+        <p>Que una pantalla que abre correctamente no garantiza que una inteligencia artificial esté recuperando bien la información.</p>
+        <p>Que reiniciar veinte veces un componente no constituye una metodología de diagnóstico.</p>
+        <p>Y que las copias de respaldo solamente adquieren verdadero valor cuando sabemos cómo utilizarlas.</p>
+        <p>Aquellos días de frustración terminaron convirtiéndose en una experiencia de ingeniería mucho más profunda de lo que habíamos previsto.</p>
+        <blockquote class="c-pullquote"><p>«Reiniciar veinte veces un componente no constituye una metodología de diagnóstico.»</p><footer>Criterio de ingeniería · Arias Data Lab</footer></blockquote>
+        <h2 id="y-donde-esta-hoy-el-condenado-servidor">¿Y dónde está hoy el condenado servidor?</h2>
+        <p>Al 29 de noviembre de 2026, apagado.</p>
+        <p>Esperando el cambio de su batería y su posterior traslado al colegio.</p>
+        <p>Mientras tanto, seguimos desarrollando, investigando y experimentando desde nuestro laboratorio de trabajo.</p>
+        <p>Incluso la preparación de la demostración para el congreso tuvo que contemplar el computador personal, en lugar de depender de nuestro temperamental protagonista.</p>
+        <p>El HP todavía tiene una misión importante por cumplir.</p>
+        <p>Pero antes deberá demostrar que es capaz de recordar quién es, dónde está conectado y dónde guardó sus discos.</p>
+        <p>Después de tantas aventuras, le hemos cogido cierto cariño al condenado.</p>
+        <p>Aunque no negaré que, durante aquellos tres primeros días, estuve bastante cerca de considerar su reconversión en un elegante soporte para materas.</p>
+        <p>Porque así también se construye tecnología desde el Caribe.</p>
+        <p>Entre apagones, equipos reutilizados, recursos limitados, investigaciones interminables, errores inesperados y una buena dosis de terquedad.</p>
+        <p>Y porque innovar no consiste solamente en conseguir que las cosas funcionen.</p>
+        <p>También consiste en aprender qué hacer el día en que deciden dejar de funcionar.</p>
+            <div class="c-signature">
+          <span><strong>Arias Data Lab</strong></span>
+          <span><em>Tecnología con criterio humano.</em></span>
+            </div>
+          </div>
+        </article>
+
+        <section class="c-callout" aria-labelledby="nota-tecnica-c1">
+          <h2 class="c-callout__title" id="nota-tecnica-c1">Nota de ingeniería y trazabilidad · Hechos comprobados vs. hipótesis pendientes</h2>
+          <ul>
+            <li><strong>Hechos comprobados:</strong> Las 40 pruebas satisfactorias previas correspondieron al laboratorio Windows (no al servidor HP). La recuperación del servidor pasó por consola iLO, ajuste de almacenamiento (AHCI/Ubuntu), atención al corte eléctrico del 20 de noviembre, reparación de integridad del ejecutable de contenedores sin perder modelos ni bibliotecas, y redacción del protocolo de recuperación el 22 de noviembre.</li>
+            <li><strong>Hipótesis y mantenimiento pendiente (no confirmados aún como causa raíz):</strong> La pérdida intermitente de configuración apunta a sospecha de batería del firmware (modelo exacto sin confirmar ni sustituido todavía) y los mensajes <code>DMAR</code> permanecen registrados para revisión técnica. Al 29 de noviembre de 2026 el equipo continúa apagado a la espera de mantenimiento y traslado al colegio.</li>
+          </ul>
+        </section>
+
+        <section class="c-timeline" id="cronologia" aria-labelledby="cronologia-titulo">
+          <h2 class="c-timeline__title" id="cronologia-titulo">Cronología de campo · Del primer encendido al protocolo de recuperación</h2>
+          <ol class="c-timeline__list">
+          <li class="c-timeline__item"><span class="c-timeline__date">13–15 noviembre 2026</span><p class="c-timeline__text">Diagnóstico de red local, hallazgo de la IP de impresora, recuperación por consola iLO, ajuste de almacenamiento e instalación limpia de Ubuntu Server.</p></li>
+          <li class="c-timeline__item"><span class="c-timeline__date">15–19 noviembre 2026</span><p class="c-timeline__text">Fluctuaciones eléctricas en Santa Marta, reserva de IP, aparición de avisos DMAR y sospecha sobre la batería de firmware.</p></li>
+          <li class="c-timeline__item"><span class="c-timeline__date">20 noviembre 2026</span><p class="c-timeline__text">Fluctuación de voltaje y apagón; fallo de Docker/contenedores. Diagnóstico de integridad y reinstalación precisa del componente preservando modelos y colecciones.</p></li>
+          <li class="c-timeline__item"><span class="c-timeline__date">22 noviembre 2026</span><p class="c-timeline__text">Documentación formal del protocolo de recuperación ante cortes eléctricos y lista de verificación funcional.</p></li>
+          <li class="c-timeline__item"><span class="c-timeline__date">29 noviembre 2026</span><p class="c-timeline__text">Servidor apagado en espera de sustitución de batería, verificación posterior y traslado al colegio.</p></li>
+          </ol>
+        </section>
+
+        <section class="c-diagram" aria-labelledby="diagrama-titulo">
+          <h2 class="c-diagram__title" id="diagrama-titulo">Arquitectura del incidente y ruta de recuperación</h2>
+          <p class="c-diagram__caption">Representación visual en SVG estático accesible con fuente Mermaid versionada.</p>
+          <div class="c-diagram__canvas">
+            <svg viewBox="0 0 960 310" role="img" aria-labelledby="diag-hp-title diag-hp-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="diag-hp-title">Recorrido técnico del HP ProLiant ML310e Gen8 v2</title>
+  <desc id="diag-hp-desc">Flujo de ocho etapas desde los problemas iniciales de red hasta el protocolo de recuperación y mantenimiento pendiente.</desc>
+  <defs>
+    <marker id="adl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#087F8C" />
+    </marker>
+  </defs>
+  <line x1="227" y1="72" x2="254" y2="72" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <line x1="465" y1="72" x2="492" y2="72" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <line x1="703" y1="72" x2="731" y2="72" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <path d="M 837 120 L 837 154 L 122 154 L 122 186" fill="none" stroke="#087F8C" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#adl-arrow)" />
+  <line x1="227" y1="236" x2="254" y2="236" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <line x1="465" y1="236" x2="492" y2="236" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <line x1="703" y1="236" x2="731" y2="236" stroke="#087F8C" stroke-width="2.5" marker-end="url(#adl-arrow)" />
+  <g>
+    <rect x="20" y="26" width="205" height="92" rx="12" fill="#102A43" stroke="#102A43" stroke-width="2" />
+    <text x="34" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. Red local</text>
+    <text x="34" y="78" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">Servidor invisible e IP de</text>
+    <text x="34" y="96" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">&#x27;impostora&#x27; impresora</text>
+  </g>
+  <g>
+    <rect x="258" y="26" width="205" height="92" rx="12" fill="#102A43" stroke="#102A43" stroke-width="2" />
+    <text x="272" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. Consola iLO</text>
+    <text x="272" y="78" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">Acceso remoto fuera de y</text>
+    <text x="272" y="96" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">banda diagnóstico</text>
+  </g>
+  <g>
+    <rect x="496" y="26" width="205" height="92" rx="12" fill="#102A43" stroke="#102A43" stroke-width="2" />
+    <text x="510" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3. Almacenamiento</text>
+    <text x="510" y="78" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">Controlador RAID revisado y</text>
+    <text x="510" y="96" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">ajuste de discos</text>
+  </g>
+  <g>
+    <rect x="735" y="26" width="205" height="92" rx="12" fill="#102A43" stroke="#102A43" stroke-width="2" />
+    <text x="749" y="54" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4. Ubuntu Server</text>
+    <text x="749" y="78" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">Instalación limpia y de IA</text>
+    <text x="749" y="96" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#D7F1F5">despliegue local</text>
+  </g>
+  <g>
+    <rect x="20" y="190" width="205" height="92" rx="12" fill="#087F8C" stroke="#06636D" stroke-width="2" />
+    <text x="34" y="218" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5. Apagón 20 nov</text>
+    <text x="34" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">Fluctuación eléctrica y de</text>
+    <text x="34" y="260" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">caída contenedores</text>
+  </g>
+  <g>
+    <rect x="258" y="190" width="205" height="92" rx="12" fill="#087F8C" stroke="#06636D" stroke-width="2" />
+    <text x="272" y="218" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">6. Recuperación</text>
+    <text x="272" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">Integridad containerd; y</text>
+    <text x="272" y="260" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">Ollama WebUI intactos</text>
+  </g>
+  <g>
+    <rect x="496" y="190" width="205" height="92" rx="12" fill="#087F8C" stroke="#06636D" stroke-width="2" />
+    <text x="510" y="218" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">7. Protocolo 22 nov</text>
+    <text x="510" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">Procedimiento documentado</text>
+    <text x="510" y="260" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#E7F6F8">ante incidentes</text>
+  </g>
+  <g>
+    <rect x="735" y="190" width="205" height="92" rx="12" fill="#FFF9EB" stroke="#D99B16" stroke-width="2" />
+    <text x="749" y="218" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#102A43">8. Pendiente 29 nov</text>
+    <text x="749" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#334E68">Apagado: batería firmware y</text>
+    <text x="749" y="260" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" fill="#334E68">DMAR por verificar</text>
+  </g>
+</svg>
+          </div>
+          <ol class="c-diagram__alt" aria-label="Resumen textual equivalente del diagrama">
+          <li>1. Red local: servidor invisible e IP atribuida a una impresora HP.</li>
+          <li>2. Consola iLO: acceso remoto fuera de banda para observar el arranque.</li>
+          <li>3. Almacenamiento: revisión de RAID/AHCI para reconocer el disco.</li>
+          <li>4. Ubuntu Server: instalación limpia y despliegue de la plataforma de IA.</li>
+          <li>5. Apagón (20 nov): corte eléctrico que afectó Docker y el portal.</li>
+          <li>6. Recuperación: reparación por integridad de componente preservando Ollama y Open WebUI.</li>
+          <li>7. Protocolo (22 nov): creación del runbook de recuperación.</li>
+          <li>8. Mantenimiento (29 nov): equipo apagado para cambio de batería y verificación de avisos DMAR.</li>
+          </ol>
+          <details class="c-diagram__details">
+            <summary>Ver fuente Mermaid versionada (.mmd)</summary>
+            <pre><code>flowchart LR
+    A[&quot;1. Red local\nServidor invisible e IP &#x27;impostora&#x27; (impresora)&quot;] --&gt; B[&quot;2. Consola iLO\nAcceso remoto fuera de banda&quot;]
+    B --&gt; C[&quot;3. Almacenamiento\nControlador RAID y ajuste AHCI&quot;]
+    C --&gt; D[&quot;4. Ubuntu Server\nInstalacion limpia y despliegue IA&quot;]
+    D --&gt; E[&quot;5. Apagon 20 nov\nFluctuacion electrica y fallo Docker&quot;]
+    E --&gt; F[&quot;6. Recuperacion\nIntegridad containerd, Ollama y Open WebUI intactos&quot;]
+    F --&gt; G[&quot;7. Protocolo 22 nov\nRunbook de recuperacion ante incidentes&quot;]
+    G --&gt; H[&quot;8. Mantenimiento 29 nov\nApagado: bateria firmware y DMAR por verificar&quot;]
+
+    classDef adlDark fill:#102A43,stroke:#102A43,color:#FFFFFF
+    classDef adlTeal fill:#087F8C,stroke:#06636D,color:#FFFFFF
+    classDef adlGold fill:#FFF9EB,stroke:#F4B942,color:#102A43
+    class A,B,C,D adlDark
+    class E,F,G adlTeal
+    class H adlGold</code></pre>
+          </details>
+        </section>
+
+        <nav class="c-story-nav" aria-label="Continuar leyendo en Crónicas ADL">
+          <a class="c-story-nav__card" href="../de-donde-salio-confortlab/">
+            <span class="c-story-nav__label">Siguiente crónica · Edición 01 →</span>
+            <span class="c-story-nav__title">¿De dónde carajos salió ConfortLab?</span>
+          </a>
+          <a class="c-story-nav__card" href="../../experiencias/inem-explora-ia/">
+            <span class="c-story-nav__label">Experiencia relacionada en el portal ↗</span>
+            <span class="c-story-nav__title">Crónica interactiva de INEM Explora IA</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="c-footer">
+  <div class="c-container">
+    <div class="c-footer__top">
+      <div class="c-footer__brand">
+        <span class="c-footer__logo">
+          <img src="../../assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg" alt="Logotipo oficial de Arias-Data-Lab" width="132" height="99">
+        </span>
+        <div>
+          <strong>Crónicas ADL · Arias Data Lab</strong><br>
+          <span>Tecnología con criterio humano · Santa Marta, Colombia</span>
+        </div>
+      </div>
+      <nav class="c-footer__links" aria-label="Enlaces del ecosistema Arias Data Lab">
+        <a href="../../">Inicio del portal</a>
+        <a href="../../cronicas/">Revista Crónicas ADL</a>
+        <a href="../../experiencias/inem-explora-ia/">Crónica INEM Explora IA</a>
+        <a href="../../portafolio/">Portafolio</a>
+        <a href="../../observatorio-ia/">Observatorio de IA</a>
+      </nav>
+    </div>
+    <div class="c-footer__bottom">
+      <span>© 2026 Arias-Data-Lab · Edición digital 01</span>
+      <span>Autoría y dirección editorial: Leonardo Arias-Alemán</span>
+    </div>
+  </div>
+</footer>
+<script src="../cronicas.js" defer></script>
+</body>
+</html>

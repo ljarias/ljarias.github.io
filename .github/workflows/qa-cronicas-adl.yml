@@ -1,0 +1,92 @@
+name: Verificar Crónicas ADL y compilación Jekyll (sin publicación)
+
+on:
+  pull_request:
+    paths:
+      - "cronicas/**"
+      - "scripts/verificar_cronicas_adl.py"
+      - ".github/workflows/qa-cronicas-adl.yml"
+  push:
+    branches: [main]
+    paths:
+      - "cronicas/**"
+      - "scripts/verificar_cronicas_adl.py"
+      - ".github/workflows/qa-cronicas-adl.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qa-cronicas:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Descargar rama del PR
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Validar estructura, marca v4.0, privacidad e integridad editorial
+        run: |
+          python3 -B scripts/verificar_cronicas_adl.py
+          python3 -B scripts/verificar_marca_adl.py
+          python3 -B scripts/verificar_rutas_portal.py
+          node --check cronicas/cronicas.js
+
+      - name: Compilar sitio completo con Jekyll (sin publicar)
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+
+      - name: Verificar salida compilada Jekyll de Crónicas ADL y portal
+        run: |
+          python3 -B scripts/verificar_rutas_portal.py --built
+          python3 -B scripts/verificar_cronicas_adl.py --root ./_site
+
+      - name: Renderizado real en Chrome (desktop y móvil) y capturas de vista previa
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [[ -z "$CHROME" ]]; then
+            echo "::error::Chrome no disponible en el runner"
+            exit 1
+          fi
+          python3 -B -m http.server 8766 --bind 127.0.0.1 --directory ./_site >/tmp/cronicas-http.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if curl --silent --fail http://127.0.0.1:8766/cronicas/ >/dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:8766/cronicas/ >/dev/null
+          curl --fail --silent http://127.0.0.1:8766/cronicas/el-servidor-del-multiverso/ >/dev/null
+          curl --fail --silent http://127.0.0.1:8766/cronicas/de-donde-salio-confortlab/ >/dev/null
+          mkdir -p /tmp/cronicas-capturas
+          while IFS='|' read -r name dimensions url; do
+            [[ -z "$name" ]] && continue
+            timeout 60s "$CHROME" --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage \
+              --no-first-run --hide-scrollbars --virtual-time-budget=2500 \
+              --user-data-dir="/tmp/chrome-cronicas-$name" --window-size="$dimensions" \
+              --screenshot="/tmp/cronicas-capturas/$name.png" "http://127.0.0.1:8766$url" >/dev/null 2>&1
+          done <<'VISTAS'
+          portada-desktop|1280,900|/cronicas/
+          cronica-001-desktop|1280,900|/cronicas/el-servidor-del-multiverso/
+          cronica-002-desktop|1280,900|/cronicas/de-donde-salio-confortlab/
+          portada-movil|390,844|/cronicas/
+          cronica-001-movil|390,844|/cronicas/el-servidor-del-multiverso/
+          cronica-002-movil|390,844|/cronicas/de-donde-salio-confortlab/
+          VISTAS
+          ls -lh /tmp/cronicas-capturas/*.png
+
+      - name: Publicar artefacto de vista previa compilada y capturas
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-cronicas-adl-preview
+          path: |
+            /tmp/cronicas-capturas/*.png
+          retention-days: 14
