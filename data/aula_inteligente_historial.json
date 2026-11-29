@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "title": "Aula Inteligente — Puntuación media de diseño instruccional durante ocho semanas",
-    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1869502/full",
-    "chart": "assets/infografias/aula-2026-11-18.svg"
-  },
-  {
     "date": "2026-11-19",
     "title": "Aula Inteligente — Participantes del experimento de educación ética sobre IA",
     "source": "https://visualize.jove.com/43047686-information-ethics-education-and-artificial-intelligence-ethical-judgment-among-university-students",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
     "source": "https://www.nature.com/articles/s41598-026-81859-2",
     "chart": "assets/infografias/aula-2026-11-28.svg"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
+    "source": "https://www.nature.com/articles/s41598-026-81859-2",
+    "chart": "assets/infografias/aula-2026-11-29.svg"
   }
 ]
