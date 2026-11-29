@@ -418,5 +418,48 @@
       "https://www.siliconreport.com/wire/archive/2026-11?before=eyJ2ZXJzaW9uIjoxLCJzaXRlSWQiOiI2NzhmMzg2NS0wOTM0LTUxZmYtOTdmMy1jZmVmMWU1YzViOWIiLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTEtMTdUMDI6MTA6NDIuNzQ4WiIsInB1YmxpY2F0aW9uSWQiOiJhODYzMzIyNC1mNmZhLTU3MTEtOTU4My01YzllYzQxZmVjODQifQ&utm_source=openai"
     ],
     "model": "gpt-5.6-luna"
+  },
+  {
+    "date": "2026-11-29",
+    "edition_type": "weekly",
+    "period_start": "2026-11-23",
+    "period_end": "2026-11-29",
+    "post": "_posts/2026-11-29-ia-al-dia.md",
+    "titles": [
+      "Empleados de laboratorios alertan sobre modelos que no deberían desplegarse",
+      "Un ciberataque contra un sistema estadounidense expone la nueva escala del riesgo",
+      "Los distritos escolares de Los Ángeles bloquean funciones de IA de Google",
+      "La volatilidad financiera vuelve a poner en duda la economía de la IA",
+      "Demandas contra Grok reabren el debate sobre imágenes sexuales generadas por IA",
+      "Taiwán vincula su política energética con las necesidades de la industria de IA",
+      "La IA vuelve a ser señalada como factor de presión sobre la red eléctrica mundial",
+      "La seguridad de los agentes se convierte en un problema de arquitectura empresarial"
+    ],
+    "urls": [
+      "https://apnews.com/article/01ba8c83e7d7d4fa79c22ca5dbc47d22",
+      "https://apnews.com/article/01ba8c83e7d7d4fa79c22ca5dbc47d22?utm_source=openai",
+      "https://apnews.com/article/452cc64e7169a55868f797982d0e8238",
+      "https://apnews.com/article/452cc64e7169a55868f797982d0e8238?utm_source=openai",
+      "https://apnews.com/article/762a613b11bd316384430112cc223ed1",
+      "https://apnews.com/article/762a613b11bd316384430112cc223ed1?utm_source=openai",
+      "https://apnews.com/article/bfa6d3b02e3b0e2779dfb613c900bd77",
+      "https://apnews.com/article/bfa6d3b02e3b0e2779dfb613c900bd77?utm_source=openai",
+      "https://apnews.com/article/cf5a66aaa14f98763eabfb767ff8727c",
+      "https://apnews.com/article/cf5a66aaa14f98763eabfb767ff8727c?utm_source=openai",
+      "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+      "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767?utm_source=openai",
+      "https://apnews.com/article/feec0e25b9994b1c86b16329cf770192",
+      "https://apnews.com/article/feec0e25b9994b1c86b16329cf770192?utm_source=openai",
+      "https://www.anthropic.com/glasswing",
+      "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "https://www.anthropic.com/responsible-scaling-policy/roadmap?utm_source=openai",
+      "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
+      "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks?utm_source=openai",
+      "https://www.iea.org/topics/energy-and-ai",
+      "https://www.techradar.com/pro/power-demands-at-ai-data-centers-set-to-double-by-2030-adding-the-equivalent-of-another-great-britain-to-the-grid-as-an-extra-usd4-trillion-in-spending-kicks-in",
+      "https://www.techradar.com/pro/power-demands-at-ai-data-centers-set-to-double-by-2030-adding-the-equivalent-of-another-great-britain-to-the-grid-as-an-extra-usd4-trillion-in-spending-kicks-in?utm_source=openai"
+    ],
+    "model": "gpt-5.6-luna"
   }
 ]

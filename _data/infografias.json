@@ -113,5 +113,16 @@
     "post_url": "/ia-al-dia/2026/11/22/ia-al-dia/",
     "alt": "Infografía con el consolidado semanal de noticias de inteligencia artificial, semana 16–22 de noviembre de 2026",
     "model": "SVG automático IA al Día"
+  },
+  {
+    "date": "2026-11-29",
+    "edition_type": "weekly",
+    "period_start": "2026-11-23",
+    "period_end": "2026-11-29",
+    "title": "Infografía IA al Día — Semana 23–29 de noviembre de 2026",
+    "image": "/assets/infografias/2026-11-29.svg",
+    "post_url": "/ia-al-dia/2026/11/29/ia-al-dia/",
+    "alt": "Infografía con el consolidado semanal de noticias de inteligencia artificial, semana 23–29 de noviembre de 2026",
+    "model": "SVG automático IA al Día"
   }
 ]
