@@ -135,6 +135,27 @@ def main() -> int:
     ):
         check(phrase in c2_text, f"Falta pasaje obligatorio en Crónica 002: {phrase[:50]}")
 
+    # Política anti-encuestas en colección Crónicas ADL y en edición activa de INEM Explora IA 2.0
+    for no_survey_rel in PAGES + ["cronicas/plantilla-cronica.html", "experiencias/inem-explora-ia/index.html"]:
+        nsp = root / no_survey_rel
+        if nsp.is_file():
+            ns_txt = nsp.read_text(encoding="utf-8")
+            for forbidden_survey in ("data-reader-survey", "encuesta.js", 'id="encuesta"', 'href="#encuesta"', "<form"):
+                check(
+                    forbidden_survey not in ns_txt,
+                    f"Elemento de encuesta no permitido ({forbidden_survey}) en {no_survey_rel}",
+                )
+
+    inem_v2 = root / "experiencias/inem-explora-ia/index.html"
+    if inem_v2.is_file():
+        iv2_txt = inem_v2.read_text(encoding="utf-8")
+        iv2_audit = DocAudit()
+        iv2_audit.feed(iv2_txt)
+        for anc in iv2_audit.anchors:
+            check(anc in iv2_audit.ids, f"Ancla interna rota #{anc} en experiencias/inem-explora-ia/index.html")
+        for req_id in ("origen", "biblioteca", "descubrimiento", "phce", "resultados", "tablas", "deteccion", "arquitectura", "historia", "futuro", "versiones", "evidencia", "refresh", "timeline"):
+            check(req_id in iv2_audit.ids, f"Falta sección/control preservado #{req_id} en INEM Explora IA 2.0")
+
     if errors:
         print(f"ERROR: {len(errors)} comprobaciones editoriales fallidas:", file=sys.stderr)
         for e in errors:

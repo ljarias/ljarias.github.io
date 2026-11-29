@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - "cronicas/**"
+      - "experiencias/inem-explora-ia/**"
       - "scripts/verificar_cronicas_adl.py"
       - ".github/workflows/qa-cronicas-adl.yml"
   push:
     branches: [main]
     paths:
       - "cronicas/**"
+      - "experiencias/inem-explora-ia/**"
       - "scripts/verificar_cronicas_adl.py"
       - ".github/workflows/qa-cronicas-adl.yml"
   workflow_dispatch:
@@ -65,6 +67,7 @@ jobs:
           curl --fail --silent http://127.0.0.1:8766/cronicas/ >/dev/null
           curl --fail --silent http://127.0.0.1:8766/cronicas/el-servidor-del-multiverso/ >/dev/null
           curl --fail --silent http://127.0.0.1:8766/cronicas/de-donde-salio-confortlab/ >/dev/null
+          curl --fail --silent http://127.0.0.1:8766/experiencias/inem-explora-ia/ >/dev/null
           mkdir -p /tmp/cronicas-capturas
           while IFS='|' read -r name dimensions url; do
             [[ -z "$name" ]] && continue
