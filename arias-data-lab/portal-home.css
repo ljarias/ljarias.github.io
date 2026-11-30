@@ -73,7 +73,7 @@ h2 { font-size: clamp(2rem, 4.2vw, 3.65rem); letter-spacing: -.045em; }
 .theme-heading { display: flex; align-items: flex-start; gap: .55rem; }
 .theme-icon { flex: 0 0 auto; width: 1.35rem; height: 1.35rem; margin-top: .05em; color: var(--ink); }
 .work-card { padding: 1.15rem; }
-.work-card h3 { font-size: 1.7rem; margin-block: .35rem .45rem; }
+.work-card h3 { font-size: clamp(1.4rem, 2.25vw, 1.7rem); margin-block: .35rem .45rem; }
 .link-list, .historic-tools { margin: .8rem 0 0; padding: 0; list-style: none; }
 .link-list li + li { border-top: 1px solid var(--line); }
 .link-list a, .historic-tools a, .text-link { display: flex; align-items: center; gap: .65rem; min-height: 44px; font-weight: 650; }
@@ -107,7 +107,8 @@ summary { cursor: pointer; min-height: 44px; padding-block: .7rem; font-weight: 
 .about-intro .section-head { margin-bottom: 0; }
 .editorial-figure { margin: .8rem 0 1rem; }
 .editorial-figure img { width: 100%; height: auto; border-radius: 8px; }
-.theme-illustration--portrait img { max-height: min(18rem, 75vw); object-fit: contain; }
+.theme-illustration img { aspect-ratio: 4 / 3; outline: 1px solid var(--line); outline-offset: -1px; }
+.theme-art-note { margin-top: .8rem; font-size: .875rem; color: var(--body); }
 .hero-art { padding-bottom: clamp(1.8rem, 4vw, 4rem); }
 .hero-art .editorial-figure { margin: 0; }
 .archive-card .editorial-figure { max-width: 42rem; }

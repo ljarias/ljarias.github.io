@@ -73,7 +73,7 @@ Ilustración semicaricaturesca, cálida y expresiva. Representar personas, objet
 | Posición | Composición |
 |---|---|
 | Inicio | Figura panorámica 16:9 debajo del bloque institucional. Dar prioridad a la identidad y al título en la primera pantalla. |
-| Proyectos, Investigación, Educación y Publicaciones | Imagen con proporción original entre encabezado y resumen, integrada en la tarjeta de su tema. |
+| Proyectos, Investigación, Educación y Publicaciones | Marco 4:3 entre el encabezado y el resumen de cada tarjeta. |
 | Perfil profesional | Retrato aproximadamente 4:5. La caricatura del Banco se sirve como WebP original de 650 × 812 px y 65.226 bytes. |
 | Tarjetas de crónicas | Imagen con proporción original entre título y resumen, con el rótulo y el título como texto HTML. |
 | Portadas de crónicas | Imagen con proporción original, con foco reconocible en móvil y alternativa tipográfica cuando falte arte aprobado. |
@@ -87,12 +87,15 @@ Las cuatro tarjetas de la portada usan `_includes/tema-ilustracion.html` entre s
 
 | Familia | Anchos WebP | Límites por variante |
 |---|---|---|
-| Temas y tarjetas de crónicas | 320 / 480 / 800 px | 40 / 65 / 110 KB |
+| Temas (4:3) | 320 × 240 / 480 × 360 / 800 × 600 px | 40 / 65 / 110 KB |
+| Tarjetas de crónicas | 320 / 480 / 800 px | 40 / 65 / 110 KB |
 | Inicio, revista y portadas 000–002 | 640 / 960 / 1600 px | 90 / 145 / 220 KB |
 
-Las alturas siguen la proporción de cada original, con redondeo al píxel al exportar. Investigación mantiene 1122:1402, con derivados de 320 × 400, 480 × 600 y 800 × 1000. La Crónica 001 conserva 3:2, y los demás panoramas mantienen sus proporciones próximas a 16:9. Las figuras utilizan carga diferida, decodificación asíncrona, dimensiones intrínsecas y `sizes` según su posición. En Investigación, `object-fit: contain` conserva la escena completa. Los títulos son HTML y los alternativos informativos distinguen las escenas ficticias de las evidencias de campo.
+Las cuatro tarjetas temáticas comparten un marco 4:3 para alinear títulos, ilustraciones y resúmenes. Proyectos e Investigación usan los originales aprobados de encuadre cercano a 4:3, con ajuste mínimo al exportar. Educación y Publicaciones conservan íntegro el encuadre panorámico con bandas del fondo semántico de su tarjeta. Mantener el protagonismo en el software, los dispositivos, los métodos y los espacios de trabajo. Toda gráfica o medición incluida en estas ilustraciones es ilustrativa y carece de valor como evidencia experimental.
 
-La colección de recepción y su manifiesto se conservan en Drive y en una copia local fuera del repositorio. Los WebP corrigen únicamente las marcas de las piezas afectadas mediante composición con el SVG maestro ADL v4.0 y el PNG oficial INEM aportado. El retrato histórico del Banco se conserva hasta aprobación expresa de una sustitución. El candidato y la portada de revista quedan sujetos a revisión visual final.
+Las crónicas conservan su encuadre original. La Crónica 001 mantiene 3:2 y los demás panoramas se aproximan a 16:9. Las figuras utilizan carga diferida, decodificación asíncrona, dimensiones intrínsecas y `sizes` según su posición. Los títulos siguen en HTML y los alternativos informativos distinguen las escenas ficticias de las evidencias de campo.
+
+La colección de recepción y su manifiesto se conservan en Drive y en una copia local fuera del repositorio. Las correcciones de marca en las piezas afectadas usan el SVG maestro ADL v4.0 y el PNG oficial INEM aportado. El retrato histórico del Banco se conserva hasta aprobación expresa de una sustitución. El candidato y la portada de revista quedan sujetos a revisión visual final.
 
 Recepción y presupuestos en [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.com/file/d/144q6m7_v2zOn5JEdVKrd1X-FptdkMGtx).
 

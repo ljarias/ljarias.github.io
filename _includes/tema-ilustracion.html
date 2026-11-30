@@ -11,9 +11,9 @@
     {{ medium | relative_url }} 480w
     {%- if large_image -%}, {{ large | relative_url }} 800w{%- endif -%}
   {%- endcapture %}
-          <figure class="editorial-figure theme-illustration{% if include.portrait %} theme-illustration--portrait{% endif %}">
+          <figure class="editorial-figure theme-illustration">
             <img src="{{ medium | relative_url }}" srcset="{{ candidates | strip }}"
                  sizes="(max-width: 680px) calc(100vw - 75px), (max-width: 1100px) calc(50vw - 81px), (max-width: 1224px) calc(25vw - 70px), 236px"
-                 width="480" height="{{ include.height }}" loading="lazy" decoding="async" alt="{{ include.alt | escape }}">
+                 width="480" height="360" loading="lazy" decoding="async" alt="{{ include.alt | escape }}">
           </figure>
 {%- endif %}
