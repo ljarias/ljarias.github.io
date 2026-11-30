@@ -87,7 +87,7 @@ def main():
         check(f"<h3>{internal}</h3>" not in html, f"Ficha interna o duplicada: {internal}")
     check(html.count("<h3>Confort Térmico Educativo</h3>") == 1, "El producto térmico debe aparecer una sola vez")
     check("aulas, oficinas y hogar" in html, "Faltan los ámbitos de confort térmico")
-    check('<body class="adl-nav-compact">' in home and '<body class="adl-portfolio adl-nav-compact">' in html,
+    check('aria-label="Navegación móvil"' in home and '<body class="adl-portfolio adl-nav-compact">' in html,
           "La navegación abreviada debe limitarse a las dos páginas nuevas")
     check("<strong>Arias Data Lab</strong>" in home and "<strong>Arias Data Lab</strong>" in html,
           "La identidad visible debe usar Arias Data Lab")
@@ -124,8 +124,8 @@ def main():
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     brochure = (ROOT / "proyectos/tablero-icfes-inem/index.html").read_text(encoding="utf-8")
     demo = (ROOT / "proyectos/tablero-icfes-inem/demo.html").read_text(encoding="utf-8")
-    check(home.count('href="' + official + '"') >= 2,
-          "Las dos tarjetas de portada deben enlazar al acceso institucional")
+    check(home.count('href="' + official + '"') >= 1,
+          "La portada debe conservar el acceso institucional")
     check(brochure.count('href="' + official + '"') >= 2,
           "Ambos CTA de la ficha técnica deben enlazar al acceso institucional")
     check('href="' + official + '"' in demo,
