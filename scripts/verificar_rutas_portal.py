@@ -118,6 +118,12 @@ if BUILT:
         return f.read_text(encoding="utf-8") if f.exists() else ""
 
     root = generated("index.html")
+    verify("include tema-ilustracion.html" not in root, "Jekyll no procesó las ranuras de ilustración")
+    for theme in ("proyectos", "investigacion", "educacion", "publicaciones"):
+        image = f"assets/editorial/temas/{theme}-480.webp"
+        available = (PUBLIC / image).is_file()
+        verify((f'src="/{image}"' in root) == available,
+               f"La ranura de {theme} debe aparecer solo con el WebP base")
     ia = generated("ia-al-dia/index.html")
     aula = generated("aula-inteligente/index.html")
     observatorio = generated("observatorio-ia/index.html")

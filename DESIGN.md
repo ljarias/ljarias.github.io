@@ -80,6 +80,23 @@ Ilustración semicaricaturesca, cálida y expresiva. Representar personas, objet
 
 Usar `figure.editorial-figure` con `img`, ancho y alto intrínsecos y crédito en `figcaption` si aporta contexto. Escribir un texto alternativo que describa la información visual, o usar `alt=""` si la imagen es decorativa. Optimizar derivados WebP o AVIF, usar `srcset` cuando haya variantes, cargar imágenes posteriores al primer bloque bajo demanda y mantener el encuadre sin recortar rostros o elementos narrativos. El retrato actual se conserva byte por byte. Las demás posiciones admiten el original cuando llegue y quedan sin huecos visibles mientras esté pendiente.
 
+
+### Recepción e integración de ilustraciones temáticas · 30/11/2026
+
+Las cuatro tarjetas de la portada usan `_includes/tema-ilustracion.html` entre su título y resumen. El componente se activa en el build de Jekyll al incorporar el WebP de 480 px revisado y solo anuncia variantes que existen en el repositorio. Las rutas de archivo son `assets/editorial/temas/<tema>-<ancho>.webp`, con los temas `proyectos`, `investigacion`, `educacion` y `publicaciones`. Si falta el WebP base, la tarjeta conserva su composición tipográfica.
+
+| Variante WebP | Tarjeta horizontal 4:3 | Presupuesto máximo |
+|---|---|---|
+| 320 | 320 × 240 px | 40 KB |
+| 480 | 480 × 360 px | 65 KB |
+| 800 | 800 × 600 px | 110 KB |
+
+Las ilustraciones se cargan de forma diferida y con decodificación asíncrona. `sizes` refleja la cuadrícula de una, dos y cuatro columnas. Mantener ancho y alto intrínsecos y adaptar el alternativo al archivo aprobado. Usar alternativo vacío cuando la imagen sea decorativa junto al título.
+
+Para Investigación, conservar el encuadre vertical y la proporción del original. Generar derivados de 320, 480 y 800 px de ancho con altura proporcional, registrar la altura real del WebP de 480 px en la llamada del componente y aplicar los mismos presupuestos. La altura indicada en la llamada actual es provisional y debe confirmarse antes de integrar la imagen. El componente limita la altura visible y usa `object-fit: contain` para mostrar la figura completa. Verificar rostros y elementos narrativos a 320, 375, 768 y 1280 px antes de publicar. Si hace falta fondo de relleno, usar el de la tarjeta.
+
+Recepción y presupuestos: [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.com/file/d/144q6m7_v2zOn5JEdVKrd1X-FptdkMGtx). Los logotipos oficiales se conservan en sus archivos aprobados. La portada de Crónicas mantiene su tratamiento pendiente de integración.
+
 ## Microinteracciones
 
 - Mostrar los destinos mediante enlaces subrayados y foco visible. En tarjetas, reforzar el subrayado al apuntar o enfocar.

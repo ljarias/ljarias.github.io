@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="es-CO">
 <head>
@@ -7,7 +9,7 @@
 <title>Arias Data Lab · Tecnología con criterio humano</title>
 <link rel="icon" href="assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/brand/adl-tokens.css">
-<link rel="stylesheet" href="arias-data-lab/portal-home.css?v=1">
+<link rel="stylesheet" href="arias-data-lab/portal-home.css?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="banco-problemas-caribe/assets/favicon-32.png">
 </head>
 <body>
@@ -43,7 +45,7 @@
         <article class="work-card theme-card theme-proyectos" id="proyectos">
           <p class="eyebrow">Software y datos</p>
           <h3 class="theme-heading" id="projects-title"><svg class="theme-icon" aria-hidden="true" focusable="false"><use href="arias-data-lab/ui-icons.svg#layout-grid"></use></svg>Proyectos</h3>
-          <!-- Ilustración de Proyectos: insertar la figura editorial antes del resumen. -->
+          {% include tema-ilustracion.html slug="proyectos" height=360 alt="" %}
           <p>Aplicaciones, herramientas y experiencias de desarrollo.</p>
           <ul class="link-list">
             <li><a href="portafolio/">Ver portafolio <span aria-hidden="true">↗</span></a></li>
@@ -54,7 +56,7 @@
         <article class="work-card theme-card theme-investigacion" id="investigacion">
           <p class="eyebrow">Datos y evidencia</p>
           <h3 class="theme-heading"><svg class="theme-icon" aria-hidden="true" focusable="false"><use href="arias-data-lab/ui-icons.svg#chart-column"></use></svg>Investigación</h3>
-          <!-- Ilustración de Investigación: insertar la figura editorial antes del resumen. -->
+          {% include tema-ilustracion.html slug="investigacion" height=600 portrait=true alt="" %}
           <p>Proyectos de monitoreo ambiental y seguimiento de la inteligencia artificial.</p>
           <ul class="link-list">
             <li><a href="observatorio-ia/">Observatorio de IA <span aria-hidden="true">↗</span></a></li>
@@ -64,7 +66,7 @@
         <article class="work-card theme-card theme-educacion" id="educacion">
           <p class="eyebrow">Material para el aula</p>
           <h3 class="theme-heading" id="herramientas-title"><svg class="theme-icon" aria-hidden="true" focusable="false"><use href="arias-data-lab/ui-icons.svg#graduation-cap"></use></svg>Educación</h3>
-          <!-- Ilustración de Educación: insertar la figura editorial antes del resumen. -->
+          {% include tema-ilustracion.html slug="educacion" height=360 alt="" %}
           <p>Prácticas de bases de datos y experiencias de aprendizaje con software e IA.</p>
           <ul class="link-list" id="herramientas">
             <li><a href="banco-problemas-caribe/">Banco de Problemas del Caribe <span aria-hidden="true">↗</span></a></li>
@@ -75,7 +77,7 @@
         <article class="work-card theme-card theme-publicaciones">
           <p class="eyebrow">Crónicas y boletines</p>
           <h3 class="theme-heading"><svg class="theme-icon" aria-hidden="true" focusable="false"><use href="arias-data-lab/ui-icons.svg#book-open"></use></svg>Publicaciones</h3>
-          <!-- Ilustración de Publicaciones: insertar la figura editorial antes del resumen. -->
+          {% include tema-ilustracion.html slug="publicaciones" height=360 alt="" %}
           <p>Historias de campo y boletines sobre inteligencia artificial.</p>
           <ul class="link-list">
             <li><a href="#publicaciones">Explorar publicaciones <span aria-hidden="true">↓</span></a></li>

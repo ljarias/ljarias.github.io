@@ -1,0 +1,19 @@
+{%- assign stem = '/assets/editorial/temas/' | append: include.slug -%}
+{%- assign medium = stem | append: '-480.webp' -%}
+{%- assign image = site.static_files | where: 'path', medium | first -%}
+{%- if image -%}
+  {%- assign small = stem | append: '-320.webp' -%}
+  {%- assign large = stem | append: '-800.webp' -%}
+  {%- assign small_image = site.static_files | where: 'path', small | first -%}
+  {%- assign large_image = site.static_files | where: 'path', large | first -%}
+  {%- capture candidates -%}
+    {%- if small_image -%}{{ small | relative_url }} 320w, {% endif -%}
+    {{ medium | relative_url }} 480w
+    {%- if large_image -%}, {{ large | relative_url }} 800w{%- endif -%}
+  {%- endcapture %}
+          <figure class="editorial-figure theme-illustration{% if include.portrait %} theme-illustration--portrait{% endif %}">
+            <img src="{{ medium | relative_url }}" srcset="{{ candidates | strip }}"
+                 sizes="(max-width: 680px) calc(100vw - 75px), (max-width: 1100px) calc(50vw - 81px), (max-width: 1224px) calc(25vw - 70px), 236px"
+                 width="480" height="{{ include.height }}" loading="lazy" decoding="async" alt="{{ include.alt | escape }}">
+          </figure>
+{%- endif %}

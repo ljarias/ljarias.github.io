@@ -107,6 +107,7 @@ summary { cursor: pointer; min-height: 44px; padding-block: .7rem; font-weight: 
 .about-intro .section-head { margin-bottom: 0; }
 .editorial-figure { margin: .8rem 0 1rem; }
 .editorial-figure img { width: 100%; height: auto; border-radius: 8px; }
+.theme-illustration--portrait img { max-height: min(18rem, 75vw); object-fit: contain; }
 .editorial-figure figcaption { margin-top: .45rem; color: var(--body); font-size: .83rem; }
 .profile-figure { width: min(100%, 15rem); margin: 0; }
 .contact-section { margin-top: 1rem; }
