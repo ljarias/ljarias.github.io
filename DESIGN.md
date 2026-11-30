@@ -73,29 +73,28 @@ Ilustración semicaricaturesca, cálida y expresiva. Representar personas, objet
 | Posición | Composición |
 |---|---|
 | Inicio | Figura panorámica 16:9 debajo del bloque institucional. Dar prioridad a la identidad y al título en la primera pantalla. |
-| Proyectos, Investigación, Educación y Publicaciones | Imagen 4:3 entre encabezado y resumen, integrada en la tarjeta de su tema. |
+| Proyectos, Investigación, Educación y Publicaciones | Imagen con proporción original entre encabezado y resumen, integrada en la tarjeta de su tema. |
 | Perfil profesional | Retrato aproximadamente 4:5. La caricatura del Banco se sirve como WebP original de 650 × 812 px y 65.226 bytes. |
-| Tarjetas de crónicas | Imagen 4:3 entre título y resumen, con el rótulo y el título como texto HTML. |
-| Portadas de crónicas | Imagen 16:9, con foco reconocible en móvil y alternativa tipográfica cuando falte arte aprobado. |
+| Tarjetas de crónicas | Imagen con proporción original entre título y resumen, con el rótulo y el título como texto HTML. |
+| Portadas de crónicas | Imagen con proporción original, con foco reconocible en móvil y alternativa tipográfica cuando falte arte aprobado. |
 
 Usar `figure.editorial-figure` con `img`, ancho y alto intrínsecos y crédito en `figcaption` si aporta contexto. Escribir un texto alternativo que describa la información visual, o usar `alt=""` si la imagen es decorativa. Optimizar derivados WebP o AVIF, usar `srcset` cuando haya variantes, cargar imágenes posteriores al primer bloque bajo demanda y mantener el encuadre sin recortar rostros o elementos narrativos. El retrato actual se conserva byte por byte. Las demás posiciones admiten el original cuando llegue y quedan sin huecos visibles mientras esté pendiente.
 
 
-### Recepción e integración de ilustraciones temáticas · 30/11/2026
+### Integración de la colección gráfica · 30/11/2026
 
 Las cuatro tarjetas de la portada usan `_includes/tema-ilustracion.html` entre su título y resumen. El componente se activa en el build de Jekyll al incorporar el WebP de 480 px revisado y solo anuncia variantes que existen en el repositorio. Las rutas de archivo son `assets/editorial/temas/<tema>-<ancho>.webp`, con los temas `proyectos`, `investigacion`, `educacion` y `publicaciones`. Si falta el WebP base, la tarjeta conserva su composición tipográfica.
 
-| Variante WebP | Tarjeta horizontal 4:3 | Presupuesto máximo |
+| Familia | Anchos WebP | Límites por variante |
 |---|---|---|
-| 320 | 320 × 240 px | 40 KB |
-| 480 | 480 × 360 px | 65 KB |
-| 800 | 800 × 600 px | 110 KB |
+| Temas y tarjetas de crónicas | 320 / 480 / 800 px | 40 / 65 / 110 KB |
+| Inicio, revista y portadas 000–002 | 640 / 960 / 1600 px | 90 / 145 / 220 KB |
 
-Las ilustraciones se cargan de forma diferida y con decodificación asíncrona. `sizes` refleja la cuadrícula de una, dos y cuatro columnas. Mantener ancho y alto intrínsecos y adaptar el alternativo al archivo aprobado. Usar alternativo vacío cuando la imagen sea decorativa junto al título.
+Las alturas siguen la proporción de cada original, con redondeo al píxel al exportar. Investigación mantiene 1122:1402, con derivados de 320 × 400, 480 × 600 y 800 × 1000. La Crónica 001 conserva 3:2, y los demás panoramas mantienen sus proporciones próximas a 16:9. Las figuras utilizan carga diferida, decodificación asíncrona, dimensiones intrínsecas y `sizes` según su posición. En Investigación, `object-fit: contain` conserva la escena completa. Los títulos son HTML y los alternativos informativos distinguen las escenas ficticias de las evidencias de campo.
 
-Para Investigación, conservar el encuadre vertical y la proporción del original. Generar derivados de 320, 480 y 800 px de ancho con altura proporcional, registrar la altura real del WebP de 480 px en la llamada del componente y aplicar los mismos presupuestos. La altura indicada en la llamada actual es provisional y debe confirmarse antes de integrar la imagen. El componente limita la altura visible y usa `object-fit: contain` para mostrar la figura completa. Verificar rostros y elementos narrativos a 320, 375, 768 y 1280 px antes de publicar. Si hace falta fondo de relleno, usar el de la tarjeta.
+La colección de recepción y su manifiesto se conservan en Drive y en una copia local fuera del repositorio. Los WebP corrigen únicamente las marcas de las piezas afectadas mediante composición con el SVG maestro ADL v4.0 y el PNG oficial INEM aportado. El retrato histórico del Banco se conserva hasta aprobación expresa de una sustitución. El candidato y la portada de revista quedan sujetos a revisión visual final.
 
-Recepción y presupuestos: [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.com/file/d/144q6m7_v2zOn5JEdVKrd1X-FptdkMGtx). Los logotipos oficiales se conservan en sus archivos aprobados. La portada de Crónicas mantiene su tratamiento pendiente de integración.
+Recepción y presupuestos en [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.com/file/d/144q6m7_v2zOn5JEdVKrd1X-FptdkMGtx).
 
 ## Microinteracciones
 

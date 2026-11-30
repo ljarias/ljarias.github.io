@@ -108,6 +108,9 @@ summary { cursor: pointer; min-height: 44px; padding-block: .7rem; font-weight: 
 .editorial-figure { margin: .8rem 0 1rem; }
 .editorial-figure img { width: 100%; height: auto; border-radius: 8px; }
 .theme-illustration--portrait img { max-height: min(18rem, 75vw); object-fit: contain; }
+.hero-art { padding-bottom: clamp(1.8rem, 4vw, 4rem); }
+.hero-art .editorial-figure { margin: 0; }
+.archive-card .editorial-figure { max-width: 42rem; }
 .editorial-figure figcaption { margin-top: .45rem; color: var(--body); font-size: .83rem; }
 .profile-figure { width: min(100%, 15rem); margin: 0; }
 .contact-section { margin-top: 1rem; }

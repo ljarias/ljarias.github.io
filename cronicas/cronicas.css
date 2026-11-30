@@ -356,7 +356,16 @@ a:hover {
   gap: 0.75rem;
 }
 
-/* Typographic Cover Art Panel */
+/* Editorial cover art */
+.c-editorial-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.c-cover-card__top img { width: 44px; height: 44px; }
+.c-card__visual .c-editorial-art { margin-block: 0.45rem; }
+
 .c-cover-card {
   background: rgba(255, 255, 255, 0.96);
   color: #102A43;
