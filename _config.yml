@@ -13,4 +13,5 @@ exclude:
   - prompts
   - requirements.txt
   - README.md
+  - DESIGN.md
   - data
