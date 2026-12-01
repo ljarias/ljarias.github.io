@@ -1,5 +1,6 @@
 ---
 layout: default
+adl_page: aula
 title: Aula Inteligente
 permalink: /aula-inteligente/
 description: "Noticias diarias, investigaciones y datos visuales sobre inteligencia artificial en la educación."

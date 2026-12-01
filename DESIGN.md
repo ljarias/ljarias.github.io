@@ -113,6 +113,14 @@ Recepción y presupuestos en [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.
 - Usar HTML/CSS/JS nativo, recursos locales y carga diferida debajo del primer bloque. Mantener ilustraciones comprimidas (WebP/AVIF cuando proceda), con `srcset` y dimensiones. Dejar recursos audiovisuales bajo interacción explícita.
 - Validar con navegadores de escritorio y móvil, teclado, QA de rutas y de identidad. La verificación del prototipo no certifica conformidad WCAG completa.
 
+## Navegación y orientación
+
+- Compartir la cabecera de `_includes/adl-navegacion.html` y el orden de secciones de `_data/adl_navigation.yml`. Inicio, Proyectos, Investigación, Educación, Publicaciones y Sobre ADL enlazan la raíz o sus anclas. El logotipo siempre vuelve a la raíz. Crónicas ADL mantiene un acceso directo.
+- Marcar la sección de pertenencia con subrayado, énfasis y `aria-current="location"`. En el inicio, `aria-current="page"` identifica la raíz y el estado de ubicación se ajusta al fragmento activo. El desplegable móvil usa `details` nativo y mantiene los enlaces utilizables con JavaScript desactivado.
+- Usar una ruta jerárquica antes del contenido de páginas internas, con `nav` etiquetado «Ruta de navegación», lista ordenada, ancestros enlazados y un único elemento final con `aria-current="page"`. Definir los ancestros en el registro de navegación y usar destinos publicados o candidatos existentes.
+- Mantener en una fila compacta los enlaces contextuales del Banco de Problemas, Crónicas y el Observatorio. En herramientas, artículos y fichas, conservar los índices y acciones particulares dentro del contenido. Las aplicaciones institucionales enlazadas mantienen sus propias reglas.
+- Usar el [inventario de productos](docs/INVENTARIO_PRODUCTOS.md) para alinear catálogo y fichas. Separar la identidad de la solución y la institución piloto. Marcar nombres de trabajo, evidencia, madurez y requisitos de adaptación. Reservar las demostraciones públicas para ejemplos sintéticos revisados.
+
 ## Continuidad
 
 Fuentes del portal: [README del portal](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/README.md), [tokens](assets/brand/adl-tokens.css), [identidad oficial](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/assets/brand/logo/v4.0/README.md) y estándar ADL–INEM en `proyectos-estado-maestro`. AVI-01 aporta una cronología legible y el diseño de su contrato de datos. Toda integración de datos privados requiere una proyección pública revisada.

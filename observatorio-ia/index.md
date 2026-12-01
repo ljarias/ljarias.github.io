@@ -1,5 +1,6 @@
 ---
 layout: default
+adl_page: observatorio
 title: Observatorio de IA
 permalink: /observatorio-ia/
 description: "Observatorio de inteligencia artificial de Arias Data Lab: actualidad global en IA al Día y noticias de inteligencia artificial en educación en Aula Inteligente."

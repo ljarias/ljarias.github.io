@@ -1,0 +1,5 @@
+{% for entry in site.data.adl_navigation.sections %}
+  {% assign key = entry[0] %}
+  {% assign section = entry[1] %}
+  <a href="{{ section.url | relative_url }}" data-adl-link="{{ key }}"{% if key == include.active %} aria-current="{% if include.home and key == 'inicio' %}page{% else %}location{% endif %}"{% endif %}>{{ section.title }}</a>
+{% endfor %}

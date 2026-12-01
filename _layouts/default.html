@@ -13,30 +13,22 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/banco-problemas-caribe/assets/favicon-32.png' | relative_url }}">
+
+<link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+<script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      {% assign is_aula = false %}
-      {% if page.url contains '/aula-inteligente/' or page.categories contains 'aula-inteligente' %}{% assign is_aula = true %}{% endif %}
-      {% assign is_hub = false %}{% if page.url contains '/observatorio-ia/' %}{% assign is_hub = true %}{% endif %}
-      <a class="brand" href="{{ '/observatorio-ia/' | relative_url }}">
-        <span class="brand-mark adl-brand-mark"><img src="{{ '/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg' | relative_url }}" alt="Arias-Data-Lab" width="108" height="80" decoding="async"></span>
-        <span class="adl-site-title"><strong>{% if is_hub %}Observatorio de IA{% elsif is_aula %}Aula Inteligente{% else %}IA al Día{% endif %}</strong><small>{% if is_hub %}Actualidad global y educación{% elsif is_aula %}Inteligencia artificial en educación{% else %}Noticias y tendencias globales de IA{% endif %}</small></span>
-      </a>
-      <nav aria-label="Navegación del observatorio">
-        <a href="{{ '/observatorio-ia/' | relative_url }}"{% if is_hub %} aria-current="page"{% endif %}>Observatorio</a>
-        <a href="{{ '/ia-al-dia/' | relative_url }}"{% unless is_aula or is_hub %} aria-current="page"{% endunless %}>IA al Día · Global</a>
-        <a href="{{ '/aula-inteligente/' | relative_url }}"{% if is_aula %} aria-current="page"{% endif %}>Aula Inteligente · Educación</a>
-        <a href="{{ '/ia-al-dia/#infografias' | relative_url }}">Infografías</a>
-        {% unless is_aula or is_hub %}<a href="{{ '/ia-al-dia/telemetria/' | relative_url }}">Telemetría</a>{% endunless %}
-        <a href="{{ '/ia-al-dia/acerca/' | relative_url }}">Acerca de</a>
-        <a class="nav-lab" href="{{ '/' | relative_url }}">Arias Data Lab <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
+  {% assign is_aula = false %}
+  {% if page.adl_page == 'aula' or page.categories contains 'aula-inteligente' %}{% assign is_aula = true %}{% endif %}
+  {% assign is_hub = false %}
+  {% if page.adl_page == 'observatorio' %}{% assign is_hub = true %}{% endif %}
+  {% assign adl_route = page.adl_page %}
+  {% unless adl_route %}
+    {% if is_aula %}{% assign adl_route = 'aula-edicion' %}{% else %}{% assign adl_route = 'ia-edicion' %}{% endif %}
+  {% endunless %}
+  {% include adl-navegacion.html route=adl_route %}
 
-  <main>{{ content }}</main>
+  <main id="contenido" tabindex="-1">{{ content }}</main>
 
   <footer class="site-footer">
     <div class="container footer-grid">

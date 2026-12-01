@@ -81,8 +81,10 @@ verify("permalink: /telemetria/" not in source("ia-al-dia/telemetria.md"), "Ruta
 
 layout = source("_layouts/default.html")
 post = source("_layouts/post.html")
+navigation = source("_data/adl_navigation.yml")
+verify("include adl-navegacion.html" in layout, "La plantilla editorial no usa navegación global")
 for endpoint in ("/ia-al-dia/", "/ia-al-dia/acerca/", "/ia-al-dia/telemetria/"):
-    verify(endpoint in layout, f"Falta navegación hacia {endpoint}")
+    verify(endpoint in navigation, f"Falta navegación hacia {endpoint}")
 verify("'/ia-al-dia/'" in post, "No se actualizó el retorno desde una publicación")
 verify('permalink: /observatorio-ia/' in source("observatorio-ia/index.md"), "Falta entrada común al Observatorio")
 verify('permalink: /aula-inteligente/' in source("aula-inteligente/index.md"), "Falta Aula Inteligente")
@@ -124,6 +126,37 @@ if BUILT:
         available = (PUBLIC / image).is_file()
         verify((f'src="/{image}"' in root) == available,
                f"La ranura de {theme} debe aparecer solo con el WebP base")
+    public_pages = [
+        "index.html", "observatorio-ia/index.html", "ia-al-dia/index.html",
+        "ia-al-dia/acerca/index.html", "ia-al-dia/telemetria/index.html",
+        "aula-inteligente/index.html",
+        *(p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*.html")
+          if "_site" not in p.relative_to(ROOT).parts
+          and "adl_page: " in p.read_text(encoding="utf-8").split("</head>", 1)[0]),
+        *(f"ia-al-dia/{slug}/index.html" for slug in ARTICLES),
+    ]
+    for path in dict.fromkeys(public_pages):
+        doc = generated(path)
+        verify(doc.count('class="adl-global"') == 1, f"Falta cabecera global única en {path}")
+        verify('class="adl-home-link" href="/"' in doc, f"La marca debe volver a la raíz en {path}")
+        verify('class="adl-chronicles" href="/cronicas/"' in doc, f"Falta acceso a Crónicas en {path}")
+        verify('class="adl-jump" href="#contenido"' in doc and 'id="contenido"' in doc,
+               f"Falta salto al contenido en {path}")
+        if path != "index.html":
+            crumb = re.search(r'<nav class="adl-crumbs[^>]+>\s*<ol>(.*?)</ol>', doc, re.S)
+            verify(bool(crumb and crumb[1].count('aria-current="page"') == 1),
+                   f"Falta una ruta jerárquica con página actual en {path}")
+            if crumb:
+                for href in re.findall(r'href="([^"]+)"', crumb[1]):
+                    endpoint = urlsplit(href)
+                    verify(endpoint.path.startswith("/"), f"Ancestro sin ruta canónica de {path}: {href}")
+                    target = PUBLIC / unquote(endpoint.path.lstrip("/"))
+                    if target.is_dir():
+                        target /= "index.html"
+                    verify(target.is_file(), f"Ancestro sin publicar de {path}: {href}")
+                    if endpoint.fragment and target.is_file():
+                        verify(f'id="{endpoint.fragment}"' in target.read_text(encoding="utf-8"),
+                               f"Fragmento de ancestro inexistente de {path}: {href}")
     ia = generated("ia-al-dia/index.html")
     aula = generated("aula-inteligente/index.html")
     observatorio = generated("observatorio-ia/index.html")

@@ -1,3 +1,6 @@
+---
+adl_page: cronicas
+---
 <!doctype html>
 <html lang="es-CO">
 <head>
@@ -20,33 +23,15 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../banco-problemas-caribe/assets/favicon-32.png">
   <link rel="stylesheet" href="../assets/brand/adl-tokens.css">
   <link rel="stylesheet" href="cronicas.css">
+
+<link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+<script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 </head>
 <body>
-<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
-<header class="c-header">
-  <div class="c-container c-header__inner">
-    <a class="c-brand" href="../cronicas/" aria-label="Crónicas ADL — Portada de la revista digital">
-      <span class="c-brand__mark">
-        <img src="../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" alt="" width="34" height="34">
-      </span>
-      <span class="c-brand__text">
-        <span class="c-brand__title">Crónicas ADL</span>
-        <span class="c-brand__sub">Arias Data Lab · Historias detrás de la innovación</span>
-      </span>
-    </a>
-    <nav class="c-nav" aria-label="Navegación de Crónicas ADL">
-      <a class="c-nav__link" href="../">Portal ADL</a>
-      <a class="c-nav__link" href="../cronicas/" aria-current="page">Edición 01</a>
-      <a class="c-nav__link" href="../cronicas/el-servidor-del-multiverso/">Crónica 001</a>
-      <a class="c-nav__link" href="../cronicas/de-donde-salio-confortlab/">Crónica 002</a>
-      <button type="button" class="c-theme-btn" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo oscuro">
-        <span aria-hidden="true">◐</span>
-        <span data-theme-label>Modo oscuro</span>
-      </button>
-    </nav>
-  </div>
-</header>
-<main id="contenido">
+{% include adl-navegacion.html %}
+
+
+<main id="contenido" tabindex="-1">
   <section class="c-hero" aria-labelledby="revista-titulo">
     <div class="c-container c-hero__grid">
       <div>
