@@ -18,7 +18,7 @@
         {% include adl-enlaces.html active=active_section home=include.home %}
       </nav>
     </details>
-    <a class="adl-chronicles" href="{{ '/cronicas/' | relative_url }}"{% if route_key == 'cronicas' %} aria-current="page"{% elsif route.context == 'cronicas' %} aria-current="location"{% endif %}>Crónicas<span class="adl-chronicles-suffix"> ADL</span><span aria-hidden="true"> ↗</span></a>
+    <a class="adl-chronicles" href="{{ '/cronicas/' | relative_url }}"{% if route_key == 'cronicas' %} aria-current="page"{% elsif route.context == 'cronicas' %} aria-current="location"{% endif %}><span>Crónicas<span class="adl-chronicles-suffix"> ADL</span></span><span aria-hidden="true">↗</span></a>
   </div>
 </div>
 {% if route %}
