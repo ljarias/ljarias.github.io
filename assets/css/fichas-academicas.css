@@ -1,0 +1,19 @@
+.learning-route {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  padding-inline-start: 1.6rem;
+  margin-block: 1rem;
+}
+.learning-route li {
+  min-width: 0;
+  padding: .9rem;
+  border: 1px solid #c7dbe7;
+  border-top: 4px solid #087f8c;
+  border-radius: 6px;
+  background: #f4fafb;
+  color: #102a43;
+}
+.learning-route li::marker { color: #102a43; font-weight: 750; }
+.learning-route h3 { margin-block: 0 .5rem; }
+.learning-route p:last-child { margin-bottom: 0; }

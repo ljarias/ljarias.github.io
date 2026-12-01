@@ -1,0 +1,393 @@
+[
+  {
+    "title": "IA al Día",
+    "group": "ecosistema",
+    "state": "publicados",
+    "scope": "conocimiento",
+    "lifecycle": "produccion",
+    "nature": "divulgacion",
+    "access": "publico",
+    "category": "Noticias globales de IA",
+    "stage": "Publicado",
+    "icon": "brain-circuit",
+    "nature_label": "Divulgación",
+    "access_label": "Público",
+    "summary": "Noticias semanales de inteligencia artificial de interés mundial: investigación, modelos, industria, regulación y sociedad.",
+    "links": [
+      {
+        "url": "/ia-al-dia/",
+        "label": "Abrir observatorio"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/ia-al-dia/"
+  },
+  {
+    "title": "Aula Inteligente",
+    "group": "ecosistema",
+    "state": "publicados",
+    "scope": "conocimiento",
+    "lifecycle": "produccion",
+    "nature": "divulgacion",
+    "access": "publico",
+    "category": "Noticias de IA educativa",
+    "stage": "Publicado",
+    "icon": "graduation-cap",
+    "nature_label": "Divulgación",
+    "access_label": "Público",
+    "summary": "Noticias diarias sobre inteligencia artificial en el sector educativo: docencia, aprendizaje, evaluación e instituciones.",
+    "links": [
+      {
+        "url": "/aula-inteligente/",
+        "label": "Visitar recurso"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/aula-inteligente/"
+  },
+  {
+    "title": "Justicia, Sociedad & Ciudadanía",
+    "group": "investigaciones",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "investigacion-aplicada",
+    "access": "publico",
+    "category": "Ciudadanía y pensamiento crítico",
+    "stage": "Prototipo disponible",
+    "icon": "graduation-cap",
+    "nature_label": "Investigación aplicada",
+    "access_label": "Público",
+    "summary": "Trabajo de maestría para educación media. Coautoría de Leonardo Arias Alemán y Lissette Cárdenas Guzmán.",
+    "links": [
+      {
+        "url": "/experiencias/justicia-sociedad-ciudadania/",
+        "label": "Ver ficha académica"
+      }
+    ]
+  },
+  {
+    "title": "Ruta digital: datos, IA y participación",
+    "group": "investigaciones",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "investigacion-aplicada",
+    "access": "publico",
+    "category": "Didáctica digital",
+    "stage": "Prototipo disponible",
+    "icon": "graduation-cap",
+    "nature_label": "Investigación aplicada",
+    "access_label": "Público",
+    "summary": "Prototipo para grado 11 de Leonardo Arias y Luis Yepes, Universidad Tecnológica de Bolívar · 2026.",
+    "links": [
+      {
+        "url": "/experiencias/ruta-digital/",
+        "label": "Ver ficha académica"
+      }
+    ]
+  },
+  {
+    "title": "Constructor Visual de Chatbots",
+    "group": "abiertas",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "produccion",
+    "nature": "recurso-abierto",
+    "access": "publico",
+    "category": "Tecnología educativa",
+    "stage": "Publicado",
+    "icon": "bot",
+    "nature_label": "Recurso educativo abierto",
+    "access_label": "Público",
+    "summary": "Crea chatbots offline con árboles de decisión o preguntas frecuentes. Utilizado en experiencias educativas del INEM.",
+    "links": [
+      {
+        "url": "/herramientas/constructor-chatbots/",
+        "label": "Abrir herramienta"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/herramientas/constructor-chatbots/"
+  },
+  {
+    "title": "ADL Acceso Escolar",
+    "group": "pilotos",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "produccion",
+    "nature": "piloto-institucional",
+    "access": "restringido",
+    "category": "Gestión educativa",
+    "stage": "Piloto operativo",
+    "icon": "shield-check",
+    "nature_label": "Piloto institucional",
+    "access_label": "Restringido",
+    "summary": "Control de ingreso y asistencia escolar en piloto institucional. Acceso mediante credenciales; nuevos módulos aún en pruebas.",
+    "links": [
+      {
+        "url": "/arias-data-lab/productos/acceso-escolar-inem.html",
+        "label": "Ver ficha pública"
+      },
+      {
+        "url": "https://inemsimonbolivarsm.edu.co/acceso-escolar/",
+        "label": "Acceso institucional"
+      }
+    ],
+    "visible_url": "URL de acceso: inemsimonbolivarsm.edu.co/acceso-escolar/"
+  },
+  {
+    "title": "ADL Analítica Saber",
+    "group": "pilotos",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "piloto-institucional",
+    "access": "restringido",
+    "category": "Analítica educativa",
+    "stage": "Acceso institucional",
+    "icon": "chart-column",
+    "nature_label": "Piloto institucional",
+    "access_label": "Restringido",
+    "summary": "Consulta institucional de resultados Saber 11. Requiere credenciales; la conciliación de datos y la auditoría integral siguen pendientes.",
+    "links": [
+      {
+        "url": "/arias-data-lab/productos/analitica-saber.html",
+        "label": "Ver ficha pública"
+      },
+      {
+        "url": "https://inemsimonbolivarsm.edu.co/icfes-inem/login.php",
+        "label": "Acceder al tablero"
+      }
+    ],
+    "visible_url": "URL de acceso: inemsimonbolivarsm.edu.co/icfes-inem/login.php"
+  },
+  {
+    "title": "Red Piezométrica",
+    "group": "ecosistema",
+    "state": "publicados",
+    "scope": "empresarial",
+    "lifecycle": "desarrollo",
+    "nature": "demostracion",
+    "access": "publico",
+    "category": "Datos ambientales",
+    "stage": "Demo publicada",
+    "icon": "droplets",
+    "nature_label": "Demostración",
+    "access_label": "Público",
+    "summary": "Demostración de consulta y visualización del monitoreo hídrico. No certifica conexión a datos operativos.",
+    "links": [
+      {
+        "url": "/proyectos/red-piezometrica/",
+        "label": "Ver ficha pública"
+      },
+      {
+        "url": "/proyectos/red-piezometrica/demo.html",
+        "label": "Ver demostración"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/proyectos/red-piezometrica/demo.html"
+  },
+  {
+    "title": "Portal Arias Data Lab",
+    "group": "ecosistema",
+    "state": "publicados",
+    "scope": "conocimiento",
+    "lifecycle": "produccion",
+    "nature": "divulgacion",
+    "access": "publico",
+    "category": "Portal corporativo",
+    "stage": "Publicado",
+    "icon": "house",
+    "nature_label": "Divulgación",
+    "access_label": "Público",
+    "summary": "Sitio corporativo con soluciones, proyectos, experiencias y recursos educativos.",
+    "links": [
+      {
+        "url": "/",
+        "label": "Visitar portal"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/"
+  },
+  {
+    "title": "Banco de Problemas del Caribe",
+    "group": "abiertas",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "produccion",
+    "nature": "recurso-abierto",
+    "access": "publico",
+    "category": "Docencia universitaria",
+    "stage": "Publicado",
+    "icon": "database",
+    "nature_label": "Recurso educativo abierto",
+    "access_label": "Público",
+    "summary": "Retos contextualizados para practicar bases de datos y pensamiento computacional.",
+    "links": [
+      {
+        "url": "/banco-problemas-caribe/",
+        "label": "Explorar recursos"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/banco-problemas-caribe/"
+  },
+  {
+    "title": "Del diagrama al chatbot",
+    "group": "ecosistema",
+    "state": "publicados",
+    "scope": "academico",
+    "lifecycle": "produccion",
+    "nature": "recurso-abierto",
+    "access": "publico",
+    "category": "Experiencia educativa",
+    "stage": "Publicada",
+    "icon": "workflow",
+    "nature_label": "Recurso educativo abierto",
+    "access_label": "Público",
+    "summary": "Experiencia académica sobre árboles de decisión y construcción visual de chatbots sin internet.",
+    "links": [
+      {
+        "url": "/experiencias/chatbots-offline/",
+        "label": "Leer experiencia"
+      }
+    ],
+    "visible_url": "URL de acceso: ljarias.github.io/experiencias/chatbots-offline/"
+  },
+  {
+    "title": "INEM Analítica Académica",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "piloto-institucional",
+    "access": "restringido",
+    "category": "Investigación aplicada · Analítica educativa",
+    "stage": "Piloto institucional",
+    "icon": "chart-column",
+    "nature_label": "Piloto institucional",
+    "access_label": "Restringido",
+    "summary": "Herramienta piloto para explorar calificaciones por áreas, asignaturas, grados y grupos, y apoyar el análisis docente en comisiones de evaluación. Su desarrollo responde a una necesidad institucional, no a una oferta comercial. La información de estudiantes permanece restringida.",
+    "access_note": "Acceso institucional restringido · Sin demostración pública"
+  },
+  {
+    "title": "INEM Explora IA",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "piloto-institucional",
+    "access": "restringido",
+    "category": "IA local · INEM",
+    "stage": "Estabilización local",
+    "icon": "brain-circuit",
+    "nature_label": "Piloto institucional",
+    "access_label": "Restringido",
+    "summary": "Asistente de IA en red local del colegio. Se estabiliza la autenticación y el RAG para su demostración.",
+    "access_note": "Plataforma institucional restringida",
+    "links": [
+      {
+        "url": "/experiencias/inem-explora-ia/",
+        "label": "Leer la crónica de investigación"
+      }
+    ]
+  },
+  {
+    "title": "Confort Térmico Educativo",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "investigacion-aplicada",
+    "access": "no-publico",
+    "category": "Analítica escolar",
+    "stage": "Pruebas locales v0.3",
+    "icon": "thermometer",
+    "nature_label": "Investigación aplicada",
+    "access_label": "Sin acceso público",
+    "summary": "Un mismo tablero de confort térmico para aulas, oficinas y hogar, organizado por sedes, espacios y perfiles de evaluación. Pruebas locales con datos sintéticos; sin acceso público confirmado.",
+    "access_note": "Sin URL pública confirmada"
+  },
+  {
+    "title": "Leo, argumento y mejoro",
+    "group": "investigaciones",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "investigacion-aplicada",
+    "access": "restringido",
+    "category": "Lectura crítica",
+    "stage": "Piloto restringido",
+    "icon": "book-open",
+    "nature_label": "Investigación aplicada",
+    "access_label": "Restringido",
+    "summary": "Prototipo de lectura crítica y escritura argumentativa. El titular también lo menciona como «Leo, aprendo y mejoro».",
+    "links": [
+      {
+        "url": "/experiencias/leo-argumento-y-mejoro/",
+        "label": "Ver ficha académica"
+      }
+    ]
+  },
+  {
+    "title": "Inventarios tecnológicos INEM",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "produccion",
+    "nature": "solucion-institucional",
+    "access": "restringido",
+    "category": "Gestión institucional",
+    "stage": "Operación recurrente",
+    "icon": "monitor",
+    "nature_label": "Solución institucional",
+    "access_label": "Restringido",
+    "summary": "Diagnóstico y registro de salas informáticas mediante un procedimiento institucional recurrente.",
+    "access_note": "Sin URL pública confirmada"
+  },
+  {
+    "title": "Informe ICFES Santa Marta",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "academico",
+    "lifecycle": "desarrollo",
+    "nature": "investigacion-aplicada",
+    "access": "no-publico",
+    "category": "Investigación de datos",
+    "stage": "En investigación",
+    "icon": "chart-column",
+    "nature_label": "Investigación aplicada",
+    "access_label": "Sin acceso público",
+    "summary": "Investigación y conciliación de resultados Saber 11 con fuentes oficiales.",
+    "access_note": "Sin URL pública confirmada"
+  },
+  {
+    "title": "Nexo47 (antes ConectaU)",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "conocimiento",
+    "lifecycle": "desarrollo",
+    "nature": "experimentacion",
+    "access": "no-publico",
+    "category": "Plataforma social",
+    "stage": "Por verificar",
+    "icon": "users",
+    "nature_label": "Exploración técnica",
+    "access_label": "Sin acceso público",
+    "summary": "Plataforma social con revisión técnica y de acceso pendientes antes de anunciar disponibilidad.",
+    "access_note": "Sin URL pública confirmada"
+  },
+  {
+    "title": "OptiPC",
+    "group": "ecosistema",
+    "state": "desarrollo",
+    "scope": "conocimiento",
+    "lifecycle": "desarrollo",
+    "nature": "experimentacion",
+    "access": "no-publico",
+    "category": "Optimización de equipos",
+    "stage": "Por verificar",
+    "icon": "monitor",
+    "nature_label": "Exploración técnica",
+    "access_label": "Sin acceso público",
+    "summary": "Prototipo histórico de mantenimiento de equipos. Pendiente validar archivos y funcionamiento.",
+    "access_note": "Sin URL pública confirmada"
+  }
+]

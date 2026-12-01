@@ -121,6 +121,16 @@ Recepción y presupuestos en [ADL-CX-CIERRE-PENDIENTES-01](https://drive.google.
 - Mantener en una fila compacta los enlaces contextuales del Banco de Problemas, Crónicas y el Observatorio. En herramientas, artículos y fichas, conservar los índices y acciones particulares dentro del contenido. Las aplicaciones institucionales enlazadas mantienen sus propias reglas.
 - Usar el [inventario de productos](docs/INVENTARIO_PRODUCTOS.md) para alinear catálogo y fichas. Separar la identidad de la solución y la institución piloto. Marcar nombres de trabajo, evidencia, madurez y requisitos de adaptación. Reservar las demostraciones públicas para ejemplos sintéticos revisados.
 
+## Política de visibilidad editorial
+
+La vitrina pública muestra soluciones, investigaciones, experiencias, herramientas y prototipos pertinentes cuya divulgación está autorizada. La ficha distingue su madurez, el alcance público y las condiciones de acceso al recurso.
+
+Los proyectos en pausa, suspendidos, retirados o sin actividad y autorización de divulgación quedan en los registros de continuidad. Sus fichas históricas y rutas se conservan. Las tarjetas, filtros, leyendas y cifras de la vitrina se basan en las iniciativas visibles y excluyen las entradas históricas.
+
 ## Continuidad
 
 Fuentes del portal: [README del portal](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/README.md), [tokens](assets/brand/adl-tokens.css), [identidad oficial](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/assets/brand/logo/v4.0/README.md) y estándar ADL–INEM en `proyectos-estado-maestro`. AVI-01 aporta una cronología legible y el diseño de su contrato de datos. Toda integración de datos privados requiere una proyección pública revisada.
+
+### Fuente de la vitrina y del portafolio
+
+Productos y Portafolio comparten el registro público, las tarjetas y los filtros. Productos agrupa la selección por investigaciones educativas, pilotos, herramientas abiertas y otros proyectos. Portafolio conserva su organización por etapa. Los iconos reutilizan el conjunto SVG de ADL y los enlaces conducen a las fichas o recursos canónicos.

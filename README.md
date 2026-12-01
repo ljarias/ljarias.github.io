@@ -21,6 +21,12 @@ Este repositorio público reúne el portal profesional, recursos educativos, el 
 
 El portal antiguo `/arias-data-lab/` sigue accesible como redirección hacia la portada raíz. El catálogo y las fichas de productos **no se han movido**.
 
+## Investigación educativa aplicada
+
+El [inventario de proyectos educativos](docs/INVENTARIO_PROYECTOS_EDUCATIVOS.md) documenta autoría, naturaleza, alcance y fuentes de las fichas enlazadas desde Educación y el portafolio académico. El filtro Investigación aplicada conserva la distinción entre acceso a una ficha, acceso al prototipo y estado de madurez.
+
+La [política de visibilidad editorial](DESIGN.md#política-de-visibilidad-editorial) delimita qué se muestra en Productos y en el portafolio. El [registro histórico de productos](docs/INVENTARIO_PRODUCTOS.md#registro-histórico-y-de-planificación) conserva la trazabilidad de las entradas archivadas y planificadas.
+
 ## Observatorio de IA: dos líneas editoriales
 
 El **Observatorio de IA** es el punto de entrada común, no una fusión de archivos ni de automatizaciones:

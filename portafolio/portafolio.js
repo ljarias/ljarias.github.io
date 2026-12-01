@@ -24,6 +24,25 @@
     .toLocaleLowerCase("es")
     .trim();
 
+  const countBy = (field, value) => value === "todos"
+    ? cards.length
+    : cards.filter((card) => card.dataset[field] === value).length;
+  for (const button of buttons) {
+    button.querySelector("[data-catalog-count]").textContent = " (" + countBy("state", button.dataset.filter) + ")";
+  }
+  for (const button of scopes) {
+    button.querySelector("[data-catalog-count]").textContent = " · " + countBy("scope", button.dataset.scope);
+  }
+  for (const counter of document.querySelectorAll("[data-lifecycle-count]")) {
+    counter.textContent = countBy("lifecycle", counter.dataset.lifecycleCount);
+  }
+
+  for (const counter of document.querySelectorAll("[data-state-count]")) {
+    counter.textContent = (counter.dataset.countPrefix || "") + countBy("state", counter.dataset.stateCount);
+  }
+  const summary = document.getElementById("portfolio-summary");
+  if (summary) summary.hidden = false;
+
   let active = "todos";
   let selectedScope = "todos";
   const update = () => {

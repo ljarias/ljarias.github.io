@@ -12,44 +12,43 @@ adl_page: productos
 
 <link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
 <script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
-</head><body>
+<link rel="stylesheet" href="/arias-data-lab/architecture.css?v=1.4">
+<link rel="stylesheet" href="/portafolio/portafolio.css?v=2.7">
+<script defer src="/portafolio/portafolio.js?v=2.4"></script>
+</head><body class="adl-portfolio adl-vitrina">
 {% include adl-navegacion.html %}
 
 <main id="contenido" tabindex="-1">
 <section class="product-page-hero"><div class="container">
-  <p class="eyebrow">PORTAFOLIO DE SOLUCIONES</p>
+  <p class="eyebrow">VITRINA DE ARIAS DATA LAB</p>
   <h1>Productos y soluciones</h1>
-  <p>Software aplicado a necesidades concretas. Consulta qué se usa en un piloto, qué puede explorarse como herramienta abierta y qué permanece en desarrollo o en archivo.</p>
-  <div class="hero-underline" aria-hidden="true"></div>
+  <p>Explora la selección pública de soluciones, investigaciones, experiencias y herramientas de Arias Data Lab.</p>
+  <a class="button button-primary" href="/portafolio/#catalogo">Ver el portafolio completo <span aria-hidden="true">↗</span></a>
 </div></section>
-<section class="product-body"><div class="container">
-  <section class="detail-section" aria-labelledby="pilotos"><h2 id="pilotos">Soluciones educativas con experiencia piloto</h2>
-    <div class="public-product-grid">
-      <article class="public-product-card"><span class="product-small-label">ANALÍTICA EDUCATIVA · EXPERIENCIA PILOTO</span>
-        <h3>ADL Analítica Saber</h3><p>Visualizaciones para interpretar resultados Saber 11 por áreas y grupos. El INEM Simón Bolívar es el referente del piloto.</p>
-        <span class="availability">Nombre de trabajo · Adaptación por evaluar</span>
-        <a class="product-detail-link" href="analitica-saber.html">Conocer Analítica Saber ↗</a>
-      </article>
-      <article class="public-product-card"><span class="product-small-label">ASISTENCIA · PILOTO OPERATIVO · SEGUIMIENTO EN PRUEBAS</span>
-        <h3>ADL Acceso Escolar</h3><p>Registro de entrada y salida, asistencia de clase y consultas institucionales. Las alertas y el seguimiento ampliado permanecen en pruebas.</p>
-        <span class="availability">Nombre de trabajo · Piloto institucional INEM</span>
-        <a class="product-detail-link" href="acceso-escolar-inem.html">Conocer Acceso Escolar ↗</a>
-      </article>
-    </div>
-  </section>
-  <section class="detail-section" aria-labelledby="abiertas"><h2 id="abiertas">Herramientas abiertas</h2>
-    <p><a href="/herramientas/constructor-chatbots/">Constructor Visual de Chatbots</a> · <a href="/banco-problemas-caribe/">Banco de Problemas del Caribe</a></p>
-  </section>
-  <section class="detail-section" aria-labelledby="prototipos"><h2 id="prototipos">Prototipos y demostraciones</h2>
-    <p>Explora los prototipos y demostraciones del <a href="/portafolio/#catalogo">portafolio de proyectos</a>. Los estados de cada ficha distinguen desarrollo, piloto y alcance de la demostración.</p>
-  </section>
-  <section class="detail-section" aria-labelledby="pausa"><h2 id="pausa">Proyectos en pausa</h2>
-    <p>Carteriva Nova conserva su ficha de continuidad. Una eventual reactivación requiere decisión del titular.</p>
-  </section>
-  <section class="detail-section" aria-labelledby="suspendidos"><h2 id="suspendidos">Archivo de proyectos suspendidos o retirados</h2>
-    <p>Carteriva PHP fue retirada del desarrollo. <a href="prestamos-saas.html">Consultar la ficha histórica de Carteriva</a>.</p>
-  </section>
-</div></section>
+
+<div class="container main-catalog">
+  {% include adl-filtros-catalogo.html %}
+  <div id="portfolio-list">
+    <section class="catalog-section catalog-academic" data-section="investigaciones" aria-labelledby="investigaciones">
+      <div class="section-top"><h2 id="investigaciones">Investigaciones educativas</h2></div>
+      <div class="catalog-grid">{% include adl-tarjetas-catalogo.html field="group" value="investigaciones" %}</div>
+    </section>
+    <section class="catalog-section" data-section="pilotos" aria-labelledby="pilotos">
+      <div class="section-top"><h2 id="pilotos">Soluciones educativas con experiencia piloto</h2></div>
+      <div class="catalog-grid">{% include adl-tarjetas-catalogo.html field="group" value="pilotos" %}</div>
+    </section>
+    <section class="catalog-section" data-section="abiertas" aria-labelledby="abiertas">
+      <div class="section-top"><h2 id="abiertas">Herramientas abiertas</h2></div>
+      <div class="catalog-grid">{% include adl-tarjetas-catalogo.html field="group" value="abiertas" %}</div>
+    </section>
+    <section class="catalog-section" data-section="ecosistema" aria-labelledby="prototipos">
+      <div class="section-top"><h2 id="prototipos">Proyectos, prototipos y recursos</h2></div>
+      <div class="catalog-grid">{% include adl-tarjetas-catalogo.html field="group" value="ecosistema" %}</div>
+    </section>
+  </div>
+  <div class="no-results" id="portfolio-empty" hidden><h2>No encontramos proyectos con esos filtros.</h2><p>Prueba con otra palabra o utiliza «Limpiar filtros».</p></div>
+  <span id="pausa" aria-hidden="true"></span><span id="suspendidos" aria-hidden="true"></span>
+</div>
 </main>
 <footer class="site-footer"><div class="container footer-main"><div class="footer-logo"><img src="../../assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg" alt="Arias-Data-Lab" width="120" height="90" loading="lazy"><div><strong>Arias-Data-Lab</strong><p>Tecnología con criterio humano.</p></div></div><nav aria-label="Enlaces del pie de página"><a href="../../">Portal corporativo</a><a href="./">Productos</a><a href="../../banco-problemas-caribe/">Recursos educativos</a></nav></div><div class="container footer-bottom"><span>© 2026 Arias-Data-Lab · Santa Marta, Colombia</span><span>Desarrollo y autoría: Leonardo Arias-Alemán</span></div></footer>
 </body></html>

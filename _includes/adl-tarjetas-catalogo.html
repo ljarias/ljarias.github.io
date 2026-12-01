@@ -1,0 +1,30 @@
+{% assign catalog_products = site.data.adl_catalogo | where: include.field, include.value %}
+{% for entry in catalog_products %}
+  <article class="catalog-card" data-state="{{ entry.state }}" data-scope="{{ entry.scope }}" data-lifecycle="{{ entry.lifecycle }}" data-naturaleza="{{ entry.nature }}" data-acceso="{{ entry.access }}">
+    <div class="card-head">
+      <span class="category">{{ entry.category | escape }}</span>
+      <span class="status {% if entry.lifecycle == 'produccion' %}ok{% else %}review{% endif %} lifecycle-{{ entry.lifecycle }}">
+        <svg class="adl-stage-icon" aria-hidden="true" focusable="false"><use href="{{ '/arias-data-lab/ui-icons.svg' | relative_url }}#stage-{% if entry.lifecycle == 'produccion' %}live{% else %}build{% endif %}"></use></svg>
+        <span>{{ entry.stage | escape }}</span>
+      </span>
+    </div>
+    <div class="adl-card-topic">
+      <svg class="adl-ui-icon" aria-hidden="true" focusable="false"><use href="{{ '/arias-data-lab/ui-icons.svg' | relative_url }}#{{ entry.icon }}"></use></svg>
+      {% case entry.scope %}{% when 'academico' %}Académico{% when 'empresarial' %}Comercial y consultoría{% else %}Conocimiento{% endcase %}
+    </div>
+    <h3>{{ entry.title | escape }}</h3>
+    <div class="adl-card-meta" aria-label="Clasificación y acceso"><span>{{ entry.nature_label | escape }}</span><span>{{ entry.access_label | escape }}</span></div>
+    <p>{{ entry.summary | escape }}</p>
+    <div class="card-foot">
+      {% for link in entry.links %}
+        {% if link.url contains '://' %}
+          <a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>
+        {% else %}
+          <a href="{{ link.url | relative_url }}" aria-label="{{ link.label | escape }}: {{ entry.title | escape }}">{{ link.label | escape }}</a>
+        {% endif %}
+      {% endfor %}
+      {% if entry.visible_url and include.show_urls %}<small class="adl-public-url">{{ entry.visible_url | escape }}</small>{% endif %}
+      {% if entry.access_note %}<span class="no-link">{{ entry.access_note | escape }}</span>{% endif %}
+    </div>
+  </article>
+{% endfor %}

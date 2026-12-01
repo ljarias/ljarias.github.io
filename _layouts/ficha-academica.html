@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102A43">
+  <meta name="description" content="{{ page.description | escape }}">
+  <title>{{ page.title | escape }} | Arias Data Lab</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/arias-data-lab/portal.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/arias-data-lab/productos/productos.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+  {% if page.learning_route %}<link rel="stylesheet" href="{{ '/assets/css/fichas-academicas.css' | relative_url }}">{% endif %}
+  <script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
+</head>
+<body>
+  {% include adl-navegacion.html %}
+  <main id="contenido" tabindex="-1">
+    <div class="product-page-hero product-detail-hero">
+      <div class="container">
+        <p class="eyebrow">Investigación educativa aplicada</p>
+        <h1>{{ page.title | escape }}</h1>
+        <p>{{ page.description | escape }}</p>
+        {% if page.byline %}<p><strong>{{ page.byline | escape }}</strong></p>{% endif %}
+      </div>
+    </div>
+    <div class="product-body">
+      <article class="container">
+        {{ content }}
+        <p><a href="{{ '/portafolio/#catalogo' | relative_url }}">Volver al portafolio</a></p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
