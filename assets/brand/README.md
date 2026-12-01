@@ -17,6 +17,16 @@ El titular aprobó la reconstrucción vectorial multicolor basada en su PNG orig
 
 Ver [guía de uso y verificación](logo/v4.0/README.md) y [manifest.json](logo/v4.0/manifest.json) para confirmar integridad.
 
+## Reutilización de archivos de marca
+
+Las piezas gráficas deben insertar el archivo canónico de la marca o una variante aprobada. Los generadores gráficos y las herramientas de IA no deben reconstruir, redibujar, vectorizar ni reinterpretar el logotipo, el isotipo o el monograma ADL. Cuando el generador no pueda insertar el archivo original, preparar el arte sin marca y añadir el archivo canónico en composición.
+
+## Adenda v4.1 · Monograma complementario
+
+**Estado: candidato con aprobación conceptual.** La incorporación definitiva requiere cotejar el kit y su manifiesto, validar los archivos y la muestra de convivencia, y obtener autorización de fusión.
+
+El monograma es un recurso complementario de uso selectivo. El logo maestro v4.0 sigue siendo la firma principal y el isotipo cuadrado v4.0 conserva su función en navegación e iconos. Las siglas ADL que forman parte de textos siguen como texto accesible. El registro de variantes y la ruta de distribución se documentarán a partir del kit verificado.
+
 ## Identidad
 
 **Nombre:** Arias-Data-Lab  
