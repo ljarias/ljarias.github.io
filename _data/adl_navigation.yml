@@ -14,11 +14,14 @@ pages:
   acceso: {title: ADL Acceso Escolar, trail: [proyectos, productos]}
   red: {title: Red piezométrica, url: /proyectos/red-piezometrica/, trail: [investigacion]}
   red-demo: {title: Demostración, trail: [investigacion, red]}
-  icfes: {title: Tablero ICFES INEM, url: /proyectos/tablero-icfes-inem/, trail: [educacion]}
+  icfes: {title: ADL Analítica Saber · piloto INEM, url: /proyectos/tablero-icfes-inem/, trail: [educacion]}
   icfes-demo: {title: Demostración, trail: [educacion, icfes]}
   chatbots: {title: Experiencia de chatbots offline, trail: [proyectos]}
   inem: {title: INEM Explora IA, url: /experiencias/inem-explora-ia/, trail: [educacion]}
   inem-archivo: {title: Versión 1.0, trail: [educacion, inem]}
+  justicia-sociedad: {title: "Justicia, Sociedad & Ciudadanía", trail: [educacion, portafolio]}
+  ruta-digital: {title: "Ruta digital: datos, IA y participación", trail: [educacion, portafolio]}
+  leo-investigacion: {title: "Leo, argumento y mejoro", trail: [educacion, portafolio]}
   herramientas: {title: Constructor Visual de Chatbots, url: /herramientas/constructor-chatbots/, trail: [educacion]}
   herramienta-faq: {title: Constructor FAQ, trail: [educacion, herramientas]}
   herramienta-arbol: {title: Constructor de árbol de decisiones, trail: [educacion, herramientas]}

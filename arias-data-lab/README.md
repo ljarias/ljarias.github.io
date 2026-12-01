@@ -16,7 +16,7 @@ Sitio: https://ljarias.github.io/arias-data-lab/
 ## Contenido verificable
 
 - IA al Día y Banco de Problemas tienen páginas públicas dentro del mismo sitio.
-- IA al Día y Banco de Problemas tienen recursos públicos; Red Piezométrica cuenta con una demostración. **Tablero ICFES INEM** tiene [acceso institucional publicado](https://inemsimonbolivarsm.edu.co/icfes-inem/login.php) con autenticación obligatoria, mientras que su conciliación de datos y QA permanecen pendientes. Préstamos SaaS y Acceso Escolar INEM se documentan por separado según sus estados de operación y acceso.
+- IA al Día y Banco de Problemas tienen recursos públicos; Red Piezométrica cuenta con una demostración. **ADL Analítica Saber**, con antecedente en el Tablero ICFES INEM, tiene [acceso institucional publicado](https://inemsimonbolivarsm.edu.co/icfes-inem/login.php) con autenticación obligatoria, mientras que su conciliación de datos y QA permanecen pendientes. Préstamos SaaS y ADL Acceso Escolar se documentan por separado según sus estados de operación y acceso.
 - La sección de perfil enlaza a la presentación académica y profesional publicada en el Banco de Problemas.
 - Contacto: correo ya publicado previamente en la sección Acerca de de IA al Día.
 
@@ -66,7 +66,7 @@ La edición se basó en un PDF de 4 páginas entregado por el titular (**no publ
 Se incorpora `/arias-data-lab/productos/` con fichas independientes para:
 
 - `productos/prestamos-saas.html`: Préstamos SaaS, gestión de clientes, préstamos, pagos y cartera.
-- `productos/acceso-escolar-inem.html`: Acceso Escolar INEM, control de ingreso y asistencia.
+- `productos/acceso-escolar-inem.html`: ADL Acceso Escolar, control de ingreso y asistencia con piloto INEM.
 
 Ambos proyectos siguen como **repositorios privados** en GitHub. El portal principal ahora los presenta dentro de «Productos y soluciones», con enlaces exclusivamente a estas fichas públicas y no a GitHub privado. «Recursos y proyectos abiertos» mantiene solo enlaces públicos.
 

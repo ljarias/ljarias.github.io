@@ -156,3 +156,4 @@
 .adl-portfolio .adl-card-meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
 .adl-portfolio .adl-card-meta span{display:inline-flex;align-items:center;min-height:28px;padding:4px 9px;border:1px solid #bdd3dd;border-radius:7px;background:#f0f6f9;color:#23475c;font-size:.72rem;font-weight:700;line-height:1.35}
 .adl-portfolio .adl-card-meta span:last-child{background:#fff;border-color:#9ab6c3;color:#25475a}
+.adl-stage-legend [data-lifecycle-count]:empty { display: none; }

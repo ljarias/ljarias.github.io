@@ -74,7 +74,8 @@ jobs:
           assert m and not re.search(r"\bhidden(?:\s|=|>)", m.group(0)), (
               "La búsqueda de proyectos no se habilitó en el navegador"
           )
-          assert "20 proyectos encontrados" in markup, "La aplicación de filtros no inicializó"
+          count = len(re.findall(r'class="catalog-card"\s+data-state=', markup))
+          assert count > 0 and f"{count} proyectos encontrados" in markup, "Los filtros deben contar las tarjetas del catálogo"
           for filename in ("portada-desktop.png", "portada-movil.png", "portafolio-movil.png"):
               image = Path("qa-capturas") / filename
               assert image.is_file() and image.stat().st_size > 5000, (

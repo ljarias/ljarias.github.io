@@ -183,6 +183,9 @@ if BUILT:
         "arias-data-lab/productos/prestamos-saas.html",
         "arias-data-lab/productos/acceso-escolar-inem.html",
         "banco-problemas-caribe/index.html",
+        "experiencias/justicia-sociedad-ciudadania/index.html",
+        "experiencias/ruta-digital/index.html",
+        "experiencias/leo-argumento-y-mejoro/index.html",
     ):
         doc = generated(path)
         parser = LinkParser()
