@@ -1,5 +1,5 @@
 const globalNavigation = document.querySelector(".adl-global");
-const globalMenu = globalNavigation?.querySelector(".adl-menu");
+const globalMenu = globalNavigation?.querySelector(".adl-global-menu");
 
 globalMenu?.addEventListener("keydown", (event) => {
   if (event.key !== "Escape" || !globalMenu.open) return;
