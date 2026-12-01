@@ -6,6 +6,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from collections import Counter
 import re
+import json
+from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "portafolio/index.html"
@@ -48,6 +50,25 @@ def main():
     html = HTML.read_text(encoding="utf-8")
     css = CSS.read_text(encoding="utf-8")
     js = JS.read_text(encoding="utf-8")
+    data = json.loads((ROOT / "_data/adl_catalogo.json").read_text(encoding="utf-8"))
+    filters = (ROOT / "_includes/adl-filtros-catalogo.html").read_text(encoding="utf-8")
+    html = html.replace("{% include adl-filtros-catalogo.html %}", filters)
+    for state in ("publicados", "desarrollo"):
+        cards = []
+        for entry in data:
+            if entry["state"] != state:
+                continue
+            attributes = " ".join(f'data-{name}="{entry[key]}"' for name, key in
+                                  (("state", "state"), ("scope", "scope"), ("lifecycle", "lifecycle"),
+                                   ("naturaleza", "nature"), ("acceso", "access")))
+            links = "".join(f'<a href="{escape(link["url"])}">{escape(link["label"])}</a>'
+                            for link in entry.get("links", []))
+            url = f'<small class="adl-public-url">{escape(entry.get("visible_url", ""))}</small>' if entry.get("visible_url") else ""
+            cards.append(f'<article class="catalog-card" {attributes}><h3>{escape(entry["title"])}</h3>'
+                         f'<div class="adl-card-meta"></div><p>{escape(entry["summary"])}</p>'
+                         f'<div class="card-foot">{links}{url}</div></article>')
+        html = html.replace('{% include adl-tarjetas-catalogo.html field="state" value="' + state +
+                            '" show_urls=true %}', "\n".join(cards))
     doc = Inspector()
     shared = (ROOT / "_includes/adl-navegacion.html").read_text(encoding="utf-8")
     doc.feed(html.replace("{% include adl-navegacion.html %}", shared))
@@ -67,9 +88,9 @@ def main():
         check(f'#' + symbol in html, f"Icono de etapa no referenciado: {symbol}")
     check(len(re.findall(r'class="adl-stage-legend"', html)) == 1,
           "Falta la leyenda visual de las dos etapas visibles")
-    check(html.count('class="adl-stage-icon"') >= 4,
+    check(html.count('class="adl-stage-icon"') == 2,
           "Faltan iconos en leyenda o tarjetas")
-    check('portafolio.css?v=2.6' in html, "Versión de estilos de estados desactualizada")
+    check('portafolio.css?v=2.7' in html, "Versión de estilos de estados desactualizada")
     project_cards = [
         m.group(0) for m in re.finditer(
             r'<article class="catalog-card"[^>]*>.*?</article>', html, re.S
@@ -84,6 +105,14 @@ def main():
         check('data-lifecycle="desarrollo"' in matching[0],
               f"{name} no puede presentarse como producción certificada")
     products = (ROOT / "arias-data-lab/productos/index.html").read_text(encoding="utf-8")
+    groups = ("investigaciones", "pilotos", "abiertas", "ecosistema")
+    for group in groups:
+        check(f'field="group" value="{group}"' in products, f"Falta bloque de vitrina: {group}")
+    check(all(e["group"] in groups for e in data), "Proyecto visible sin bloque de vitrina")
+    check(sum(e["group"] == "investigaciones" for e in data) == 3, "El bloque académico debe tener tres fichas")
+    check(sum(e["group"] == "abiertas" for e in data) == 2, "Faltan herramientas abiertas")
+    check("include adl-filtros-catalogo.html" in products and 'href="/portafolio/#catalogo"' in products,
+          "La vitrina debe compartir filtros y conservar acceso destacado al portafolio")
     historical = ROOT / "arias-data-lab/productos/prestamos-saas.html"
     for excluded in ("Carteriva", "Hub Inteligente", 'data-filter="pausados"', 'data-lifecycle="pausa"', 'data-lifecycle="planificado"'):
         check(excluded not in html and excluded not in products, f"Elemento histórico en la vitrina: {excluded}")
@@ -113,7 +142,7 @@ def main():
     check(doc.tags["h1"] == 1 and doc.tags["main"] == 1, "Jerarquía básica inválida")
     check(doc.main_nav == 1, "Navegación principal duplicada o ausente")
     check(not doc.images_missing_alt, f"Imágenes sin alt: {doc.images_missing_alt}")
-    check(len(re.findall(r'class="card-foot"><a href="https://', html)) == 9, "Enlaces de proyectos incorrectos")
+    check(sum(bool(x.get("visible_url")) for x in data) == 9, "Enlaces documentados incorrectos")
     check(len(re.findall(r'data-filter="', html)) == 3, "Faltan filtros de estado")
     check('id="portfolio-controls" hidden' in html, "La búsqueda debe degradar sin JavaScript")
     check('class="adl-scope-picker" hidden' in html and 'class="taxonomy-controls" hidden' in html,
@@ -124,7 +153,7 @@ def main():
           "El desplazamiento programático debe respetar movimiento reducido")
     check('aria-labelledby="status-filter-label"' in html, "Filtros sin etiqueta de grupo")
     check("adl-control-center.vercel.app" not in html, "El portafolio público expone el centro de gestión privado")
-    check('portafolio.css?v=2.6' in html and 'portafolio.js?v=2.4' in html, "Versiones de recursos desfasadas")
+    check('portafolio.css?v=2.7' in html and 'portafolio.js?v=2.4' in html, "Versiones de recursos desfasadas")
     check('architecture.css?v=1.4' in html, "No carga la navegación del ecosistema")
     check('href="../observatorio-ia/"' in html and 'adl-editorial-signpost' in html, "Falta el observatorio agrupado")
     check(html.index('<h3>IA al Día</h3>') < html.index('<h3>Aula Inteligente</h3>'), "Las líneas editoriales no están juntas y ordenadas")

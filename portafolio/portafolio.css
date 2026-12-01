@@ -158,3 +158,15 @@
 .adl-portfolio .adl-card-meta span:last-child{background:#fff;border-color:#9ab6c3;color:#25475a}
 .adl-portfolio .adl-legend-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
 .adl-stage-legend [data-lifecycle-count]:empty { display: none; }
+.adl-portfolio .card-foot { flex-wrap: wrap; gap: .35rem .9rem; }
+.adl-vitrina .main-catalog { padding-block: 1.75rem 3rem; }
+.adl-vitrina .product-page-hero { padding-block: clamp(1.75rem, 5vw, 3.25rem); }
+.adl-vitrina .product-page-hero h1 { margin-block: .4rem .65rem; }
+.adl-vitrina .product-page-hero .button { margin-top: .85rem; }
+.adl-vitrina .filter-panel, .adl-vitrina .catalog-section { margin-bottom: 1.5rem; }
+.adl-vitrina .section-top { margin-bottom: .9rem; padding-bottom: .6rem; }
+.adl-vitrina .catalog-card { min-height: 0; padding: 1rem; }
+.adl-vitrina .catalog-card .card-head { margin-bottom: .45rem; flex-wrap: wrap; }
+.adl-vitrina .catalog-card p { margin-bottom: .8rem; }
+.adl-vitrina .catalog-card .card-foot { padding-top: .5rem; }
+.adl-vitrina .catalog-academic .catalog-card { border-top: 4px solid #087f8c; }

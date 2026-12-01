@@ -12,6 +12,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
@@ -165,6 +166,18 @@ if BUILT:
     verify("IA en la educación, con evidencia" in aula, "Aula Inteligente no se compiló")
     verify("Observatorio de inteligencia artificial." in observatorio, "Falta portada común del Observatorio")
     verify("portal-home.css" in root, "CSS ausente en portada raíz")
+
+    portfolio = generated("portafolio/index.html")
+    products = generated("arias-data-lab/productos/index.html")
+    expected_catalog = json.loads(source("_data/adl_catalogo.json"))
+    for title, output in (("Portafolio", portfolio), ("Productos", products)):
+        headings = re.findall(r'<article class="catalog-card"[^>]*>.*?<h3>(.*?)</h3>', output, re.S)
+        actual = [unescape(text) for text in headings]
+        verify(sorted(actual) == sorted(e["title"] for e in expected_catalog),
+               f"{title} no presenta exactamente la selección pública")
+        verify("Carteriva" not in output and "Hub Inteligente" not in output,
+               f"{title} expone una entrada archivada")
+
     generated("ia-al-dia/acerca/index.html")
     generated("ia-al-dia/telemetria/index.html")
     generated("arias-data-lab/index.html")

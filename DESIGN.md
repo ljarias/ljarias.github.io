@@ -130,3 +130,7 @@ Los proyectos en pausa, suspendidos, retirados o sin actividad y autorización d
 ## Continuidad
 
 Fuentes del portal: [README del portal](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/README.md), [tokens](assets/brand/adl-tokens.css), [identidad oficial](https://github.com/ljarias/ljarias.github.io/blob/4f8e880e0be7122789c33fdb050c9f74fff7d3c5/assets/brand/logo/v4.0/README.md) y estándar ADL–INEM en `proyectos-estado-maestro`. AVI-01 aporta una cronología legible y el diseño de su contrato de datos. Toda integración de datos privados requiere una proyección pública revisada.
+
+### Fuente de la vitrina y del portafolio
+
+Productos y Portafolio comparten el registro público, las tarjetas y los filtros. Productos agrupa la selección por investigaciones educativas, pilotos, herramientas abiertas y otros proyectos. Portafolio conserva su organización por etapa. Los iconos reutilizan el conjunto SVG de ADL y los enlaces conducen a las fichas o recursos canónicos.
