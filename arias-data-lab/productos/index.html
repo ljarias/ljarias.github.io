@@ -1,3 +1,6 @@
+---
+adl_page: productos
+---
 <!doctype html>
 <html lang="es-CO"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -6,17 +9,47 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../banco-problemas-caribe/assets/favicon-32.png">
 <link rel="stylesheet" href="../portal.css?v=1.2"><link rel="stylesheet" href="productos.css?v=1.0">
+
+<link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+<script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 </head><body>
-<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
-<header class="site-header"><div class="container header-row">
-<a class="site-brand" href="../../" aria-label="Volver al portal Arias-Data-Lab"><span class="brand-icon"><img src="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" alt="" width="38" height="38"></span><span class="brand-label"><strong>Arias-Data-Lab</strong><small>Tecnología con criterio humano</small></span></a>
-<nav class="primary-nav" aria-label="Navegación principal"><a href="../../#enfoque">Qué hacemos</a><a href="../../#proyectos">Recursos</a><a href="./">Productos</a><a href="../../portafolio/">Portafolio</a><a class="nav-contact" href="../../#contacto">Contacto ↗</a></nav>
-</div></header><main id="contenido">
-<section class="product-page-hero"><div class="container"><a class="crumb-link" href="../../">← Arias-Data-Lab</a><p class="eyebrow">PORTAFOLIO DE SOLUCIONES</p><h1>Productos y soluciones en distintas etapas.</h1><p>En Arias-Data-Lab desarrollamos software para responder a necesidades concretas. Presentamos el propósito y las capacidades previstas de los proyectos sin divulgar su implementación técnica ni los datos de sus usuarios.</p><div class="hero-underline" aria-hidden="true"></div></div></section>
-<section class="product-body"><div class="container"><div class="intro-row"><div><p class="eyebrow dark">PRODUCTOS Y SOLUCIONES</p><h2>Conoce lo que estamos construyendo.</h2></div><p>Consulta el estado vigente de cada producto. No todas las iniciativas están en desarrollo activo; el portafolio distingue pilotos, pausas y demostraciones.</p></div><div class="public-product-grid">
-<article class="public-product-card"><span class="product-small-label">GESTIÓN DE CARTERA · DESARROLLO SUSPENDIDO / EN PAUSA</span><div class="public-product-icon"><img src="assets/carteriva-4a-simbolo.svg" width="59" height="59" alt="Logo de Carteriva" style="border-radius:12px"></div><h3>Carteriva</h3><p>Plataforma web para prestamistas: clientes, préstamos, pagos, agenda semanal de cobros, indicadores y reportes. Versión PHP suspendida; versión Nova en pausa. Sin lanzamiento comercial.</p><span class="availability">Ficha pública · No disponible comercialmente</span><a class="product-detail-link" href="prestamos-saas.html">Conocer este proyecto ↗</a></article>
-<article class="public-product-card"><span class="product-small-label">SOLUCIONES EDUCATIVAS · PILOTO DESPLEGADO · BETA EN PRUEBAS</span><div class="public-product-icon"><img src="assets/acceso-escolar-mark.svg" width="59" height="59" alt="Identidad visual de Acceso Escolar" style="border-radius:12px"></div><h3>Acceso Escolar</h3><p>Plataforma de apoyo a la gestión institucional para registrar acceso y asistencia estudiantil. Su nueva fase beta incorpora alertas configurables, expedientes de seguimiento, citaciones, compromisos, escalamiento controlado y un dashboard para Coordinación. Piloto operativo en INEM Simón Bolívar de Santa Marta.</p><span class="availability">Presentación pública · Código no publicado</span><a class="product-detail-link" href="acceso-escolar-inem.html">Conocer este proyecto ↗</a></article>
-</div><p style="margin:26px 0"><a class="button button-primary" href="../../portafolio/">Ver estado de todos los proyectos y sus enlaces públicos ↗</a></p><div class="privacy-note"><strong>Cómo presentamos estos proyectos</strong><p>Las descripciones de productos son públicas, pero el código fuente, las bases de datos, los accesos operativos y cualquier información personal se mantienen fuera de este sitio. Las imágenes de interfaz se incorporarán únicamente si son aprobadas y utilizan datos de prueba sintéticos.</p></div></div></section>
+{% include adl-navegacion.html %}
+
+<main id="contenido" tabindex="-1">
+<section class="product-page-hero"><div class="container">
+  <p class="eyebrow">PORTAFOLIO DE SOLUCIONES</p>
+  <h1>Productos y soluciones</h1>
+  <p>Software aplicado a necesidades concretas. Consulta qué se usa en un piloto, qué puede explorarse como herramienta abierta y qué permanece en desarrollo o en archivo.</p>
+  <div class="hero-underline" aria-hidden="true"></div>
+</div></section>
+<section class="product-body"><div class="container">
+  <section class="detail-section" aria-labelledby="pilotos"><h2 id="pilotos">Soluciones educativas con experiencia piloto</h2>
+    <div class="public-product-grid">
+      <article class="public-product-card"><span class="product-small-label">ANALÍTICA EDUCATIVA · EXPERIENCIA PILOTO</span>
+        <h3>ADL Analítica Saber</h3><p>Visualizaciones para interpretar resultados Saber 11 por áreas y grupos. El INEM Simón Bolívar es el referente del piloto.</p>
+        <span class="availability">Nombre de trabajo · Adaptación por evaluar</span>
+        <a class="product-detail-link" href="analitica-saber.html">Conocer Analítica Saber ↗</a>
+      </article>
+      <article class="public-product-card"><span class="product-small-label">ASISTENCIA · PILOTO OPERATIVO · SEGUIMIENTO EN PRUEBAS</span>
+        <h3>ADL Acceso Escolar</h3><p>Registro de entrada y salida, asistencia de clase y consultas institucionales. Las alertas y el seguimiento ampliado permanecen en pruebas.</p>
+        <span class="availability">Nombre de trabajo · Piloto institucional INEM</span>
+        <a class="product-detail-link" href="acceso-escolar-inem.html">Conocer Acceso Escolar ↗</a>
+      </article>
+    </div>
+  </section>
+  <section class="detail-section" aria-labelledby="abiertas"><h2 id="abiertas">Herramientas abiertas</h2>
+    <p><a href="/herramientas/constructor-chatbots/">Constructor Visual de Chatbots</a> · <a href="/banco-problemas-caribe/">Banco de Problemas del Caribe</a></p>
+  </section>
+  <section class="detail-section" aria-labelledby="prototipos"><h2 id="prototipos">Prototipos y demostraciones</h2>
+    <p>Explora los prototipos y demostraciones del <a href="/portafolio/#catalogo">portafolio de proyectos</a>. Los estados de cada ficha distinguen desarrollo, piloto y alcance de la demostración.</p>
+  </section>
+  <section class="detail-section" aria-labelledby="pausa"><h2 id="pausa">Proyectos en pausa</h2>
+    <p>Carteriva Nova conserva su ficha de continuidad. Una eventual reactivación requiere decisión del titular.</p>
+  </section>
+  <section class="detail-section" aria-labelledby="suspendidos"><h2 id="suspendidos">Archivo de proyectos suspendidos o retirados</h2>
+    <p>Carteriva PHP fue retirada del desarrollo. <a href="prestamos-saas.html">Consultar la ficha histórica de Carteriva</a>.</p>
+  </section>
+</div></section>
 </main>
 <footer class="site-footer"><div class="container footer-main"><div class="footer-logo"><img src="../../assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg" alt="Arias-Data-Lab" width="120" height="90" loading="lazy"><div><strong>Arias-Data-Lab</strong><p>Tecnología con criterio humano.</p></div></div><nav aria-label="Enlaces del pie de página"><a href="../../">Portal corporativo</a><a href="./">Productos</a><a href="../../banco-problemas-caribe/">Recursos educativos</a></nav></div><div class="container footer-bottom"><span>© 2026 Arias-Data-Lab · Santa Marta, Colombia</span><span>Desarrollo y autoría: Leonardo Arias-Alemán</span></div></footer>
 </body></html>

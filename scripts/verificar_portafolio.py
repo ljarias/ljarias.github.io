@@ -49,7 +49,8 @@ def main():
     css = CSS.read_text(encoding="utf-8")
     js = JS.read_text(encoding="utf-8")
     doc = Inspector()
-    doc.feed(html)
+    shared = (ROOT / "_includes/adl-navegacion.html").read_text(encoding="utf-8")
+    doc.feed(html.replace("{% include adl-navegacion.html %}", shared))
     counts = Counter(doc.cards)
     scope_counts = Counter(doc.scopes)
     progress_counts = Counter(doc.lifecycles)
@@ -87,10 +88,10 @@ def main():
         check(f"<h3>{internal}</h3>" not in html, f"Ficha interna o duplicada: {internal}")
     check(html.count("<h3>Confort Térmico Educativo</h3>") == 1, "El producto térmico debe aparecer una sola vez")
     check("aulas, oficinas y hogar" in html, "Faltan los ámbitos de confort térmico")
-    check('aria-label="Navegación móvil"' in home and '<body class="adl-portfolio adl-nav-compact">' in html,
-          "La navegación abreviada debe limitarse a las dos páginas nuevas")
-    check("<strong>Arias Data Lab</strong>" in home and "<strong>Arias Data Lab</strong>" in html,
-          "La identidad visible debe usar Arias Data Lab")
+    check("include adl-navegacion.html" in home and "include adl-navegacion.html" in html,
+          "Inicio y portafolio deben usar la navegación compartida")
+    check('aria-label="Navegación principal móvil"' in shared and "<span>Arias Data Lab</span>" in shared,
+          "La cabecera compartida debe conservar la marca y el menú móvil")
     check("Arias-Data-Lab" not in home and "Arias-Data-Lab" not in html,
           "Persisten variantes de marca anteriores")
     check("ADL Academic Core" not in home and "ADL Business Core" not in home,

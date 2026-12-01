@@ -1,5 +1,6 @@
 ---
 layout: default
+adl_page: telemetria
 title: Telemetría
 permalink: /ia-al-dia/telemetria/
 ---

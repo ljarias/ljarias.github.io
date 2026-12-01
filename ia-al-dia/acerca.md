@@ -1,5 +1,6 @@
 ---
 layout: default
+adl_page: ia-acerca
 title: Acerca de
 permalink: /ia-al-dia/acerca/
 ---

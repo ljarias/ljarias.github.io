@@ -54,7 +54,7 @@ class DocAudit(HTMLParser):
             self.has_main = True
         elif tag == "a":
             href = d.get("href") or ""
-            if "skip-link" in (d.get("class") or ""):
+            if d.get("href") == "#contenido" and {"skip-link", "adl-jump"} & set((d.get("class") or "").split()):
                 self.has_skip = True
             if href.startswith("#") and len(href) > 1:
                 self.anchors.append(href[1:])
@@ -91,6 +91,9 @@ def main() -> int:
             check(leak.lower() not in html_text.lower(), f"Fuga o patrón prohibido '{leak}' en {rel}")
 
         audit = DocAudit()
+        shared_navigation = root / "_includes/adl-navegacion.html"
+        if shared_navigation.is_file():
+            html_text = html_text.replace("{% include adl-navegacion.html %}", shared_navigation.read_text(encoding="utf-8"))
         audit.feed(html_text)
         check(audit.h1 == 1, f"Se esperaba exactamente 1 <h1> en {rel}, hay {audit.h1}")
         check(audit.has_skip, f"Falta skip-link accesible en {rel}")

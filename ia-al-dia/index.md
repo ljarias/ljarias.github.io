@@ -1,5 +1,6 @@
 ---
 layout: default
+adl_page: ia
 title: IA al Día
 permalink: /ia-al-dia/
 description: "IA al Día: noticias semanales de inteligencia artificial de interés global, investigación, industria, modelos, seguridad, regulación y sociedad."

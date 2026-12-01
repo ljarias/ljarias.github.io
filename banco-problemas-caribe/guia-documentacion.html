@@ -1,3 +1,7 @@
+---
+adl_page: guia
+permalink: /banco-problemas-caribe/guia-documentacion.html
+---
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -93,8 +97,13 @@ html{scroll-padding-top:25px}
 @media print{.hub-top,.hub-bottom{display:none}.fast-start{break-inside:avoid}}
 </style><link rel="stylesheet" href="assets/adl-brand-v3.css?v=20261011-32"/><link rel="icon" type="image/svg+xml" href="../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg"/>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/>
+
+<link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+<script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 </head>
-<body><div class="hub-top"><div class="hub-width"><a class="hub-brand" href="index.html#catalogo"><img src="../assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg" alt="" width="44" height="44"><span><strong>Arias-Data-Lab</strong><small>Caribe BD · Tecnología con criterio humano</small></span></a><nav class="hub-links" aria-label="Navegación principal"><a href="index.html#catalogo">Enunciados</a><a href="prompt-maestro.html">Prompt maestro</a><a href="guia-documentacion.html" aria-current="page">Guía de documentación</a><a href="acerca-de.html">Acerca de</a></nav></div></div>
+<body>
+{% include adl-navegacion.html %}
+
 <div class="page">
   <header class="hero">
     <div class="brand-chip"><img src="../assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg" alt="Logo oficial Arias-Data-Lab" width="160" height="117"/><span>Tecnología con criterio humano</span></div><br><span class="kicker">Guía práctica · Bases de Datos</span>
@@ -105,7 +114,7 @@ html{scroll-padding-top:25px}
     </div>
   </header>
 
-  <main class="content">
+  <main class="content" id="contenido" tabindex="-1">
     <div class="fast-start" id="primeros-pasos"><h2>Tu primera ruta: comienza en 5 pasos</h2><p>No tienes que dominar MySQL ni instalar cuatro programas para comenzar. Trabaja con el enunciado de tu proyecto y reúne estas cinco evidencias:</p><ol><li><strong>Entiende el problema:</strong> escribe en tus palabras qué quiere resolver la aplicación, quiénes la usan y cuáles son las reglas del negocio.</li><li><strong>Identifica las entidades:</strong> anota los objetos del problema (por ejemplo, cliente, préstamo, pago) y explica qué información conserva cada uno.</li><li><strong>Dibuja las relaciones:</strong> define quién depende de quién y si la relación es 1:1, 1:N o N:M. Obtén tu diagrama E/R.</li><li><strong>Crea el diccionario:</strong> para cada columna escribe nombre, significado, tipo, obligatoriedad y si es PK o FK.</li><li><strong>Documenta y comprueba:</strong> guarda el DDL comentado, contrasta estructura y diagrama, y prepara un pequeño informe de evidencias.</li></ol><p><strong>Tu carpeta mínima:</strong> análisis semántico · catálogo de entidades · diagrama · diccionario · DDL · verificaciones. La IA ayuda, pero las decisiones deben ser tuyas.</p><a href="prompt-maestro.html">Abrir el Prompt Maestro que te acompaña fase por fase →</a> · <a href="index.html#catalogo">Elegir un enunciado →</a></div>
 <div class="actions">
       <a class="btn primary" href="#primeros-pasos">Comenzar desde cero</a><a class="btn" href="#decision">¿Ya tengo una BD?</a>

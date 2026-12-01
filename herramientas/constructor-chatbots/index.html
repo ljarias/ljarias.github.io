@@ -1,3 +1,6 @@
+---
+adl_page: herramientas
+---
 <!doctype html>
 <html lang="es">
 <head>
@@ -34,15 +37,19 @@ section{margin:28px 0 35px}
 footer{border-top:1px solid #cfdce6;text-align:center;padding:20px;color:#526779;font-size:.85rem}
 @media(max-width:700px){.cards{grid-template-columns:1fr}.mode,.demo{padding:16px}.wrap{padding:18px 14px}.demo p{min-height:0}}
 </style>
+
+<link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+<script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 </head>
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
+{% include adl-navegacion.html %}
+
 <header>
 <p class="tagline">Herramienta educativa · Trabaja sin internet</p>
 <h1>🌳 Constructor Visual de Chatbots</h1>
 <p>Crea asistentes mediante reglas, sin programar. Puedes empezar desde cero o <strong>abrir uno de los ocho ejemplos directamente en su editor</strong>. No necesitas descargar ni buscar archivos JSON.</p>
 </header>
-<main class="wrap" id="contenido">
+<main class="wrap" id="contenido" tabindex="-1">
 <section aria-labelledby="modalidades">
 <h2 id="modalidades">1. Elige cómo conversará tu chatbot</h2>
 <div class="cards">

@@ -44,6 +44,7 @@
 
   var themeBtn = document.querySelector("[data-theme-toggle]");
   if (themeBtn) {
+    themeBtn.hidden = false;
     themeBtn.addEventListener("click", function () {
       var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
       var next = current === "dark" ? "light" : "dark";

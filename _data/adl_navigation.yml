@@ -1,0 +1,63 @@
+sections:
+  inicio: {title: Inicio, url: /}
+  proyectos: {title: Proyectos, url: "/#proyectos"}
+  investigacion: {title: Investigación, url: "/#investigacion"}
+  educacion: {title: Educación, url: "/#educacion"}
+  publicaciones: {title: Publicaciones, url: "/#publicaciones"}
+  sobre-adl: {title: Sobre ADL, url: "/#sobre-adl"}
+
+pages:
+  portafolio: {title: Portafolio, url: /portafolio/, trail: [proyectos]}
+  productos: {title: Productos, url: /arias-data-lab/productos/, trail: [proyectos]}
+  analitica: {title: ADL Analítica Saber, trail: [proyectos, productos]}
+  prestamos: {title: Carteriva · archivo, trail: [proyectos, productos]}
+  acceso: {title: ADL Acceso Escolar, trail: [proyectos, productos]}
+  red: {title: Red piezométrica, url: /proyectos/red-piezometrica/, trail: [investigacion]}
+  red-demo: {title: Demostración, trail: [investigacion, red]}
+  icfes: {title: Tablero ICFES INEM, url: /proyectos/tablero-icfes-inem/, trail: [educacion]}
+  icfes-demo: {title: Demostración, trail: [educacion, icfes]}
+  chatbots: {title: Experiencia de chatbots offline, trail: [proyectos]}
+  inem: {title: INEM Explora IA, url: /experiencias/inem-explora-ia/, trail: [educacion]}
+  inem-archivo: {title: Versión 1.0, trail: [educacion, inem]}
+  herramientas: {title: Constructor Visual de Chatbots, url: /herramientas/constructor-chatbots/, trail: [educacion]}
+  herramienta-faq: {title: Constructor FAQ, trail: [educacion, herramientas]}
+  herramienta-arbol: {title: Constructor de árbol de decisiones, trail: [educacion, herramientas]}
+  herramienta-ejemplo: {title: Ejemplo de árbol de decisiones, trail: [educacion, herramientas]}
+  banco: {title: Banco de Problemas del Caribe, url: /banco-problemas-caribe/, trail: [educacion], context: banco}
+  prompt: {title: Prompt maestro, url: /banco-problemas-caribe/prompt-maestro.html, trail: [educacion, banco], context: banco}
+  guia: {title: Guía de documentación, url: /banco-problemas-caribe/guia-documentacion.html, trail: [educacion, banco], context: banco}
+  banco-acerca: {title: Acerca del Banco, url: /banco-problemas-caribe/acerca-de.html, trail: [educacion, banco], context: banco}
+  cronicas: {title: Crónicas ADL, url: /cronicas/, trail: [publicaciones], context: cronicas}
+  cronica-001: {title: Crónica 001, url: /cronicas/el-servidor-del-multiverso/, trail: [publicaciones, cronicas], context: cronicas}
+  cronica-002: {title: Crónica 002, url: /cronicas/de-donde-salio-confortlab/, trail: [publicaciones, cronicas], context: cronicas}
+  observatorio: {title: Observatorio de IA, url: /observatorio-ia/, trail: [investigacion], context: observatorio}
+  ia: {title: IA al Día, url: /ia-al-dia/, trail: [investigacion, observatorio], context: observatorio}
+  aula: {title: Aula Inteligente, url: /aula-inteligente/, trail: [investigacion, observatorio], context: observatorio}
+  ia-acerca: {title: Acerca de IA al Día, url: /ia-al-dia/acerca/, trail: [investigacion, observatorio, ia], context: observatorio}
+  telemetria: {title: Telemetría, url: /ia-al-dia/telemetria/, trail: [investigacion, observatorio, ia], context: observatorio}
+  ia-edicion: {trail: [investigacion, observatorio, ia], context: observatorio}
+  aula-edicion: {trail: [investigacion, observatorio, aula], context: observatorio}
+
+contexts:
+  banco:
+    label: Recursos del Banco de Problemas
+    links:
+      - {key: banco, title: Enunciados, url: "/banco-problemas-caribe/#catalogo"}
+      - {key: prompt}
+      - {key: guia}
+      - {key: banco-acerca, title: Acerca de}
+  cronicas:
+    label: Navegación de Crónicas ADL
+    links:
+      - {key: cronicas, title: Edición 01}
+      - {key: cronica-001}
+      - {key: cronica-002}
+  observatorio:
+    label: Navegación del Observatorio de IA
+    links:
+      - {key: observatorio, title: Observatorio}
+      - {key: ia}
+      - {key: aula}
+      - {title: Infografías, url: "/ia-al-dia/#infografias"}
+      - {key: telemetria}
+      - {key: ia-acerca, title: Acerca de}

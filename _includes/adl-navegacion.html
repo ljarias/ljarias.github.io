@@ -1,0 +1,51 @@
+{% assign navigation = site.data.adl_navigation %}
+{% assign route_key = include.route | default: page.adl_page %}
+{% assign route = navigation.pages[route_key] %}
+{% assign active_section = route.trail | first | default: 'inicio' %}
+<a class="adl-jump" href="#contenido">Saltar al contenido principal</a>
+<div class="adl-global" role="banner" data-adl-section="{{ active_section }}">
+  <div class="adl-nav-width adl-global-row">
+    <a class="adl-home-link" href="{{ '/' | relative_url }}" aria-label="Arias Data Lab, inicio del portal">
+      <img src="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}" alt="" width="34" height="34">
+      <span>Arias Data Lab</span>
+    </a>
+    <nav class="adl-primary adl-primary-wide" aria-label="Navegación principal">
+      {% include adl-enlaces.html active=active_section home=include.home %}
+    </nav>
+    <details class="adl-global-menu">
+      <summary>Menú</summary>
+      <nav class="adl-primary adl-primary-compact" aria-label="Navegación principal móvil">
+        {% include adl-enlaces.html active=active_section home=include.home %}
+      </nav>
+    </details>
+    <a class="adl-chronicles" href="{{ '/cronicas/' | relative_url }}"{% if route_key == 'cronicas' %} aria-current="page"{% elsif route.context == 'cronicas' %} aria-current="location"{% endif %}><span>Crónicas<span class="adl-chronicles-suffix"> ADL</span></span><span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+{% if route %}
+  <nav class="adl-crumbs adl-nav-width" aria-label="Ruta de navegación">
+    <ol>
+      <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
+      {% for step_key in route.trail %}
+        {% assign step = navigation.sections[step_key] | default: navigation.pages[step_key] %}
+        <li><a href="{{ step.url | relative_url }}">{{ step.title | escape }}</a></li>
+      {% endfor %}
+      <li><span aria-current="page">{{ route.title | default: include.title | default: page.title | escape }}</span></li>
+    </ol>
+  </nav>
+  {% if route.context %}
+    {% assign contextual = navigation.contexts[route.context] %}
+    <nav class="adl-context adl-nav-width" aria-label="{{ contextual.label }}">
+      {% for item in contextual.links %}
+        {% assign context_page = navigation.pages[item.key] %}
+        {% assign destination = item.url | default: context_page.url %}
+        <a href="{{ destination | relative_url }}"{% if item.key == route_key %} aria-current="{% if item.url contains '#' %}location{% else %}page{% endif %}"{% endif %}>{{ item.title | default: context_page.title | escape }}</a>
+      {% endfor %}
+      {% if route.context == 'cronicas' %}
+        <button type="button" class="c-theme-btn" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo oscuro" hidden>
+          <span aria-hidden="true">◐</span>
+          <span data-theme-label>Modo oscuro</span>
+        </button>
+      {% endif %}
+    </nav>
+  {% endif %}
+{% endif %}
