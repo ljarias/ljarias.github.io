@@ -9,7 +9,15 @@ Corte documental del 30 de noviembre de 2026. Las fichas distinguen evidencias d
 | Constructor Visual de Chatbots | Herramienta abierta con dos modalidades y ejemplos ficticios. | [Constructor](../herramientas/constructor-chatbots/) |
 | Banco de Problemas del Caribe | Recurso educativo abierto con enunciados, prompt y guía. | [Banco](../banco-problemas-caribe/) |
 | Prototipos y demostraciones | Estados individuales documentados en el portafolio. | [Portafolio](../portafolio/#catalogo) |
-| Carteriva Nova | En pausa y sujeta a decisión de reactivación. | [Catálogo de productos](../arias-data-lab/productos/#pausa) |
-| Carteriva PHP | Implementación retirada del desarrollo. | [Ficha histórica](../arias-data-lab/productos/prestamos-saas.html) |
 
 Los nombres de trabajo y la eventual identidad definitiva requieren aprobación del titular. Las fichas describen el potencial de adaptación a otras instituciones. Las demostraciones usan ejemplos ficticios y requieren revisión previa.
+
+## Registro histórico y de planificación
+
+Las entradas de continuidad se conservan fuera de los listados y conteos de la vitrina, según la [política de visibilidad editorial](../DESIGN.md#política-de-visibilidad-editorial).
+
+| Entrada | Estado y alcance registrados | Referencia |
+|---|---|---|
+| Carteriva PHP | Implementación de gestión de cartera en PHP/MariaDB, retirada del desarrollo por decisión del titular. | [Ficha histórica conservada](../arias-data-lab/productos/prestamos-saas.html) |
+| Carteriva Nova | Evolución en Next.js y Supabase en pausa, sujeta a decisión de reactivación. El despliegue técnico no implica lanzamiento. | Registro de continuidad |
+| Hub Inteligente | Ecosistema móvil familiar planificado para vacaciones 2026–2027, sin desarrollo iniciado en el corte. Aplicaciones previstas: Hogar Inteligente, Plan Juntos, CineMatch y Mi Armario IA. | Registro de planificación |

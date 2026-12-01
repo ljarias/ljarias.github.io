@@ -37,6 +37,12 @@
     counter.textContent = countBy("lifecycle", counter.dataset.lifecycleCount);
   }
 
+  for (const counter of document.querySelectorAll("[data-state-count]")) {
+    counter.textContent = (counter.dataset.countPrefix || "") + countBy("state", counter.dataset.stateCount);
+  }
+  const summary = document.getElementById("portfolio-summary");
+  if (summary) summary.hidden = false;
+
   let active = "todos";
   let selectedScope = "todos";
   const update = () => {

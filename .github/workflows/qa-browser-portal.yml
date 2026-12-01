@@ -76,6 +76,8 @@ jobs:
           )
           count = len(re.findall(r'class="catalog-card"\s+data-state=', markup))
           assert count > 0 and f"{count} proyectos encontrados" in markup, "Los filtros deben contar las tarjetas del catálogo"
+          assert f'data-state-count="todos">{count}</strong>' in markup, "El resumen debe contar las mismas tarjetas visibles"
+          assert 'data-filter="pausados"' not in markup, "El filtro de pausa no corresponde a la vitrina"
           for filename in ("portada-desktop.png", "portada-movil.png", "portafolio-movil.png"):
               image = Path("qa-capturas") / filename
               assert image.is_file() and image.stat().st_size > 5000, (

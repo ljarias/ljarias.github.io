@@ -55,27 +55,27 @@ def main():
     scope_counts = Counter(doc.scopes)
     progress_counts = Counter(doc.lifecycles)
 
-    check(counts == {"publicados": 11, "desarrollo": 8, "pausados": 3}, f"Conteo incorrecto: {counts}")
-    check(scope_counts == {"academico": 13, "empresarial": 3, "conocimiento": 6}, f"Clasificación incorrecta: {scope_counts}")
+    check(counts == {"publicados": 11, "desarrollo": 8}, f"Conteo incorrecto: {counts}")
+    check(scope_counts == {"academico": 13, "empresarial": 1, "conocimiento": 5}, f"Clasificación incorrecta: {scope_counts}")
     for title in ("Académico e institucional", "Comercial y consultoría", "Laboratorio y divulgación"):
         check(title in html, f"Falta selector de línea: {title}")
-    check(progress_counts == {"produccion": 8, "desarrollo": 11, "pausa": 2, "planificado": 1},
+    check(progress_counts == {"produccion": 8, "desarrollo": 11},
           f"Estados de avance inconsistentes: {progress_counts}")
-    for symbol in ("stage-live", "stage-build", "stage-pause", "stage-plan"):
+    for symbol in ("stage-live", "stage-build"):
         svg=(ROOT/'arias-data-lab/ui-icons.svg').read_text(encoding='utf-8')
         check(f'id="{symbol}"' in svg, f"Falta icono de estado: {symbol}")
         check(f'#' + symbol in html, f"Icono de etapa no referenciado: {symbol}")
     check(len(re.findall(r'class="adl-stage-legend"', html)) == 1,
-          "Falta la leyenda visual de las cuatro etapas")
+          "Falta la leyenda visual de las dos etapas visibles")
     check(html.count('class="adl-stage-icon"') >= 4,
           "Faltan iconos en leyenda o tarjetas")
-    check('portafolio.css?v=2.5' in html, "Versión de estilos de estados desactualizada")
+    check('portafolio.css?v=2.6' in html, "Versión de estilos de estados desactualizada")
     project_cards = [
         m.group(0) for m in re.finditer(
             r'<article class="catalog-card"[^>]*>.*?</article>', html, re.S
         )
     ]
-    check(len(project_cards) == 22, "Faltan fichas en el catálogo")
+    check(len(project_cards) == 19, "Faltan fichas en el catálogo")
     check(all('data-naturaleza="' in card and 'data-acceso="' in card and 'class="adl-card-meta"' in card for card in project_cards), "Faltan metadatos de naturaleza/acceso visibles")
     check(html.count("<h3>INEM Analítica Académica</h3>") == 1, "Falta el piloto INEM Analítica Académica o está duplicado")
     for name in ("ADL Analítica Saber", "Red Piezométrica"):
@@ -83,11 +83,18 @@ def main():
         check(len(matching) == 1, f"Tarjeta no única: {name}")
         check('data-lifecycle="desarrollo"' in matching[0],
               f"{name} no puede presentarse como producción certificada")
+    products = (ROOT / "arias-data-lab/productos/index.html").read_text(encoding="utf-8")
+    historical = ROOT / "arias-data-lab/productos/prestamos-saas.html"
+    for excluded in ("Carteriva", "Hub Inteligente", 'data-filter="pausados"', 'data-lifecycle="pausa"', 'data-lifecycle="planificado"'):
+        check(excluded not in html and excluded not in products, f"Elemento histórico en la vitrina: {excluded}")
+    check(historical.is_file(), "Falta la ficha histórica de Carteriva")
+    check('id="pausados-title"' in html and 'id="pausa"' in products and 'id="suspendidos"' in products,
+          "Se perdieron fragmentos históricos de navegación")
     for route in ("justicia-sociedad-ciudadania", "ruta-digital", "leo-argumento-y-mejoro"):
         matching = [card for card in project_cards if f"/experiencias/{route}/" in card]
         check(len(matching) == 1 and 'data-naturaleza="investigacion-aplicada"' in matching[0],
               f"Falta la ficha de investigación aplicada: {route}")
-    check(html.count('data-catalog-count') == 7 and html.count('data-lifecycle-count=') == 4,
+    check(html.count('data-catalog-count') == 6 and html.count('data-lifecycle-count=') == 2 and html.count('data-state-count=') == 5,
           "Faltan contadores derivados de las tarjetas")
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     for internal in ("ADL Academic Core", "ADL Business Core", "Confort Térmico Oficina"):
@@ -107,7 +114,7 @@ def main():
     check(doc.main_nav == 1, "Navegación principal duplicada o ausente")
     check(not doc.images_missing_alt, f"Imágenes sin alt: {doc.images_missing_alt}")
     check(len(re.findall(r'class="card-foot"><a href="https://', html)) == 9, "Enlaces de proyectos incorrectos")
-    check(len(re.findall(r'data-filter="', html)) == 4, "Faltan filtros de estado")
+    check(len(re.findall(r'data-filter="', html)) == 3, "Faltan filtros de estado")
     check('id="portfolio-controls" hidden' in html, "La búsqueda debe degradar sin JavaScript")
     check('class="adl-scope-picker" hidden' in html and 'class="taxonomy-controls" hidden' in html,
           "Los filtros interactivos deben estar ocultos sin JavaScript")
@@ -117,13 +124,13 @@ def main():
           "El desplazamiento programático debe respetar movimiento reducido")
     check('aria-labelledby="status-filter-label"' in html, "Filtros sin etiqueta de grupo")
     check("adl-control-center.vercel.app" not in html, "El portafolio público expone el centro de gestión privado")
-    check('portafolio.css?v=2.5' in html and 'portafolio.js?v=2.3' in html, "Versiones de recursos desfasadas")
+    check('portafolio.css?v=2.6' in html and 'portafolio.js?v=2.4' in html, "Versiones de recursos desfasadas")
     check('architecture.css?v=1.4' in html, "No carga la navegación del ecosistema")
     check('href="../observatorio-ia/"' in html and 'adl-editorial-signpost' in html, "Falta el observatorio agrupado")
     check(html.index('<h3>IA al Día</h3>') < html.index('<h3>Aula Inteligente</h3>'), "Las líneas editoriales no están juntas y ordenadas")
     card_markup = re.findall(r'<article class="catalog-card"[^>]*>.*?</article>', html, flags=re.S)
     check(any('data-scope="conocimiento"' in card and '<h3>Aula Inteligente</h3>' in card for card in card_markup), "Aula Inteligente no comparte la categoría de observatorio")
-    check(len(re.findall(r'data-scope="', html)) == 25, "Faltan ámbitos en filtros o tarjetas")
+    check(len(re.findall(r'data-scope="', html)) == 22, "Faltan ámbitos en filtros o tarjetas")
     check(len(re.findall(r'class="adl-public-url"', html)) == 9, "No se muestran las nueve URLs documentadas")
     check('href="https://inemsimonbolivarsm.edu.co/icfes-inem/login.php"' in html,
           "Enlace institucional del Tablero ICFES INEM ausente")
@@ -158,8 +165,8 @@ def main():
         if link.get("target") == "_blank":
             rel = set(link.get("rel", "").split())
             check({"noopener", "noreferrer"} <= rel, f"Enlace sin protección: {link.get('href')}")
-    print("OK: 22 proyectos (11/8/3 por sección; 13 académicos, 3 comerciales, 6 transversales).")
-    print("Nueve URLs visibles, cuatro etapas (8/11/2/1), iconos, filtros, navegación y privacidad revisados.")
+    print("OK: 19 proyectos (11/8 por sección; 13 académicos, 1 comercial, 5 transversales).")
+    print("Nueve URLs visibles, dos etapas visibles (8/11), iconos, filtros, navegación y privacidad revisados.")
     print("Nota: QA estática; no es una prueba visual, HTTP ni auditoría WCAG completa.")
 
 if __name__ == "__main__":
