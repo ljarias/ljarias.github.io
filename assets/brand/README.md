@@ -23,9 +23,19 @@ Las piezas gráficas deben insertar el archivo canónico de la marca o una varia
 
 ## Adenda v4.1 · Monograma complementario
 
-**Estado: candidato con aprobación conceptual.** La incorporación definitiva requiere cotejar el kit y su manifiesto, validar los archivos y la muestra de convivencia, y obtener autorización de fusión.
+**Estado: concepto aprobado, vector v1.0 verificado como candidato.** Pendiente de autorización de fusión. El monograma ADL de letras conectadas y tres barras ascendentes es un recurso complementario de uso selectivo para sellos editoriales, cabeceras compactas, firmas gráficas y créditos. El logo maestro v4.0 sigue siendo la firma principal. El isotipo cuadrado v4.0 conserva su función en navegación, favicon e iconos. Las siglas ADL en nombres, títulos o prosa se mantienen como texto con Inter.
 
-El monograma es un recurso complementario de uso selectivo. El logo maestro v4.0 sigue siendo la firma principal y el isotipo cuadrado v4.0 conserva su función en navegación e iconos. Las siglas ADL que forman parte de textos siguen como texto accesible. El registro de variantes y la ruta de distribución se documentarán a partir del kit verificado.
+| Recurso | Fondo o soporte | Archivos |
+|---|---|---|
+| Multicolor editable | Blanco o hielo | [SVG](logo/complementario/v1.0/ADL_monograma-color_v1.0.svg) · [PNG](logo/complementario/v1.0/ADL_monograma-color_v1.0.png) |
+| Una tinta azul institucional | Blanco, hielo o impresión a una tinta | [SVG](logo/complementario/v1.0/ADL_monograma-una-tinta-azul_v1.0.svg) · [PNG](logo/complementario/v1.0/ADL_monograma-una-tinta-azul_v1.0.png) |
+| Una tinta blanca | Fondo oscuro con separación suficiente | [SVG](logo/complementario/v1.0/ADL_monograma-una-tinta-blanco_v1.0.svg) · [PNG](logo/complementario/v1.0/ADL_monograma-una-tinta-blanco_v1.0.png) |
+
+Conservar proporción, trazados, color y transparencia. Reservar alrededor un margen de al menos el 10 % del ancho visible. Probar un ancho visible inicial de 96 px en web y 25 mm en impresión. Por debajo de esa medida, preferir el isotipo original. Confirmar legibilidad en el soporte final. En créditos de productos, mantener cualquier endoso separado del símbolo propio.
+
+Cuando sea el único identificador, usar `alt="Arias Data Lab"`. Si un rótulo visible ya identifica la marca, usar `alt=""`. Si enlaza al inicio, darle un nombre accesible equivalente a «Arias Data Lab · Inicio».
+
+El [manifiesto complementario](logo/complementario/v1.0/manifest.json) conserva las huellas, los tamaños y la procedencia del kit. La referencia visual aprobada respalda el concepto y los degradados del SVG son aproximaciones propias del monograma. El recorte y la comparativa se conservan como evidencia privada. La versión de los tokens sigue siendo v3.2.
 
 ## Identidad
 

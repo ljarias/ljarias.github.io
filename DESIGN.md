@@ -13,7 +13,7 @@ Estado: propuesta de integración para el portal canónico `ljarias/ljarias.gith
 
 Consultar la [documentación canónica de marca](assets/brand/README.md#reutilización-de-archivos-de-marca) antes de incorporar recursos de identidad a una pieza. Los generadores gráficos deben utilizar los archivos canónicos, incorporados directamente o en composición posterior. Mantener el texto ADL como texto donde cumpla una función de lectura.
 
-El monograma es un candidato complementario con aprobación conceptual. Su uso queda sujeto al cotejo del kit, la muestra de convivencia y la autorización de fusión del cambio. La aplicación se decide por contraste, legibilidad, proporción y función de la pieza. Conservar los seis SVG maestros v4.0 y los tokens v3.2.
+El monograma complementario v1.0 sigue en revisión visual para fusión. Se reserva para sellos, espacios editoriales compactos y créditos gráficos. Usar el maestro v4.0 como firma institucional y el isotipo cuadrado en navegación y favicon. Emplear la versión multicolor en blanco o hielo y la versión blanca en fondos oscuros. Conservar proporciones, margen y transparencia. Usar los SVG o PNG del [manifiesto complementario](assets/brand/logo/complementario/v1.0/manifest.json) y aplicar las reglas de texto alternativo de la adenda. Los seis SVG oficiales v4.0 y los tokens v3.2 se conservan íntegros.
 
 ## Escala tipográfica
 
