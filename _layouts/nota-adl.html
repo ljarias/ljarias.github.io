@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102A43">
+  <title>{{ page.title | escape }} | Arias Data Lab</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.note_id %}article{% else %}website{% endif %}">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Arias Data Lab">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% if page.note_id %}<meta property="article:published_time" content="{{ page.publication_date }}T00:00:00-05:00">{% endif %}
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/brand/adl-tokens.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/cronicas/cronicas.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/cronicas/notas.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
+</head>
+<body>
+  {% include adl-navegacion.html %}
+  <main id="contenido" class="c-container note-page" tabindex="-1">
+    {% if page.note_id %}
+    <article class="note-reading">
+      <header>
+        <p class="note-theme">{{ page.note_id }} · {{ page.topic | escape }}</p>
+        <h1>{{ page.title | escape }}</h1>
+        <p class="note-dek">{{ page.description | escape }}</p>
+        <p class="note-meta"><span>{{ page.byline | escape }}</span> · <time datetime="{{ page.publication_date }}">{{ page.publication_date | date: "%d/%m/%Y" }}</time> · {{ page.minutes }} min de lectura</p>
+      </header>
+      <div class="note-body">
+        {{ content }}
+      </div>
+      {% if page.reference_label %}
+      <section class="note-related" aria-labelledby="note-reference">
+        <h2 id="note-reference">Referencia</h2>
+        <p><a href="{{ page.reference_url | escape }}">{{ page.reference_label | escape }}</a></p>
+      </section>
+      {% endif %}
+      <nav class="note-related" aria-labelledby="note-related">
+        <h2 id="note-related">Lecturas relacionadas</h2>
+        <ul>
+          <li><a href="{{ page.related_url | relative_url }}">{{ page.related_label | escape }}</a></li>
+          <li><a href="{{ site.data.adl_navigation.pages[page.note_series].url | relative_url }}">Ver todas las {{ site.data.adl_navigation.pages[page.note_series].title }}</a></li>
+        </ul>
+      </nav>
+    </article>
+    {% else %}
+    <header>
+      <p class="note-theme">Publicaciones de Arias Data Lab</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="note-dek">{{ page.description | escape }}</p>
+    </header>
+    {% assign notes = site.pages | where: "note_series", page.note_series | where_exp: "note", "note.note_id" | sort: "note_id" %}
+    <ul class="note-grid">
+      {% for note in notes %}
+      <li class="note-card">
+        <p class="note-theme">{{ note.note_id }} · {{ note.topic | escape }}</p>
+        <h2><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></h2>
+        <p>{{ note.description | escape }}</p>
+        <p class="note-meta"><time datetime="{{ note.publication_date }}">{{ note.publication_date | date: "%d/%m/%Y" }}</time> · {{ note.minutes }} min de lectura</p>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </main>
+  <footer class="note-footer c-container">
+    <a href="{{ '/cronicas/' | relative_url }}">Crónicas ADL</a>
+    <a href="{{ '/#publicaciones' | relative_url }}">Publicaciones</a>
+  </footer>
+</body>
+</html>

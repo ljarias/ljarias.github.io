@@ -33,6 +33,17 @@ pages:
   cronicas: {title: Crónicas ADL, url: /cronicas/, trail: [publicaciones], context: cronicas}
   cronica-001: {title: Crónica 001, url: /cronicas/el-servidor-del-multiverso/, trail: [publicaciones, cronicas], context: cronicas}
   cronica-002: {title: Crónica 002, url: /cronicas/de-donde-salio-confortlab/, trail: [publicaciones, cronicas], context: cronicas}
+  lab-notes: {title: Lab Notes, url: /cronicas/lab-notes/, trail: [publicaciones, cronicas], context: notas}
+  edulab-notes: {title: EduLab Notes, url: /cronicas/edulab-notes/, trail: [publicaciones, cronicas], context: notas}
+  ln-001: {url: /cronicas/lab-notes/aprender-a-buscar/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  ln-002: {url: /cronicas/lab-notes/mas-agentes-productividad/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  ln-006: {url: /cronicas/lab-notes/tecnologia-facil-de-usar/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  ln-003: {url: /cronicas/lab-notes/ingenieria-sigue-siendo-necesaria/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  ln-004: {url: /cronicas/lab-notes/tiempo-trabajo-con-ia/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  ln-005: {url: /cronicas/lab-notes/construir-memoria/, trail: [publicaciones, cronicas, lab-notes], context: notas}
+  eln-001: {url: /cronicas/edulab-notes/examen-como-laboratorio/, trail: [publicaciones, cronicas, edulab-notes], context: notas}
+  eln-002: {url: /cronicas/edulab-notes/descubrir-un-trigger/, trail: [publicaciones, cronicas, edulab-notes], context: notas}
+  eln-003: {url: /cronicas/edulab-notes/bi-pensar-con-datos/, trail: [publicaciones, cronicas, edulab-notes], context: notas}
   observatorio: {title: Observatorio de IA, url: /observatorio-ia/, trail: [investigacion], context: observatorio}
   ia: {title: IA al Día, url: /ia-al-dia/, trail: [investigacion, observatorio], context: observatorio}
   aula: {title: Aula Inteligente, url: /aula-inteligente/, trail: [investigacion, observatorio], context: observatorio}
@@ -55,6 +66,13 @@ contexts:
       - {key: cronicas, title: Edición 01}
       - {key: cronica-001}
       - {key: cronica-002}
+      - {key: lab-notes}
+      - {key: edulab-notes}
+  notas:
+    label: Series de notas
+    links:
+      - {key: lab-notes}
+      - {key: edulab-notes}
   observatorio:
     label: Navegación del Observatorio de IA
     links:
