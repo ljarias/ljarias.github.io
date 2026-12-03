@@ -7,6 +7,7 @@ sections:
   sobre-adl: {title: Sobre ADL, url: "/#sobre-adl"}
 
 pages:
+  institucional: {title: Identidad y compromisos, url: /institucional/, trail: [sobre-adl]}
   portafolio: {title: Portafolio, url: /portafolio/, trail: [proyectos]}
   productos: {title: Productos, url: /arias-data-lab/productos/, trail: [proyectos]}
   analitica: {title: ADL Analítica Saber, trail: [proyectos, productos]}

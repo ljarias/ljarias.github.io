@@ -14,6 +14,7 @@ adl_page: portafolio
 <link rel="icon" type="image/svg+xml" href="../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg">
 <link rel="stylesheet" href="../arias-data-lab/portal.css?v=1.5">
 <link rel="stylesheet" href="portafolio.css?v=2.7">
+<link rel="stylesheet" href="{{ '/assets/css/adl-showcase.css' | relative_url }}">
 <link rel="stylesheet" href="../arias-data-lab/architecture.css?v=1.4">
 <script defer src="portafolio.js?v=2.4"></script>
 
@@ -29,6 +30,7 @@ adl_page: portafolio
 <div class="hero-copy"><p class="hero-overline">SOFTWARE · DATOS · IA · EDUCACIÓN</p><h1 id="portfolio-title">Proyectos con <span>propósito y claridad.</span></h1><p class="hero-summary">Explora investigación aplicada, pilotos institucionales, recursos abiertos y soluciones profesionales. La naturaleza de cada proyecto no implica que esté disponible comercialmente.</p><p class="hero-date">Revisión editorial: <strong>30 de noviembre de 2026</strong></p><div class="hero-actions"><a class="button button-primary" href="#catalogo">Explorar proyectos <span aria-hidden="true">↓</span></a><a class="button button-outline" href="../#trayectoria">Conocer la trayectoria <span aria-hidden="true">↗</span></a><a class="button button-outline" href="../cronicas/">Leer Crónicas <span aria-hidden="true">↗</span></a></div></div>
 <div class="hero-stats" id="portfolio-summary" hidden aria-label="Resumen del portafolio"><div class="hero-stat"><strong data-state-count="todos"></strong><span>Iniciativas catalogadas</span></div><div class="hero-stat"><strong data-state-count="publicados"></strong><span>Con enlace documentado</span></div><div class="hero-stat"><strong data-state-count="desarrollo"></strong><span>En evolución</span></div></div>
 </div></section>
+<section class="container showcase-section" aria-labelledby="showcase-title"><h2 id="showcase-title">Experiencias destacadas</h2><p>Fichas de contexto y evidencia que complementan las entradas existentes del catálogo.</p><div class="showcase-grid">{% include adl-showcase.html %}</div></section>
 <div class="container main-catalog" id="catalogo">
 <div class="catalog-intro"><div><p class="kicker">EXPLORA EL PORTAFOLIO</p><h2>Encuentra el proyecto que buscas.</h2></div><p>Cada ficha distingue propósito, etapa de desarrollo y acceso. Un piloto educativo no es necesariamente un producto comercial.</p></div>
 <p class="catalog-taxonomy-note"><strong>Naturaleza:</strong> investigación aplicada, piloto institucional, solución institucional, recurso abierto, divulgación, demostración o experimentación. <strong>Acceso:</strong> público, restringido o no público. El estado de avance es independiente de ambos criterios.</p><section class="adl-stage-legend" aria-labelledby="lifecycle-title">
