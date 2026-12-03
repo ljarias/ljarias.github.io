@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "title": "Aula Inteligente — Participación de estudiantes y docentes con políticas específicas de IA",
-    "source": "https://sais.org/resource/research-resources-november-19-2026/",
-    "chart": "assets/infografias/aula-2026-11-21.svg"
-  },
-  {
     "date": "2026-11-22",
     "title": "Aula Inteligente — Casos de irregularidad reportados en el examen nacional surcoreano",
     "source": "https://en.yna.co.kr/view/AEN20261120004451315?section=national%2Fnational",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Calendario propuesto para la reforma curricular inglesa",
     "source": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/hcws519",
     "chart": "assets/infografias/aula-2026-12-02.svg"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Aula Inteligente — Precisión del tutor de IA en el estudio de Cambridge",
+    "source": "https://www.cambridge.org/news-and-insights/AI-mathematics-tutors-weaker-than-human-counterparts",
+    "chart": "assets/infografias/aula-2026-12-03.svg"
   }
 ]
