@@ -286,3 +286,51 @@
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   }
 }
+
+/* Dirección conceptual-narrativa de Project Showcase v1.1.1. */
+.note-hero--narrative {
+  --note-hero-blue: #111e36;
+  --note-hero-dark: #0a1426;
+  --note-hero-turquoise: #8bdfd3;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--note-hero-blue) linear-gradient(110deg, var(--note-hero-blue), var(--note-hero-dark));
+  color: #fff;
+}
+
+.note-hero--narrative h1 {
+  max-inline-size: 21ch;
+  font-size: clamp(1.9rem, 4.05vw, 3.35rem);
+  overflow-wrap: anywhere;
+}
+
+.note-hero--narrative .note-dek {
+  color: var(--adl-hielo);
+}
+
+.note-hero--narrative .note-meta {
+  border-block-start-color: var(--note-hero-turquoise);
+}
+
+.note-hero--narrative .note-cover figcaption {
+  color: var(--note-hero-turquoise);
+}
+
+.note-hero--narrative .note-cover:not(.note-cover--institutional) img {
+  max-block-size: 34rem;
+  object-fit: contain;
+  object-position: center;
+}
+
+.note-hero--narrative .note-cover--institutional {
+  inline-size: min(100%, 12rem);
+}
+
+@media (min-width: 46rem) {
+  .note-hero--narrative.note-hero--with-cover {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
+  .note-hero--narrative .note-cover--institutional {
+    justify-self: center;
+  }
+}

@@ -10,6 +10,7 @@ byline: "Leonardo Arias"
 publication_date: "2026-12-02"
 minutes: 4
 note_composition: "editorial"
+note_hero: "narrative"
 note_cover:
   kind: "institutional"
   path: "/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg"

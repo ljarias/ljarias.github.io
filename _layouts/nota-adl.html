@@ -31,7 +31,7 @@
   <main id="contenido" class="c-container note-page{% if page.note_composition == 'editorial' %} note-page--editorial{% endif %}" tabindex="-1">
     {% if page.note_id %}
     <article class="note-reading{% if page.note_composition == 'editorial' %} note-reading--editorial{% endif %}">
-      <header{% if page.note_composition == 'editorial' %} class="note-hero{% if page.note_cover.path %} note-hero--with-cover{% endif %}"{% endif %}>
+      <header{% if page.note_composition == 'editorial' %} class="note-hero{% if page.note_hero == 'narrative' %} note-hero--narrative{% endif %}{% if page.note_cover.path %} note-hero--with-cover{% endif %}"{% endif %}>
         {% if page.note_composition == 'editorial' %}<div>{% endif %}
           <p class="note-theme">{{ page.note_id }} · {{ page.topic | escape }}</p>
           <h1>{{ page.title | escape }}</h1>
