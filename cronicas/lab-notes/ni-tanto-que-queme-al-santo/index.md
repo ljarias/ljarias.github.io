@@ -9,6 +9,14 @@ topic: "Selección tecnológica"
 byline: "Leonardo Arias"
 publication_date: "2026-12-02"
 minutes: 4
+note_composition: "editorial"
+note_cover:
+  kind: "institutional"
+  path: "/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg"
+  alt: "Logotipo oficial de Arias Data Lab"
+  width: 1254
+  height: 1254
+  caption: "Identidad institucional · Portada provisional"
 related_url: "/cronicas/lab-notes/tecnologia-facil-de-usar/"
 related_label: "Una buena tecnología no debería ser difícil de utilizar"
 ---
@@ -98,13 +106,11 @@ Entre ambos extremos está el verdadero desafío de la ingeniería.
 
 Necesitamos conservar la curiosidad, experimentar y aprender, pero también debemos desarrollar el criterio necesario para decidir cuándo una incorporación aporta valor y cuándo simplemente añade complejidad.
 
-Reutilizar antes de incorporar.
-
-Consolidar antes de ampliar.
-
-Medir antes de adoptar.
-
-Y garantizar que podamos devolvernos cuando descubramos que una decisión no fue la adecuada.
+- Reutilizar antes de incorporar.
+- Consolidar antes de ampliar.
+- Medir antes de adoptar.
+- Y garantizar que podamos devolvernos cuando descubramos que una decisión no fue la adecuada.
+{: .note-principles role="list" aria-label="Principios de selección tecnológica"}
 
 ## Recordar para qué construimos
 
@@ -123,9 +129,12 @@ Porque construir más no siempre significa avanzar. A veces, el verdadero avance
 Y, después de todo, quizá mi abuelita ya había formulado nuestra política de arquitectura mucho antes de que existieran los agentes inteligentes, los repositorios de GitHub o los modelos de lenguaje:
 
 Ni tanto que queme al santo ni tan poco que no lo alumbre.
+{: .note-refrain}
 
 Leonardo Arias\
 Arias Data Lab\
 Santa Marta, Colombia · Diciembre de 2026
+{: .note-signature}
 
-Lab Notes 007 | Reflexiones de ingeniería, innovación e inteligencia artificial.
+Lab Notes 007 \| Reflexiones de ingeniería, innovación e inteligencia artificial.
+{: .note-edition}
