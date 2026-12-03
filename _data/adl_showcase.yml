@@ -1,0 +1,36 @@
+- id: SHOWCASE-001
+  title: Constructor de chatbots offline
+  state: Recurso educativo abierto · acceso público
+  context: Crear asistentes basados en preguntas frecuentes y árboles de decisión sin conexión.
+  solution: Herramientas visuales para diseñar y exportar chatbots en el navegador.
+  technology: HTML, CSS y JavaScript; ejecución local en el navegador.
+  difference: El funcionamiento offline facilita el uso sin conexión durante la actividad.
+  evidence: La herramienta y su experiencia educativa están disponibles en el portal.
+  attribution: Arias Data Lab; consultar avisos y licencias del recurso.
+  license: Ver licencia y avisos incluidos con la herramienta.
+  url: /herramientas/constructor-chatbots/
+  related: /experiencias/chatbots-offline/
+- id: SHOWCASE-002
+  title: Banco de Problemas del Caribe
+  state: Recurso educativo abierto · acceso público
+  context: Practicar modelado de bases de datos mediante situaciones contextualizadas en el Caribe colombiano.
+  solution: Un banco navegable de problemas y recursos de apoyo para la documentación.
+  technology: Portal web HTML, CSS y JavaScript.
+  difference: Combina contextos regionales con actividades de modelado y apoyo de IA supervisada.
+  evidence: Los enunciados y la guía están disponibles en el portal.
+  attribution: Arias Data Lab; consultar la página Acerca del Banco.
+  license: Consultar los términos de uso publicados en el recurso.
+  url: /banco-problemas-caribe/
+  related: /banco-problemas-caribe/acerca-de.html
+- id: SHOWCASE-003
+  title: IA al Día
+  state: Divulgación · acceso público
+  context: Facilitar la lectura contextualizada de novedades globales de inteligencia artificial.
+  solution: Publicación editorial con noticias, fuentes y síntesis.
+  technology: Jekyll y GitHub Pages; archivo de publicaciones y recursos gráficos.
+  difference: Separa la cobertura global de la línea educativa Aula Inteligente.
+  evidence: El archivo y la explicación del enfoque están disponibles en el portal.
+  attribution: Arias Data Lab; consultar fuentes y atribuciones de cada edición.
+  license: Consultar los avisos y fuentes de cada publicación.
+  url: /ia-al-dia/
+  related: /ia-al-dia/acerca/

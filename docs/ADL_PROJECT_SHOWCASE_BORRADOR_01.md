@@ -1,7 +1,7 @@
-# ADL Project Showcase · borrador de trabajo
+# ADL Project Showcase v1.0 · estándar editorial
 
 **Misión:** ADL-CX-PROJECT-SHOWCASE-01
-**Estado:** propuesta pendiente de conciliar con ADL-CX-IDENTIDAD-ESTRATEGICA-01. No es el estándar v1.0 aprobado.
+**Estado:** implementado como candidato de revisión bajo la orden consolidada ADL-CX-IDENTIDAD-ESTRATEGICA-01 v2.0; pendiente de revisión y publicación.
 
 ## Propósito y ficha
 
@@ -22,7 +22,7 @@ En `origin/main` del portal, commit `18d7ad1e9795d8e1af0896081f86b80d74b67758`, 
 
 La existencia de rutas en Git no demuestra su disponibilidad actual en internet. El portal ya enlaza `https://www.linkedin.com/in/ljarias`; falta verificar su disponibilidad pública y titularidad actual. El correo profesional indicado para integrar es `ariasdatalab@gmail.com`.
 
-## Contrato propuesto
+## Contrato editorial
 
 1. Mantener una única entrada por iniciativa y sus enlaces asociados; distinguir herramienta y experiencia cuando cumplen funciones distintas.
 2. Usar el include existente como punto de integración o justificar una extensión compatible con filtros, navegación, enlaces históricos y funcionamiento sin JavaScript.
@@ -40,9 +40,9 @@ La existencia de rutas en Git no demuestra su disponibilidad actual en internet.
 
 Cada formato debe conservar la fecha, versión de la ficha fuente y aprobación aplicable. Son plantillas; no autorizan publicación.
 
-## Pendientes de integración
+## Registro editorial y pendientes
 
-- Recuperar la orden de identidad estratégica, aplicar sus decisiones y confirmar el estado de esta propuesta.
-- Inventariar y autorizar capturas y recursos gráficos específicos; verificar URL pública de LinkedIn.
-- Implementar y probar el componente y los metadatos sin duplicar el catálogo; actualizar memoria, bitácora, catálogo editorial y Control Center en sus fuentes canónicas.
+- El calendario editorial existente incorpora LinkedIn como canal de distribución sujeto a revisión: Crónicas, experiencias de desarrollo, investigación aplicada, divulgación, educación y proyectos y servicios. Español principal; inglés complementario para alcance internacional. No se crea un segundo calendario.
+- Fichas futuras: ADL Data Portal, ADL Engineering Harness, ADL Agent Mission Control, INEM Explora IA 2.0 (sujeto a autorización institucional) y ADL Vibe Engineering. Estado editorial: pendientes; no son anuncios de disponibilidad.
+- Los recursos gráficos sociales son piezas tipográficas, no capturas ni pruebas de impacto. Las capturas reales requieren revisión de contenido y autorización antes de difusión.
 - Conservar evidencia de QA y trazabilidad Git; no publicar sin autorización específica.

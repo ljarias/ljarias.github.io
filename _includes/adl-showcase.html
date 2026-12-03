@@ -1,0 +1,15 @@
+{% for entry in site.data.adl_showcase %}
+<article class="showcase-card" id="{{ entry.id | downcase }}">
+  <p class="showcase-id">{{ entry.id | escape }} · {{ entry.state | escape }}</p>
+  <h3>{{ entry.title | escape }}</h3>
+  <dl>
+    <dt>Contexto y problema</dt><dd>{{ entry.context | escape }}</dd>
+    <dt>Solución</dt><dd>{{ entry.solution | escape }}</dd>
+    <dt>Tecnología y arquitectura</dt><dd>{{ entry.technology | escape }}</dd>
+    <dt>Diferenciación</dt><dd>{{ entry.difference | escape }}</dd>
+    <dt>Evidencia y resultados</dt><dd>{{ entry.evidence | escape }} No se presenta una medición de impacto.</dd>
+    <dt>Autoría y licencias</dt><dd>{{ entry.attribution | escape }} {{ entry.license | escape }}</dd>
+  </dl>
+  <p><a href="{{ entry.url | relative_url }}">Explorar {{ entry.title | escape }}</a> · <a href="{{ entry.related | relative_url }}">Contexto y referencias</a></p>
+</article>
+{% endfor %}
