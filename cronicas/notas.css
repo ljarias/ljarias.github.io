@@ -93,3 +93,340 @@
   gap: .75rem 1.5rem;
   padding-block: 1rem 2rem;
 }
+
+/* Variante editorial optativa del layout nota-adl. */
+.note-page--editorial {
+  width: min(100% - 1.5rem, var(--c-max));
+  padding: clamp(.8rem, 3vw, 2rem) 0 clamp(2rem, 5vw, 4rem);
+  color: var(--adl-azul);
+  font-family: var(--adl-fuente);
+}
+
+.note-reading--editorial {
+  max-width: none;
+}
+
+.note-hero {
+  display: grid;
+  align-items: center;
+  gap: clamp(1.35rem, 4vw, 3.75rem);
+  padding: clamp(1.15rem, 5vw, 3.8rem);
+  border-block-start: .25rem solid var(--adl-amarillo);
+  border-radius: var(--c-radius);
+  background: var(--adl-azul);
+  color: var(--adl-hielo);
+}
+
+.note-hero .note-theme {
+  margin: 0;
+  color: var(--adl-amarillo);
+  font-size: .84rem;
+  letter-spacing: .045em;
+}
+
+.note-hero h1 {
+  max-inline-size: 19ch;
+  margin-block: .34em;
+  font-size: clamp(1.9rem, 4.35vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.note-hero .note-dek {
+  max-inline-size: 41ch;
+  margin-block: 0 1.35rem;
+  color: var(--adl-celeste);
+  font-size: clamp(1.03rem, 1.65vw, 1.26rem);
+}
+
+.note-hero .note-meta {
+  margin: 0;
+  padding-block-start: .85rem;
+  border-block-start: 1px solid var(--adl-turquesa);
+  font-size: .875rem;
+}
+
+.note-hero .note-meta span {
+  font-weight: 700;
+}
+
+.note-cover {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.note-cover-media {
+  overflow: hidden;
+  border-radius: var(--c-radius-sm);
+}
+
+.note-cover img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.note-cover--institutional .note-cover-media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: clamp(.7rem, 2vw, 1.4rem);
+  background: var(--adl-hielo);
+}
+
+.note-cover--institutional img {
+  inline-size: min(100%, 24rem);
+  block-size: 100%;
+  min-block-size: 0;
+  object-fit: contain;
+}
+
+.note-cover figcaption {
+  margin-block-start: .55rem;
+  color: var(--adl-celeste);
+  font-size: .8rem;
+  line-height: 1.4;
+}
+
+.note-reading--editorial > :is(.note-body, .note-related) {
+  width: min(100% - 1rem, 65ch);
+  margin-inline: auto;
+}
+
+.note-reading--editorial .note-body {
+  margin-block-start: clamp(1.8rem, 5vw, 4rem);
+  font-size: clamp(1.03rem, 1.6vw, 1.16rem);
+}
+
+.note-reading--editorial .note-body h2 {
+  margin-block: clamp(2.3rem, 6vw, 3.7rem) .55em;
+  padding-block-start: .6em;
+  border-block-start: 1px solid var(--adl-borde);
+  font-size: clamp(1.45rem, 3.4vw, 2.1rem);
+  line-height: 1.2;
+}
+
+.note-reading--editorial :is(blockquote, .note-refrain) {
+  margin: 1.4rem 0;
+  padding: clamp(1rem, 3vw, 1.55rem);
+  border-inline-start: .25rem solid var(--adl-turquesa);
+  border-radius: 0 var(--c-radius-sm) var(--c-radius-sm) 0;
+  background: var(--adl-celeste);
+  color: var(--adl-azul);
+  font-size: clamp(1.23rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.43;
+}
+
+.note-reading--editorial blockquote p {
+  margin: 0;
+}
+
+.note-reading--editorial .note-principles {
+  display: grid;
+  gap: .7rem;
+  margin: 1.55rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note-reading--editorial .note-principles li {
+  display: grid;
+  align-content: center;
+  padding: .9rem 1rem;
+  border-inline-start: .25rem solid var(--adl-amarillo);
+  border-radius: 0 var(--c-radius-sm) var(--c-radius-sm) 0;
+  background: var(--adl-azul);
+  color: var(--adl-hielo);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.note-reading--editorial .note-signature {
+  margin-block-start: 1.6rem;
+  font-weight: 700;
+}
+
+.note-reading--editorial .note-edition {
+  color: var(--adl-gris);
+  font-size: .9rem;
+}
+
+.note-reading--editorial .note-related {
+  margin-block-start: 2rem;
+  padding: 1.1rem;
+  border: 1px solid var(--adl-borde);
+  border-radius: var(--c-radius-sm);
+  background: var(--adl-hielo);
+}
+
+.note-reading--editorial .note-related h2 {
+  margin-block-start: 0;
+}
+
+.note-reading--editorial .note-related ul {
+  margin: 0;
+  padding-inline-start: 1.3rem;
+}
+
+.note-reading--editorial .note-related a {
+  display: inline-block;
+  min-block-size: 2.75rem;
+  align-content: center;
+  color: var(--adl-azul);
+}
+
+@media (min-width: 38rem) {
+  .note-reading--editorial .note-principles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 46rem) {
+  .note-hero--with-cover {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+}
+
+/* Dirección conceptual-narrativa de Project Showcase v1.1.1. */
+.note-hero--narrative {
+  --note-hero-blue: #111e36;
+  --note-hero-dark: #0a1426;
+  --note-hero-turquoise: #8bdfd3;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--note-hero-blue) linear-gradient(110deg, var(--note-hero-blue), var(--note-hero-dark));
+  color: #fff;
+}
+
+.note-hero--narrative h1 {
+  max-inline-size: 21ch;
+  font-size: clamp(1.9rem, 4.05vw, 3.35rem);
+  overflow-wrap: anywhere;
+}
+
+.note-hero--narrative .note-dek {
+  color: var(--adl-hielo);
+}
+
+.note-hero--narrative .note-meta {
+  border-block-start-color: var(--note-hero-turquoise);
+}
+
+.note-hero--narrative .note-cover figcaption {
+  color: var(--note-hero-turquoise);
+}
+
+.note-hero--narrative:not(.note-hero--illustrated) .note-cover:not(.note-cover--institutional) img {
+  max-block-size: 34rem;
+  object-fit: contain;
+  object-position: center;
+}
+
+.note-hero--narrative .note-cover--institutional {
+  inline-size: min(100%, 12rem);
+}
+
+@media (min-width: 46rem) {
+  .note-hero--narrative.note-hero--with-cover {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
+  .note-hero--narrative .note-cover--institutional {
+    justify-self: center;
+  }
+}
+
+/* Portada narrativa a sangre con el texto editorial en la capa de lectura. */
+.note-hero--illustrated {
+  gap: 0;
+  padding: 0;
+  border-block-start: 0;
+  overflow: hidden;
+}
+
+.note-hero--illustrated .note-hero-copy {
+  padding: clamp(1.2rem, 5vw, 3.8rem);
+}
+
+.note-hero--illustrated h1 {
+  max-inline-size: 100%;
+  padding-inline-start: .35em;
+  border-inline-start: .075em solid var(--adl-amarillo);
+  text-wrap: balance;
+}
+
+.note-hero--illustrated .note-title-accent {
+  display: block;
+  margin-block-start: .1em;
+  color: var(--adl-amarillo);
+  font-size: .8em;
+}
+
+.note-hero--illustrated .note-cover-media {
+  position: relative;
+  border-radius: 0;
+}
+
+.note-hero--illustrated .note-cover-media::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 20, 38, .45), transparent 26%);
+  content: "";
+  pointer-events: none;
+}
+
+.note-hero--illustrated .note-cover img {
+  max-block-size: none;
+}
+
+.note-hero--illustrated .note-cover figcaption {
+  margin: 0;
+  padding: .55rem clamp(1.2rem, 5vw, 3.8rem);
+}
+
+@media (min-width: 46rem) {
+  .note-hero--illustrated.note-hero--with-cover {
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+    aspect-ratio: 16 / 9;
+  }
+
+  .note-hero--illustrated .note-hero-copy {
+    z-index: 1;
+    padding: clamp(1.6rem, 4.2vw, 3.5rem) 0 clamp(1.6rem, 4.2vw, 3.5rem) clamp(1.6rem, 4.2vw, 3.5rem);
+  }
+
+  .note-hero--illustrated h1 {
+    font-size: clamp(1.8rem, 4.05vw, 3.5rem);
+  }
+
+  .note-hero--illustrated .note-cover,
+  .note-hero--illustrated .note-cover-media {
+    position: absolute;
+    inset: 0;
+  }
+
+  .note-hero--illustrated .note-cover-media::after {
+    background: linear-gradient(90deg, rgba(5, 17, 31, .96), rgba(5, 17, 31, .83) 45%, rgba(5, 17, 31, .72) 56%, transparent 69%);
+  }
+
+  .note-hero--illustrated .note-cover picture,
+  .note-hero--illustrated .note-cover img {
+    display: block;
+    block-size: 100%;
+  }
+
+  .note-hero--illustrated .note-cover img {
+    object-fit: cover;
+    object-position: 76% center;
+  }
+
+  .note-hero--illustrated .note-cover figcaption {
+    position: absolute;
+    inset-inline-end: .85rem;
+    inset-block-end: .85rem;
+    padding: .3rem .55rem;
+    border-radius: var(--c-radius-sm);
+    background: var(--note-hero-dark);
+  }
+}
