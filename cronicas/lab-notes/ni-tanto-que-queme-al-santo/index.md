@@ -12,12 +12,25 @@ minutes: 4
 note_composition: "editorial"
 note_hero: "narrative"
 note_cover:
-  kind: "institutional"
-  path: "/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg"
-  alt: "Logotipo oficial de Arias Data Lab"
-  width: 1254
-  height: 1254
-  caption: "Identidad institucional · Portada provisional"
+  kind: "full-bleed"
+  path: "/assets/cronicas/ln-007/ADL_LN007_vela_hero_base_1024x576.jpg"
+  alt: "Composición fotográfica editorial en atmósfera nocturna azul petróleo: una vela encendida sobre un candelabro de latón dorado en el tercio derecho proyecta un reflejo cálido sobre una mesa oscura veteada, dejando espacio limpio a la izquierda. Imagen conceptual sin texto para la cabecera de Lab Notes 007 de Arias Data Lab."
+  width: 1024
+  height: 576
+  caption: "Pieza editorial · Lab Note"
+  webp_sources:
+    - path: "/assets/cronicas/ln-007/ADL_LN007_vela_hero_base_640w.webp"
+      width: 640
+    - path: "/assets/cronicas/ln-007/ADL_LN007_vela_hero_base_960w.webp"
+      width: 960
+    - path: "/assets/cronicas/ln-007/ADL_LN007_vela_hero_base_1024x576.webp"
+      width: 1024
+note_share_image:
+  path: "/assets/cronicas/ln-007/ADL_LN007_open_graph_1200x630.png"
+  alt: "Tarjeta social Open Graph de Arias Data Lab para Lab Notes 007 (Selección Tecnológica). Presenta el logotipo oficial ADL v4.0 sobre tarjeta blanca, el rótulo Pieza editorial · Lab Note, el titular «Ni tanto que queme al santo: cuando innovar también significa saber parar.», la síntesis editorial y una vela encendida en candelabro de latón a la derecha sobre fondo azul oscuro."
+  type: "image/png"
+  width: 1200
+  height: 630
 related_url: "/cronicas/lab-notes/tecnologia-facil-de-usar/"
 related_label: "Una buena tecnología no debería ser difícil de utilizar"
 ---

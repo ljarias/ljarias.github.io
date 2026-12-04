@@ -315,7 +315,7 @@
   color: var(--note-hero-turquoise);
 }
 
-.note-hero--narrative .note-cover:not(.note-cover--institutional) img {
+.note-hero--narrative:not(.note-hero--illustrated) .note-cover:not(.note-cover--institutional) img {
   max-block-size: 34rem;
   object-fit: contain;
   object-position: center;
@@ -332,5 +332,101 @@
 
   .note-hero--narrative .note-cover--institutional {
     justify-self: center;
+  }
+}
+
+/* Portada narrativa a sangre con el texto editorial en la capa de lectura. */
+.note-hero--illustrated {
+  gap: 0;
+  padding: 0;
+  border-block-start: 0;
+  overflow: hidden;
+}
+
+.note-hero--illustrated .note-hero-copy {
+  padding: clamp(1.2rem, 5vw, 3.8rem);
+}
+
+.note-hero--illustrated h1 {
+  max-inline-size: 100%;
+  padding-inline-start: .35em;
+  border-inline-start: .075em solid var(--adl-amarillo);
+  text-wrap: wrap;
+}
+
+.note-hero--illustrated .note-title-accent {
+  display: block;
+  margin-block-start: .1em;
+  color: var(--adl-amarillo);
+  font-size: .8em;
+}
+
+.note-hero--illustrated .note-cover-media {
+  position: relative;
+  border-radius: 0;
+}
+
+.note-hero--illustrated .note-cover-media::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 20, 38, .45), transparent 26%);
+  content: "";
+  pointer-events: none;
+}
+
+.note-hero--illustrated .note-cover img {
+  max-block-size: none;
+}
+
+.note-hero--illustrated .note-cover figcaption {
+  margin: 0;
+  padding: .55rem clamp(1.2rem, 5vw, 3.8rem);
+}
+
+@media (min-width: 46rem) {
+  .note-hero--illustrated.note-hero--with-cover {
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+    aspect-ratio: 16 / 9;
+  }
+
+  .note-hero--illustrated .note-hero-copy {
+    z-index: 1;
+    padding: clamp(1.6rem, 4.2vw, 3.5rem) 0 clamp(1.6rem, 4.2vw, 3.5rem) clamp(1.6rem, 4.2vw, 3.5rem);
+  }
+
+  .note-hero--illustrated h1 {
+    font-size: clamp(1.8rem, 4.05vw, 3.5rem);
+  }
+
+  .note-hero--illustrated .note-cover,
+  .note-hero--illustrated .note-cover-media {
+    position: absolute;
+    inset: 0;
+  }
+
+  .note-hero--illustrated .note-cover-media::after {
+    background: linear-gradient(90deg, rgba(5, 17, 31, .96), rgba(5, 17, 31, .83) 43%, rgba(5, 17, 31, .42) 53%, transparent 68%);
+  }
+
+  .note-hero--illustrated .note-cover picture,
+  .note-hero--illustrated .note-cover img {
+    display: block;
+    block-size: 100%;
+  }
+
+  .note-hero--illustrated .note-cover img {
+    object-fit: cover;
+    object-position: 76% center;
+  }
+
+  .note-hero--illustrated .note-cover figcaption {
+    position: absolute;
+    inset-inline-end: .85rem;
+    inset-block-end: .85rem;
+    padding: .3rem .55rem;
+    border-radius: var(--c-radius-sm);
+    background: var(--note-hero-dark);
   }
 }
