@@ -351,7 +351,7 @@
   max-inline-size: 100%;
   padding-inline-start: .35em;
   border-inline-start: .075em solid var(--adl-amarillo);
-  text-wrap: wrap;
+  text-wrap: balance;
 }
 
 .note-hero--illustrated .note-title-accent {
@@ -407,7 +407,7 @@
   }
 
   .note-hero--illustrated .note-cover-media::after {
-    background: linear-gradient(90deg, rgba(5, 17, 31, .96), rgba(5, 17, 31, .83) 43%, rgba(5, 17, 31, .42) 53%, transparent 68%);
+    background: linear-gradient(90deg, rgba(5, 17, 31, .96), rgba(5, 17, 31, .83) 45%, rgba(5, 17, 31, .72) 56%, transparent 69%);
   }
 
   .note-hero--illustrated .note-cover picture,
