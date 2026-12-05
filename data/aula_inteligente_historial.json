@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "title": "Aula Inteligente — Adolescentes que usaron IA para hacer tareas, por ingresos familiares",
-    "source": "https://www.edweek.org/technology/do-parents-encourage-kids-to-use-ai-for-schoolwork-depends-on-their-income/2026/11",
-    "chart": "assets/infografias/aula-2026-11-23.svg"
-  },
-  {
     "date": "2026-11-24",
     "title": "Aula Inteligente — Usos declarados de IA para apoyo de salud mental entre estudiantes de Bath",
     "source": "https://mental.jmir.org/2026/1/e96196",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Tipos de pensamiento solicitados en espacios docentes con IA",
     "source": "https://www.eschoolnews.com/digital-learning/2026/12/04/confronting-fears-about-ai-in-the-classroom/",
     "chart": "assets/infografias/aula-2026-12-04.svg"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Aula Inteligente — Consultas de estudiantes al chatbot por función cognitiva",
+    "source": "https://doi.org/10.1007/s10639-026-14189-5",
+    "chart": "assets/infografias/aula-2026-12-05.svg"
   }
 ]
