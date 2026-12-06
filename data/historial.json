@@ -461,5 +461,43 @@
       "https://www.techradar.com/pro/power-demands-at-ai-data-centers-set-to-double-by-2030-adding-the-equivalent-of-another-great-britain-to-the-grid-as-an-extra-usd4-trillion-in-spending-kicks-in?utm_source=openai"
     ],
     "model": "gpt-5.6-luna"
+  },
+  {
+    "date": "2026-12-06",
+    "edition_type": "weekly",
+    "period_start": "2026-11-30",
+    "period_end": "2026-12-06",
+    "post": "_posts/2026-12-06-ia-al-dia.md",
+    "titles": [
+      "Modelos de Anthropic y OpenAI detectan debilidades relacionadas con el cifrado",
+      "MI6 advierte sobre una etapa de mayor ciberconflicto y pérdida de control humano",
+      "Empresas tecnológicas y líderes políticos respaldan principios de supervisión humana",
+      "Fiscales estadounidenses piden más protección contra usos violentos de chatbots",
+      "La advertencia de un inversor de Anthropic reabre el debate sobre una pausa",
+      "La desinformación personalizada aparece como una amenaza geopolítica creciente",
+      "La IA enfrenta una prueba de confianza pública: innovación rápida frente a seguridad demostrable"
+    ],
+    "urls": [
+      "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e",
+      "https://apnews.com/article/571296332d9ceceef4cef652d0b16436",
+      "https://apnews.com/article/571296332d9ceceef4cef652d0b16436?utm_source=openai",
+      "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625",
+      "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625?utm_source=openai",
+      "https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596",
+      "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf",
+      "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf?utm_source=openai",
+      "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592",
+      "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592?utm_source=openai",
+      "https://apnews.com/article/e61c37b7af906dc3852308f993662889",
+      "https://apnews.com/article/e61c37b7af906dc3852308f993662889?utm_source=openai",
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026?googsrc=ai-uk&utm_source=openai",
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026?utm_source=openai",
+      "https://www.preciseimpact.ai/briefing/ai-news-digest-2026-12-06",
+      "https://www.sis.gov.uk/news/2026-speech-blaise-metreweli-chief-mi6/",
+      "https://www.youtube.com/watch?v=mj8b8AWEsiHc",
+      "https://www.youtube.com/watch?v=mj8bAWEsiHc&utm_source=openai"
+    ],
+    "model": "gpt-5.6-luna"
   }
 ]
