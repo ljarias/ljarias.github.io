@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "title": "Aula Inteligente — Usos declarados de IA para apoyo de salud mental entre estudiantes de Bath",
-    "source": "https://mental.jmir.org/2026/1/e96196",
-    "chart": "assets/infografias/aula-2026-11-24.svg"
-  },
-  {
     "date": "2026-11-25",
     "title": "Aula Inteligente — Metas porcentuales anunciadas por Ball State",
     "source": "https://www.bsu.edu/news/press-center/archives/2026/11/lilly-endowment-awards-12-million-grant-to-advance-ai-education-at-ball-state-university",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Consultas de estudiantes al chatbot por función cognitiva",
     "source": "https://doi.org/10.1007/s10639-026-14189-5",
     "chart": "assets/infografias/aula-2026-12-05.svg"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Aula Inteligente — Metaanálisis positivos auditados sobre IA educativa",
+    "source": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/",
+    "chart": "assets/infografias/aula-2026-12-06.svg"
   }
 ]
