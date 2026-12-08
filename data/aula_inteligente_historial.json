@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "title": "Aula Inteligente — Metas porcentuales anunciadas por Ball State",
-    "source": "https://www.bsu.edu/news/press-center/archives/2026/11/lilly-endowment-awards-12-million-grant-to-advance-ai-education-at-ball-state-university",
-    "chart": "assets/infografias/aula-2026-11-25.svg"
-  },
-  {
     "date": "2026-11-26",
     "title": "Aula Inteligente — Docentes de Hanói que declararon usar IA",
     "source": "https://www.ep-journals.org/articles/the-current-state-of-ai-tool-adoption-in-teaching-at-af2dea33/pdf",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Metaanálisis positivos auditados sobre IA educativa",
     "source": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/",
     "chart": "assets/infografias/aula-2026-12-06.svg"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Aula Inteligente — Alcance inicial del currículo AI User de Carnegie Mellon",
+    "source": "https://www.cmu.edu/teel/projects/ai-user.html",
+    "chart": "assets/infografias/aula-2026-12-07.svg"
   }
 ]
