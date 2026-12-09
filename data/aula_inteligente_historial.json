@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "title": "Aula Inteligente — Docentes de Hanói que declararon usar IA",
-    "source": "https://www.ep-journals.org/articles/the-current-state-of-ai-tool-adoption-in-teaching-at-af2dea33/pdf",
-    "chart": "assets/infografias/aula-2026-11-26.svg"
-  },
-  {
     "date": "2026-11-27",
     "title": "Aula Inteligente — Docentes que usan IA en el aula",
     "source": "https://www.edweek.org/technology/why-teacher-ai-use-has-plateaued-and-what-could-come-next/2026/11",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Alcance inicial del currículo AI User de Carnegie Mellon",
     "source": "https://www.cmu.edu/teel/projects/ai-user.html",
     "chart": "assets/infografias/aula-2026-12-07.svg"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Aula Inteligente — Distritos que bloquean funciones de búsqueda con IA de Google",
+    "source": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
+    "chart": "assets/infografias/aula-2026-12-08.svg"
   }
 ]
