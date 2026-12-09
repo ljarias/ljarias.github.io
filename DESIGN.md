@@ -9,6 +9,12 @@ Estado: propuesta de integración para el portal canónico `ljarias/ljarias.gith
 - Heredar [los tokens corporativos v3.2](assets/brand/adl-tokens.css). El azul institucional `#102A43` domina el bloque de inicio y los títulos. Usar turquesa `#087F8C` como complemento en enlaces y acciones, y celeste `#D7F1F5` para texto de acento sobre el azul. Blanco e hielo `#F6F9FC` sostienen las demás superficies. Sobre hielo, usar `#076E79` para el texto turquesa pequeño y asegurar el contraste. Gris `#475569` y borde `#DCE6EC` se usan en texto secundario y divisores. Aplicar los acentos por tema en el borde de la tarjeta y reservar el mayor colorido para las ilustraciones originales de secciones y crónicas.
 - Tipografía Inter, con reserva `system-ui` y el resto del stack canónico. Priorizar Inter local antes de añadir una descarga. H1 único con cuerpo adaptable, H2 para secciones, H3 para grupos o tarjetas y H4 en las Crónicas inaugurales cuando estén dentro de su grupo. Conservar párrafos de anchura legible y etiquetas de enlace que describan el destino.
 
+## Monograma complementario · Adenda de identidad v4.1
+
+Consultar la [documentación canónica de marca](assets/brand/README.md#reutilización-de-archivos-de-marca) antes de incorporar recursos de identidad a una pieza. Los generadores gráficos deben utilizar los archivos canónicos, incorporados directamente o en composición posterior. Mantener el texto ADL como texto donde cumpla una función de lectura.
+
+El monograma complementario v1.0 sigue en revisión visual para fusión. Se reserva para sellos, espacios editoriales compactos y créditos gráficos. Usar el maestro v4.0 como firma institucional y el isotipo cuadrado en navegación y favicon. Emplear la versión multicolor en blanco o hielo y la versión blanca en fondos oscuros. Conservar proporciones, margen y transparencia. Usar los SVG o PNG del [manifiesto complementario](assets/brand/logo/complementario/v1.0/manifest.json) y aplicar las reglas de texto alternativo de la adenda. Los seis SVG oficiales v4.0 y los tokens v3.2 se conservan íntegros.
+
 ## Escala tipográfica
 
 | Rol | Tamaño en el prototipo | Aplicación |
