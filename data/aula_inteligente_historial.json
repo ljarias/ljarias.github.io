@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "title": "Aula Inteligente — Docentes que usan IA en el aula",
-    "source": "https://www.edweek.org/technology/why-teacher-ai-use-has-plateaued-and-what-could-come-next/2026/11",
-    "chart": "assets/infografias/aula-2026-11-27.svg"
-  },
-  {
     "date": "2026-11-28",
     "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
     "source": "https://www.nature.com/articles/s41598-026-81859-2",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Distritos que bloquean funciones de búsqueda con IA de Google",
     "source": "https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/",
     "chart": "assets/infografias/aula-2026-12-08.svg"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Aula Inteligente — Uso de IA en instituciones de educación superior",
+    "source": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/12/Concept%20Note%20-%20Regional%20Dialogue%20AI%20in%20Higher%20Education.pdf",
+    "chart": "assets/infografias/aula-2026-12-09.svg"
   }
 ]
