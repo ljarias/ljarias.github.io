@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
-    "source": "https://www.nature.com/articles/s41598-026-81859-2",
-    "chart": "assets/infografias/aula-2026-11-28.svg"
-  },
-  {
     "date": "2026-11-29",
     "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
     "source": "https://www.nature.com/articles/s41598-026-81859-2",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Uso de IA en instituciones de educación superior",
     "source": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/12/Concept%20Note%20-%20Regional%20Dialogue%20AI%20in%20Higher%20Education.pdf",
     "chart": "assets/infografias/aula-2026-12-09.svg"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Aula Inteligente — Días de publicación de las novedades educativas destacadas",
+    "source": "https://doi.org/10.1016/j.compedu.2026.105817",
+    "chart": "assets/infografias/aula-2026-12-11.svg"
   }
 ]
