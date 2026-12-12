@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "title": "Aula Inteligente — Ganancia en prompting orientado al aprendizaje según la intervención",
-    "source": "https://www.nature.com/articles/s41598-026-81859-2",
-    "chart": "assets/infografias/aula-2026-11-29.svg"
-  },
-  {
     "date": "2026-11-30",
     "title": "Aula Inteligente — Tamaño de las muestras en dos estudios recientes sobre IA educativa",
     "source": "https://doi.org/10.3389/fpsyg.2026.1954986",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Días de publicación de las novedades educativas destacadas",
     "source": "https://doi.org/10.1016/j.compedu.2026.105817",
     "chart": "assets/infografias/aula-2026-12-11.svg"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Aula Inteligente — Resultados internos comunicados por Alpha School",
+    "source": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
+    "chart": "assets/infografias/aula-2026-12-12.svg"
   }
 ]
