@@ -1,5 +1,7 @@
 ---
 adl_page: red
+title: "Tablero de Monitoreo de una Red Piezométrica Departamental | Arias Data Lab"
+description: "Ficha corporativa del Tablero de Monitoreo de una Red Piezométrica Departamental en Arias Data Lab: visualización ambiental, series temporales y apoyo a la lectura de datos públicos."
 ---
 <!DOCTYPE html>
 
@@ -8,8 +10,8 @@ adl_page: red
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#102A43" name="theme-color"/>
-<meta content="Ficha corporativa del Tablero de Monitoreo de una Red Piezométrica Departamental en Arias Data Lab: visualización ambiental, series temporales y apoyo a la lectura de datos públicos." name="description"/>
-<title>Tablero de Monitoreo de una Red Piezométrica Departamental | Arias Data Lab</title>
+<meta content="{{ page.description | escape }}" name="description"/>
+<title>{{ page.title | escape }}</title>
 <link href="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../arias-data-lab/portal.css?v=1.4" rel="stylesheet"/>
 <style>
@@ -23,6 +25,8 @@ adl_page: red
 
 <link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
 <script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
+{% include adl-canonical.html %}
+{% include adl-social.html title=page.title description=page.description %}
 </head>
 <body>
 {% include adl-navegacion.html %}

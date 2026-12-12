@@ -4,8 +4,12 @@ adl_page: ia
 title: IA al Día
 permalink: /ia-al-dia/
 description: "IA al Día: noticias semanales de inteligencia artificial de interés global, investigación, industria, modelos, seguridad, regulación y sociedad."
-social_image: /assets/social/ia-al-dia.png
-social_image_alt: "IA al Día: noticias y contexto sobre inteligencia artificial"
+social_image:
+  path: /assets/social/ia-al-dia.png
+  alt: "IA al Día: noticias y contexto sobre inteligencia artificial"
+  type: image/png
+  width: 1200
+  height: 630
 ---
 <section class="hero">
   <div class="container hero-grid">

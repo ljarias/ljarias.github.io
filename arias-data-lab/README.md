@@ -2,7 +2,7 @@
 
 **Fase 7 · versión 1.0 · 12 de octubre de 2026**
 
-Sitio: https://ljarias.github.io/arias-data-lab/
+Sitio: https://ariasdatalab.com/arias-data-lab/
 
 ## Arquitectura y publicación
 
@@ -85,9 +85,9 @@ Las cuatro páginas del portal y sus fichas pasaron a usar el **SVG maestro edit
 
 ## Portada corporativa en el dominio raíz (12/10/2026)
 
-El portal **Arias-Data-Lab** está publicado como entrada principal en `https://ljarias.github.io/`, usando la misma presentación aprobada, logo SVG v4.0 y estilos de `/arias-data-lab/portal.css`. Para evitar contenido duplicado y mantener los marcadores anteriores, la dirección `https://ljarias.github.io/arias-data-lab/` redirige a la raíz y conserva fragmentos de navegación.
+El portal **Arias-Data-Lab** está publicado como entrada principal en `https://ariasdatalab.com/`, usando la misma presentación aprobada, logo SVG v4.0 y estilos de `/arias-data-lab/portal.css`. Para evitar contenido duplicado y mantener los marcadores anteriores, la dirección `https://ariasdatalab.com/arias-data-lab/` redirige a la raíz y conserva fragmentos de navegación.
 
-IA al Día se consulta en `https://ljarias.github.io/ia-al-dia/`. El Banco de Problemas permanece en su ruta anterior y el catálogo de productos conserva la URL `/arias-data-lab/productos/`, sin exposición del código de los proyectos privados.
+IA al Día se consulta en `https://ariasdatalab.com/ia-al-dia/`. El Banco de Problemas permanece en su ruta anterior y el catálogo de productos conserva la URL `/arias-data-lab/productos/`, sin exposición del código de los proyectos privados.
 
 La compilación Jekyll conserva publicaciones y sus contenidos; se actualizaron los enlaces de las infografías y se generaron redirecciones estáticas desde rutas históricas de IA al Día. La automatización semanal permanece habilitada.
 

@@ -1,0 +1,9 @@
+<meta property="og:type" content="{{ include.type | default: 'website' }}">
+<meta property="og:site_name" content="Arias Data Lab">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="{{ include.title | escape }}">
+<meta property="og:description" content="{{ include.description | escape }}">
+<meta property="og:url" content="{{ page.url | replace: '/index.html', '/' | absolute_url | escape }}">
+{% include adl-social-image.html image=include.image %}
+<meta name="twitter:title" content="{{ include.title | escape }}">
+<meta name="twitter:description" content="{{ include.description | escape }}">

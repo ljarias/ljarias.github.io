@@ -1,12 +1,27 @@
 ---
+title: "Arias Data Lab · Tecnología con criterio humano"
+description: "Ingeniería de software, ciencia de datos, inteligencia artificial y recursos educativos desde Santa Marta, Colombia."
 ---
 <!doctype html>
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://ljarias.github.io/">
-<title>Arias Data Lab · Tecnología con criterio humano</title>
+{% include adl-canonical.html %}
+<meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }}</title>
+{% include adl-social.html title=page.title description=page.description %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": {{ '/#organizacion' | absolute_url | jsonify }},
+  "name": "Arias Data Lab",
+  "url": {{ '/' | absolute_url | jsonify }},
+  "logo": {{ '/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg' | absolute_url | jsonify }},
+  "sameAs": ["https://www.linkedin.com/company/ariasdatalab/"]
+}
+</script>
 <link rel="icon" href="assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/brand/adl-tokens.css">
 <link rel="stylesheet" href="arias-data-lab/portal-home.css?v=4">
@@ -189,7 +204,7 @@
 </div></div></section><section aria-labelledby="method-title" class="principles-section section-padding" id="metodo"><div class="container principles-layout"><div><p class="eyebrow dark">CÓMO TRABAJAMOS</p><h2 id="method-title">El criterio antes que el código.</h2><p>Las herramientas cambian. Entender el problema, documentar decisiones y comprobar los resultados sigue siendo esencial.</p></div>
 <div class="steps"><article class="step"><span>01</span><div><h3>Entender el contexto</h3><p>Reconocer la necesidad y las condiciones reales.</p></div></article><article class="step"><span>02</span><div><h3>Diseñar con propósito</h3><p>Construir modelos comprensibles y elegir tecnologías adecuadas.</p></div></article><article class="step"><span>03</span><div><h3>Validar con evidencia</h3><p>Probar, documentar y explicar las decisiones tomadas.</p></div></article></div></div></section>
       </details>
-      <section aria-labelledby="contact-title" class="contact-section" id="contacto"><div class="container contact-layout"><div><h2 id="contact-title">¿Tienes un problema que merece una buena solución?</h2><p>Conversemos sobre ideas, recursos educativos o iniciativas relacionadas con software, datos e inteligencia artificial.</p></div><div class="contact-actions"><a class="button contact-button" href="mailto:ariasdatalab@gmail.com?subject=Contacto%20desde%20Arias%20Data%20Lab">Escribir un correo ↗</a><a href="institucional/">Identidad, compromisos y servicios</a><a href="https://www.linkedin.com/company/ariasdatalab/" rel="noopener noreferrer">LinkedIn de Arias Data Lab</a></div></div></section>
+      <section aria-labelledby="contact-title" class="contact-section" id="contacto"><div class="container contact-layout"><div><h2 id="contact-title">¿Tienes un problema que merece una buena solución?</h2><p>Conversemos sobre ideas, recursos educativos o iniciativas relacionadas con software, datos e inteligencia artificial.</p></div><div class="contact-actions"><a class="button contact-button" href="https://www.linkedin.com/company/ariasdatalab/" rel="noopener noreferrer">Contactar por LinkedIn ↗</a><a href="institucional/">Identidad, compromisos y servicios</a></div></div></section>
     </div>
   </section>
 </main>

@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 
 from openai import OpenAI
 
+from dominio_portal import canonicalize_portal_urls
+
 ROOT = Path(__file__).resolve().parent.parent
 PROMPT_PATH = ROOT / "prompts" / "editor_aula_inteligente.md"
 POSTS_DIR = ROOT / "_posts"
@@ -36,7 +38,7 @@ def yaml_escape(value: str) -> str:
 def clean_body(text: str) -> str:
     text = text.strip()
     text = re.sub(r"```(?:markdown)?\s*", "", text, flags=re.IGNORECASE)
-    return text.replace("```", "").strip()
+    return canonicalize_portal_urls(text.replace("```", "").strip())
 
 
 def parse_chart(text: str) -> tuple[dict, str]:
@@ -71,9 +73,11 @@ def parse_chart(text: str) -> tuple[dict, str]:
             raise RuntimeError("La gráfica contiene valores no numéricos o negativos.")
         numeric.append(float(value))
     chart["values"] = numeric
+    chart["labels"] = [canonicalize_portal_urls(label) for label in labels]
     for required in ("title", "unit", "source", "sample", "caption"):
         if not isinstance(chart.get(required), str) or not chart[required].strip():
             raise RuntimeError(f"Falta el campo de gráfica: {required}.")
+        chart[required] = canonicalize_portal_urls(chart[required])
     body = re.sub(r"\n?DATA_CHART_START\s*\{.*?\}\s*DATA_CHART_END\s*", "\n", text, flags=re.DOTALL).strip()
     return chart, clean_body(body)
 

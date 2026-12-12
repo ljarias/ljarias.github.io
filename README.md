@@ -1,6 +1,8 @@
 # Arias-Data-Lab · Portal corporativo y ecosistema digital
 
-**Portada principal:** https://ljarias.github.io/  
+**Portada principal:** https://ariasdatalab.com/  
+**URL histórica:** https://ljarias.github.io/ (alias administrado por GitHub Pages).
+
 **Identidad:** Arias-Data-Lab · *Tecnología con criterio humano.*
 
 Este repositorio público reúne el portal profesional, recursos educativos, el observatorio de inteligencia artificial y las presentaciones públicas de proyectos con código privado.
@@ -9,15 +11,15 @@ Este repositorio público reúne el portal profesional, recursos educativos, el 
 
 | Página | Dirección |
 |---|---|
-| Portal corporativo principal | [ljarias.github.io](https://ljarias.github.io/) |
-| Observatorio de IA — entrada común | [ljarias.github.io/observatorio-ia/](https://ljarias.github.io/observatorio-ia/) |
-| IA al Día — noticias globales de IA | [ljarias.github.io/ia-al-dia/](https://ljarias.github.io/ia-al-dia/) |
-| Aula Inteligente — noticias de IA del sector educativo | [ljarias.github.io/aula-inteligente/](https://ljarias.github.io/aula-inteligente/) |
-| Archivo y noticias de IA | [ljarias.github.io/ia-al-dia/](https://ljarias.github.io/ia-al-dia/#ultimas) |
-| Transparencia y telemetría | [ljarias.github.io/ia-al-dia/telemetria/](https://ljarias.github.io/ia-al-dia/telemetria/) |
-| Acerca de IA al Día | [ljarias.github.io/ia-al-dia/acerca/](https://ljarias.github.io/ia-al-dia/acerca/) |
-| Banco de Problemas del Caribe | [ljarias.github.io/banco-problemas-caribe/](https://ljarias.github.io/banco-problemas-caribe/) |
-| Productos y soluciones | [ljarias.github.io/arias-data-lab/productos/](https://ljarias.github.io/arias-data-lab/productos/) |
+| Portal corporativo principal | [ariasdatalab.com](https://ariasdatalab.com/) |
+| Observatorio de IA — entrada común | [ariasdatalab.com/observatorio-ia/](https://ariasdatalab.com/observatorio-ia/) |
+| IA al Día — noticias globales de IA | [ariasdatalab.com/ia-al-dia/](https://ariasdatalab.com/ia-al-dia/) |
+| Aula Inteligente — noticias de IA del sector educativo | [ariasdatalab.com/aula-inteligente/](https://ariasdatalab.com/aula-inteligente/) |
+| Archivo y noticias de IA | [ariasdatalab.com/ia-al-dia/](https://ariasdatalab.com/ia-al-dia/#ultimas) |
+| Transparencia y telemetría | [ariasdatalab.com/ia-al-dia/telemetria/](https://ariasdatalab.com/ia-al-dia/telemetria/) |
+| Acerca de IA al Día | [ariasdatalab.com/ia-al-dia/acerca/](https://ariasdatalab.com/ia-al-dia/acerca/) |
+| Banco de Problemas del Caribe | [ariasdatalab.com/banco-problemas-caribe/](https://ariasdatalab.com/banco-problemas-caribe/) |
+| Productos y soluciones | [ariasdatalab.com/arias-data-lab/productos/](https://ariasdatalab.com/arias-data-lab/productos/) |
 
 El portal antiguo `/arias-data-lab/` sigue accesible como redirección hacia la portada raíz. El catálogo y las fichas de productos **no se han movido**.
 
@@ -56,6 +58,9 @@ La publicación diaria de Aula Inteligente se ejecuta desde `.github/workflows/p
 - **QA de identidad:** `.github/workflows/qa-identidad-adl.yml`, valida los seis SVG maestros y las referencias del sitio.
 - **QA de rutas:** `.github/workflows/qa-portal-raiz.yml`, ejecuta `scripts/verificar_rutas_portal.py`, construye el sitio Jekyll sin publicar y prueba las rutas del archivo histórico.
 - El sitio utiliza el vector aprobado de Arias-Data-Lab v4.0 en `assets/brand/logo/v4.0/`.
+- Las fichas y publicaciones usan una tarjeta específica cuando existe y el PNG corporativo como respaldo. Para difundir herramientas descargables y demostraciones interactivas, comparte la ficha que las presenta.
+- Jekyll compila `robots.txt` y `sitemap.xml` con la URL oficial. El sitemap reúne la portada, páginas públicas identificadas por `adl_page` y ediciones publicadas. Las páginas con `sitemap: false` y los alias quedan fuera.
+- Las redirecciones de host y el requisito de HTTPS se administran en GitHub Pages. Las páginas de traslado dentro del portal conservan ruta de compatibilidad y anexan parámetros y fragmentos cuando el navegador ejecuta JavaScript.
 
 ## Privacidad
 

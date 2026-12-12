@@ -9,6 +9,8 @@ from zoneinfo import ZoneInfo
 
 from openai import OpenAI
 
+from dominio_portal import canonicalize_portal_urls
+
 ROOT = Path(__file__).resolve().parent.parent
 PROMPT_PATH = ROOT / "prompts" / "editor_ia.md"
 HISTORY_PATH = ROOT / "data" / "historial.json"
@@ -79,7 +81,7 @@ def clean_markdown(text: str) -> str:
         text = text[3:]
     if text.endswith("```"):
         text = text[:-3]
-    return text.strip()
+    return canonicalize_portal_urls(text.strip())
 
 
 def yaml_escape(text: str) -> str:
