@@ -14,4 +14,6 @@ exclude:
   - requirements.txt
   - README.md
   - DESIGN.md
+  - AGENTS.md
+  - docs/ADL_PROJECT_SHOWCASE_BORRADOR_01.md
   - data

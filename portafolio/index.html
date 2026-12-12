@@ -1,5 +1,7 @@
 ---
 adl_page: portafolio
+title: "Proyectos, herramientas y accesos | Arias Data Lab"
+description: "Conoce proyectos de investigación aplicada, pilotos educativos del INEM, recursos abiertos y soluciones profesionales de Arias Data Lab, con su estado y acceso diferenciados."
 ---
 <!doctype html>
 <html lang="es-CO">
@@ -7,10 +9,11 @@ adl_page: portafolio
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102A43">
-<meta name="description" content="Conoce proyectos de investigación aplicada, pilotos educativos del INEM, recursos abiertos y soluciones profesionales de Arias Data Lab, con su estado y acceso diferenciados.">
+<meta name="description" content="{{ page.description | escape }}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Proyectos, herramientas y accesos | Arias Data Lab</title>
-<link rel="canonical" href="https://ariasdatalab.com/portafolio/">
+<title>{{ page.title | escape }}</title>
+{% include adl-canonical.html %}
+{% include adl-social.html title=page.title description=page.description image=page.social_image image_alt=page.social_image_alt %}
 <link rel="icon" type="image/svg+xml" href="../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg">
 <link rel="stylesheet" href="../arias-data-lab/portal.css?v=1.5">
 <link rel="stylesheet" href="portafolio.css?v=2.7">

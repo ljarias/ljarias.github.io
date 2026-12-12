@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#102A43">
   <meta name="description" content="{{ page.description | escape }}">
   <title>{{ page.title | escape }} | Arias Data Lab</title>
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include adl-canonical.html %}
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/arias-data-lab/portal.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/arias-data-lab/productos/productos.css' | relative_url }}">

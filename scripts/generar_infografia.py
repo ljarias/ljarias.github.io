@@ -7,6 +7,8 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
+
+from dominio_portal import PORTAL_HOST, canonicalize_portal_urls
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -306,7 +308,7 @@ def build_svg(news: list[dict], semaphore: list[str], questions: list[str], sour
         '<text x="45" y="1830" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">Fuentes principales</text>',
         tspans(wrap(source_text, 62, 2), 45, 1857, 20, "font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:400;fill:#D6E7F6"),
         '<text x="1035" y="1840" text-anchor="end" font-family="Arial" font-size="14" fill="#D6E7F6">Observatorio IA al Día</text>',
-        '<text x="1035" y="1865" text-anchor="end" font-family="Arial" font-size="13" fill="#9FDFF1">ariasdatalab.com</text>',
+        f'<text x="1035" y="1865" text-anchor="end" font-family="Arial" font-size="13" fill="#9FDFF1">{PORTAL_HOST}</text>',
         '<text x="1035" y="1890" text-anchor="end" font-family="Arial" font-size="12" fill="#D6E7F6">Proyecto liderado por Leonardo Arias-Alemán</text>',
         '</svg>',
     ]
@@ -352,7 +354,7 @@ def main() -> None:
         print(f"La infografía semanal ya existe: {image_path.relative_to(ROOT)}")
         return
 
-    markdown = post_path.read_text(encoding="utf-8")
+    markdown = canonicalize_portal_urls(post_path.read_text(encoding="utf-8"))
     news = extract_news(markdown)
     if len(news) < 3:
         raise RuntimeError("No se pudieron extraer suficientes noticias del consolidado semanal.")

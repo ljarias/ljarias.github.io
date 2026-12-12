@@ -3,6 +3,18 @@ on:
   pull_request:
     paths:
       - "index.html"
+      - "CNAME"
+      - "robots.txt"
+      - "sitemap.xml"
+      - "aula-inteligente/**"
+      - "observatorio-ia/**"
+      - "banco-problemas-caribe/**"
+      - "institucional/**"
+      - "portafolio/**"
+      - "scripts/dominio_portal.py"
+      - "scripts/generar_aula_inteligente.py"
+      - "scripts/generar_resumen.py"
+      - "scripts/verificar_dominio_portal.py"
       - "index.md"
       - "_config.yml"
       - "_layouts/**"
@@ -21,6 +33,18 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "CNAME"
+      - "robots.txt"
+      - "sitemap.xml"
+      - "aula-inteligente/**"
+      - "observatorio-ia/**"
+      - "banco-problemas-caribe/**"
+      - "institucional/**"
+      - "portafolio/**"
+      - "scripts/dominio_portal.py"
+      - "scripts/generar_aula_inteligente.py"
+      - "scripts/generar_resumen.py"
+      - "scripts/verificar_dominio_portal.py"
       - "index.md"
       - "_config.yml"
       - "_layouts/**"
@@ -44,14 +68,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validar rutas en código fuente
-        run: python3 scripts/verificar_rutas_portal.py
+        run: |
+          python3 -B scripts/verificar_rutas_portal.py
+          python3 -B scripts/verificar_dominio_portal.py
       - name: Construir Jekyll (sin publicar)
         uses: actions/jekyll-build-pages@v1
         with:
           source: .
           destination: ./_site
       - name: Verificar URLs y redirecciones en sitio compilado
-        run: python3 scripts/verificar_rutas_portal.py --built
+        run: |
+          python3 -B scripts/verificar_rutas_portal.py --built
+          python3 -B scripts/verificar_dominio_portal.py --built
 
       - name: Conservar compilación para la revisión de navegación del PR
         if: github.event_name == 'pull_request'

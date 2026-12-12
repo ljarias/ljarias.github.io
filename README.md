@@ -1,7 +1,8 @@
 # Arias-Data-Lab · Portal corporativo y ecosistema digital
 
 **Portada principal:** https://ariasdatalab.com/  
-**URL histórica:** https://ljarias.github.io/ (conservar compatibilidad y comprobar redirección de Pages tras vincular el dominio).  
+**URL histórica:** https://ljarias.github.io/ (alias administrado por GitHub Pages).
+
 **Identidad:** Arias-Data-Lab · *Tecnología con criterio humano.*
 
 Este repositorio público reúne el portal profesional, recursos educativos, el observatorio de inteligencia artificial y las presentaciones públicas de proyectos con código privado.
@@ -57,6 +58,8 @@ La publicación diaria de Aula Inteligente se ejecuta desde `.github/workflows/p
 - **QA de identidad:** `.github/workflows/qa-identidad-adl.yml`, valida los seis SVG maestros y las referencias del sitio.
 - **QA de rutas:** `.github/workflows/qa-portal-raiz.yml`, ejecuta `scripts/verificar_rutas_portal.py`, construye el sitio Jekyll sin publicar y prueba las rutas del archivo histórico.
 - El sitio utiliza el vector aprobado de Arias-Data-Lab v4.0 en `assets/brand/logo/v4.0/`.
+- Jekyll compila `robots.txt` y `sitemap.xml` con la URL oficial. El sitemap reúne la portada, páginas públicas identificadas por `adl_page` y ediciones publicadas. Las páginas con `sitemap: false` y los alias quedan fuera.
+- Las redirecciones de host y el requisito de HTTPS se administran en GitHub Pages. Las páginas de traslado dentro del portal conservan ruta de compatibilidad y anexan parámetros y fragmentos cuando el navegador ejecuta JavaScript.
 
 ## Privacidad
 

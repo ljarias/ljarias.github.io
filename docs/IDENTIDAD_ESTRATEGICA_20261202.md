@@ -6,10 +6,10 @@ La orden ADL-CX-IDENTIDAD-ESTRATEGICA-01 v2.0 consolida identidad y Project Show
 
 Tras la publicación y verificación HTTP podrán usarse estas URL en LinkedIn:
 
-- https://ljarias.github.io/institucional/#desarrollo-profesional
-- https://ljarias.github.io/institucional/#impacto-social
-- https://ljarias.github.io/institucional/#diversidad-inclusion
-- https://ljarias.github.io/institucional/#sostenibilidad-tecnologica
+- https://ariasdatalab.com/institucional/#desarrollo-profesional
+- https://ariasdatalab.com/institucional/#impacto-social
+- https://ariasdatalab.com/institucional/#diversidad-inclusion
+- https://ariasdatalab.com/institucional/#sostenibilidad-tecnologica
 
 Las otras anclas son `#ia-responsable`, `#calidad-seguridad` e `#investigacion-abierta`. No se atribuyen certificaciones o impactos cuantificados. La página corporativa de LinkedIn verificada es https://www.linkedin.com/company/ariasdatalab/; el correo profesional autorizado es ariasdatalab@gmail.com.
 

@@ -47,4 +47,4 @@ Para íconos, usar `ADL_isotipo-cuadrado_EDITABLE_v4.0.svg`. Conservar proporcio
 
 ## Ubicación principal del ecosistema (12/10/2026)
 
-La entrada pública canónica de Arias-Data-Lab es **https://ljarias.github.io/**. IA al Día se ofrece como observatorio independiente en **/ia-al-dia/**, manteniendo sus publicaciones, telemetría, infografías y automatización. El antiguo portal `/arias-data-lab/` redirige a la nueva portada raíz y sus fichas de productos siguen en `/arias-data-lab/productos/`. Esta reorganización no altera los seis SVG oficiales, los datos ni los repositorios privados.
+La entrada pública canónica de Arias-Data-Lab es **https://ariasdatalab.com/**. IA al Día se ofrece como observatorio independiente en **/ia-al-dia/**, manteniendo sus publicaciones, telemetría, infografías y automatización. El antiguo portal `/arias-data-lab/` redirige a la nueva portada raíz y sus fichas de productos siguen en `/arias-data-lab/productos/`. Esta reorganización no altera los seis SVG oficiales, los datos ni los repositorios privados.

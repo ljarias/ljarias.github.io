@@ -1,11 +1,13 @@
 ---
 adl_page: productos
+title: "Productos y soluciones | Arias-Data-Lab"
+description: "Conoce soluciones tecnológicas de Arias Data Lab, con estados diferenciados y respeto por la información institucional."
 ---
 <!doctype html>
 <html lang="es-CO"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102A43"><meta name="description" content="Conoce soluciones tecnológicas de Arias Data Lab, con estados diferenciados y respeto por la información institucional.">
-<title>Productos y soluciones | Arias-Data-Lab</title>
+<meta name="theme-color" content="#102A43"><meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }}</title>
 <link rel="icon" type="image/svg+xml" href="../../assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../banco-problemas-caribe/assets/favicon-32.png">
 <link rel="stylesheet" href="../portal.css?v=1.2"><link rel="stylesheet" href="productos.css?v=1.0">
@@ -15,6 +17,8 @@ adl_page: productos
 <link rel="stylesheet" href="/arias-data-lab/architecture.css?v=1.4">
 <link rel="stylesheet" href="/portafolio/portafolio.css?v=2.7">
 <script defer src="/portafolio/portafolio.js?v=2.4"></script>
+{% include adl-canonical.html %}
+{% include adl-social.html title=page.title description=page.description image=page.social_image image_alt=page.social_image_alt %}
 </head><body class="adl-portfolio adl-vitrina">
 {% include adl-navegacion.html %}
 

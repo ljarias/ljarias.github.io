@@ -9,10 +9,10 @@
 Sitio educativo de 30 enunciados caribeños para aprender ingeniería de bases de datos, con un **Prompt Maestro de Vibe Coding supervisado**, guía de documentación y perfil profesional.
 
 ### Páginas
-- [Banco de enunciados](https://ljarias.github.io/banco-problemas-caribe/)
-- [Prompt maestro](https://ljarias.github.io/banco-problemas-caribe/prompt-maestro.html)
-- [Guía para documentar bases de datos](https://ljarias.github.io/banco-problemas-caribe/guia-documentacion.html)
-- [Acerca de](https://ljarias.github.io/banco-problemas-caribe/acerca-de.html)
+- [Banco de enunciados](https://ariasdatalab.com/banco-problemas-caribe/)
+- [Prompt maestro](https://ariasdatalab.com/banco-problemas-caribe/prompt-maestro.html)
+- [Guía para documentar bases de datos](https://ariasdatalab.com/banco-problemas-caribe/guia-documentacion.html)
+- [Acerca de](https://ariasdatalab.com/banco-problemas-caribe/acerca-de.html)
 
 ### Identidad visual v4.0
 Fuente oficial: [kit de identidad corporativa vectorial Arias-Data-Lab v4.0](../assets/brand/logo/v4.0/README.md), aprobado por el autor.

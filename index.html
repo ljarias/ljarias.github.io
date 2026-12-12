@@ -1,12 +1,29 @@
 ---
+title: "Arias Data Lab · Tecnología con criterio humano"
+description: "Ingeniería de software, ciencia de datos, inteligencia artificial y recursos educativos desde Santa Marta, Colombia."
+social_image: /assets/editorial/inicio-1600.webp
+social_image_alt: "Laboratorio de ideas con un profesional, libros, equipo tecnológico y paisaje caribeño."
 ---
 <!doctype html>
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://ariasdatalab.com/">
-<title>Arias Data Lab · Tecnología con criterio humano</title>
+{% include adl-canonical.html %}
+<meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }}</title>
+{% include adl-social.html title=page.title description=page.description image=page.social_image image_alt=page.social_image_alt %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": {{ '/#organizacion' | absolute_url | jsonify }},
+  "name": "Arias Data Lab",
+  "url": {{ '/' | absolute_url | jsonify }},
+  "logo": {{ '/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg' | absolute_url | jsonify }},
+  "sameAs": ["https://www.linkedin.com/company/ariasdatalab/"]
+}
+</script>
 <link rel="icon" href="assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/brand/adl-tokens.css">
 <link rel="stylesheet" href="arias-data-lab/portal-home.css?v=4">
