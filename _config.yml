@@ -2,7 +2,7 @@ title: "Arias-Data-Lab"
 description: "Arias-Data-Lab: tecnología con criterio humano, ingeniería de software, ciencia de datos, inteligencia artificial y recursos educativos."
 lang: es-CO
 timezone: America/Bogota
-url: "https://ljarias.github.io"
+url: "https://ariasdatalab.com"
 baseurl: ""
 markdown: kramdown
 permalink: /ia-al-dia/:year/:month/:day/:title/

@@ -58,7 +58,7 @@ class LinkParser(HTMLParser):
 config = source("_config.yml")
 verify('title: "Arias-Data-Lab"' in config, "La identidad Jekyll no es Arias-Data-Lab")
 verify("permalink: /ia-al-dia/:year/:month/:day/:title/" in config, "Permalink de noticias fuera de /ia-al-dia/")
-verify('url: "https://ljarias.github.io"' in config, "URL canónica del sitio no definida")
+verify('url: "https://ariasdatalab.com"' in config, "URL canónica del sitio no definida")
 verify(not (ROOT / "index.md").exists(), "index.md heredado entra en conflicto con index.html")
 
 home = source("index.html")
@@ -112,7 +112,7 @@ for path,old,new in [
     verify("permalink: " + old in text and new in text, "Redirección histórica incorrecta "+path)
 
 alias = source("arias-data-lab/index.html")
-verify('https://ljarias.github.io/' in alias and "location.hash" in alias, "Falta alias del portal previo")
+verify('https://ariasdatalab.com/' in alias and "location.hash" in alias, "Falta alias del portal previo")
 
 if BUILT:
     def generated(path: str) -> str:

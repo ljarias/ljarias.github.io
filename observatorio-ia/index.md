@@ -29,7 +29,7 @@ description: "Observatorio de inteligencia artificial de Arias Data Lab: actuali
       <p>Noticias generales sobre inteligencia artificial en el mundo: investigación, modelos, empresas, regulación, seguridad, economía, sociedad y nuevas aplicaciones.</p>
       <p class="adl-observatory-aux">Para quienes quieren comprender qué ocurre con la IA a escala global.</p>
       <a class="adl-observatory-cta" href="{{ '/ia-al-dia/' | relative_url }}">Entrar a IA al Día <span aria-hidden="true">↗</span></a>
-      <small class="adl-observatory-url">https://ljarias.github.io/ia-al-dia/</small>
+      <small class="adl-observatory-url">https://ariasdatalab.com/ia-al-dia/</small>
     </article>
     <article class="adl-observatory-card">
       <div class="adl-observatory-card-icon" aria-hidden="true">🎓</div>
@@ -38,7 +38,7 @@ description: "Observatorio de inteligencia artificial de Arias Data Lab: actuali
       <p>Noticias de IA en educación: enseñanza, aprendizaje, evaluación, instituciones, políticas educativas, investigación pedagógica, privacidad y herramientas docentes.</p>
       <p class="adl-observatory-aux">Para docentes, estudiantes, investigadores y responsables de decisiones educativas.</p>
       <a class="adl-observatory-cta" href="{{ '/aula-inteligente/' | relative_url }}">Entrar a Aula Inteligente <span aria-hidden="true">↗</span></a>
-      <small class="adl-observatory-url">https://ljarias.github.io/aula-inteligente/</small>
+      <small class="adl-observatory-url">https://ariasdatalab.com/aula-inteligente/</small>
     </article>
   </div>
 </section>
