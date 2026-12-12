@@ -7,28 +7,9 @@
   <title>{{ page.title | escape }} | Arias Data Lab</title>
   <meta name="description" content="{{ page.description | escape }}">
   {% include adl-canonical.html %}
-  <meta property="og:type" content="{% if page.note_id %}article{% else %}website{% endif %}">
-  <meta property="og:locale" content="es_CO">
-  <meta property="og:site_name" content="Arias Data Lab">
-  <meta property="og:title" content="{{ page.title | escape }}">
-  <meta property="og:description" content="{{ page.description | escape }}">
-  <meta property="og:url" content="{{ page.url | replace: '/index.html', '/' | absolute_url | escape }}">
-  {% if page.note_share_image.path and page.note_share_image.alt %}
-  <meta property="og:image" content="{{ page.note_share_image.path | absolute_url | escape }}">
-  {% if page.note_share_image.type %}<meta property="og:image:type" content="{{ page.note_share_image.type | escape }}">{% endif %}
-  {% if page.note_share_image.width and page.note_share_image.height %}
-  <meta property="og:image:width" content="{{ page.note_share_image.width }}">
-  <meta property="og:image:height" content="{{ page.note_share_image.height }}">
-  {% endif %}
-  <meta property="og:image:alt" content="{{ page.note_share_image.alt | escape }}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page.title | escape }}">
-  <meta name="twitter:description" content="{{ page.description | escape }}">
-  <meta name="twitter:image" content="{{ page.note_share_image.path | absolute_url | escape }}">
-  <meta name="twitter:image:alt" content="{{ page.note_share_image.alt | escape }}">
-  {% else %}
-  <meta name="twitter:card" content="summary">
-  {% endif %}
+  {% assign social_type = 'website' %}
+  {% if page.note_id %}{% assign social_type = 'article' %}{% endif %}
+  {% include adl-social.html title=page.title description=page.description type=social_type image=page.note_share_image %}
   {% if page.note_id %}<meta property="article:published_time" content="{{ page.publication_date }}T00:00:00-05:00">{% endif %}
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/brand/adl-tokens.css' | relative_url }}">

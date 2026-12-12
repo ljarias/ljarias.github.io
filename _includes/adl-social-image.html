@@ -1,0 +1,11 @@
+{%- assign share_image = include.image | default: site.adl_social_fallback -%}
+<meta property="og:image" content="{{ share_image.path | absolute_url | escape }}">
+{% if share_image.type %}<meta property="og:image:type" content="{{ share_image.type | escape }}">{% endif %}
+{% if share_image.width and share_image.height %}
+<meta property="og:image:width" content="{{ share_image.width }}">
+<meta property="og:image:height" content="{{ share_image.height }}">
+{% endif %}
+<meta property="og:image:alt" content="{{ share_image.alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ share_image.path | absolute_url | escape }}">
+<meta name="twitter:image:alt" content="{{ share_image.alt | escape }}">

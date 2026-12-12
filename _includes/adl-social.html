@@ -4,14 +4,6 @@
 <meta property="og:title" content="{{ include.title | escape }}">
 <meta property="og:description" content="{{ include.description | escape }}">
 <meta property="og:url" content="{{ page.url | replace: '/index.html', '/' | absolute_url | escape }}">
-{% if include.image %}
-<meta property="og:image" content="{{ include.image | absolute_url | escape }}">
-<meta property="og:image:alt" content="{{ include.image_alt | escape }}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{{ include.image | absolute_url | escape }}">
-<meta name="twitter:image:alt" content="{{ include.image_alt | escape }}">
-{% else %}
-<meta name="twitter:card" content="summary">
-{% endif %}
+{% include adl-social-image.html image=include.image %}
 <meta name="twitter:title" content="{{ include.title | escape }}">
 <meta name="twitter:description" content="{{ include.description | escape }}">

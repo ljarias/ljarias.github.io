@@ -1,14 +1,16 @@
 ---
 adl_page: guia
 permalink: /banco-problemas-caribe/guia-documentacion.html
+title: "¿Por dónde empiezo a documentar mi base de datos? · Caribe BD"
+description: "Guía paso a paso para estudiantes que necesitan documentar una base de datos, desde el enunciado y el diagrama hasta el diccionario, DDL y evidencias."
 ---
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>¿Por dónde empiezo a documentar mi base de datos? · Caribe BD</title>
-<meta name="description" content="Guía paso a paso para estudiantes que necesitan documentar una base de datos, desde el enunciado y el diagrama hasta el diccionario, DDL y evidencias."/>
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}"/>
 <style>
   :root{
     --navy:#17324d; --blue:#1f5f9c; --teal:#0f766e; --cyan:#e8f4fb;
@@ -101,6 +103,7 @@ html{scroll-padding-top:25px}
 <link rel="stylesheet" href="{{ '/assets/css/adl-navigation.css' | relative_url }}">
 <script defer src="{{ '/assets/js/adl-navigation.js' | relative_url }}"></script>
 {% include adl-canonical.html %}
+{% include adl-social.html title=page.title description=page.description %}
 </head>
 <body>
 {% include adl-navegacion.html %}

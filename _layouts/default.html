@@ -16,7 +16,7 @@
   {% if page.sitemap == false %}<meta name="robots" content="noindex,follow">{% endif %}
   {% assign social_type = 'website' %}
   {% if page.layout == 'post' %}{% assign social_type = 'article' %}{% endif %}
-  {% include adl-social.html title=social_title description=social_description type=social_type image=page.social_image image_alt=page.social_image_alt %}
+  {% include adl-social.html title=social_title description=social_description type=social_type image=page.social_image %}
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/logo/v4.0/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/banco-problemas-caribe/assets/favicon-32.png' | relative_url }}">
 

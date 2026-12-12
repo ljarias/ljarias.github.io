@@ -4,6 +4,12 @@ lang: es-CO
 timezone: America/Bogota
 url: "https://ariasdatalab.com"
 baseurl: ""
+adl_social_fallback:
+  path: /assets/social/ADL_open-graph_1200x630.png
+  alt: "Arias Data Lab. Tecnología con criterio humano. Ingeniería de software, ciencia de datos, inteligencia artificial y recursos educativos."
+  type: image/png
+  width: 1200
+  height: 630
 markdown: kramdown
 permalink: /ia-al-dia/:year/:month/:day/:title/
 future: false

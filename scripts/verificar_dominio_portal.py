@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from struct import unpack
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -17,6 +18,40 @@ KEY_PAGES = {
     "/", "/institucional/", "/portafolio/", "/arias-data-lab/productos/",
     "/banco-problemas-caribe/", "/observatorio-ia/", "/ia-al-dia/", "/aula-inteligente/",
 }
+FALLBACK_IMAGE = "/assets/social/ADL_open-graph_1200x630.png"
+SHARE_IMAGES = {
+    **dict.fromkeys((
+        "/", "/institucional/", "/portafolio/", "/arias-data-lab/productos/",
+        "/observatorio-ia/", "/aula-inteligente/", "/cronicas/",
+        "/cronicas/el-servidor-del-multiverso/", "/cronicas/de-donde-salio-confortlab/",
+        "/cronicas/lab-notes/", "/cronicas/edulab-notes/",
+        "/experiencias/justicia-sociedad-ciudadania/",
+        "/experiencias/ruta-digital/",
+        "/experiencias/leo-argumento-y-mejoro/",
+        "/arias-data-lab/productos/acceso-escolar-inem.html",
+        "/arias-data-lab/productos/analitica-saber.html",
+        "/banco-problemas-caribe/acerca-de.html",
+        "/banco-problemas-caribe/guia-documentacion.html",
+        "/banco-problemas-caribe/prompt-maestro.html",
+        "/proyectos/red-piezometrica/",
+        "/proyectos/tablero-icfes-inem/",
+        "/experiencias/inem-explora-ia/",
+    ), FALLBACK_IMAGE),
+    "/ia-al-dia/": "/assets/social/ia-al-dia.png",
+    "/banco-problemas-caribe/": "/assets/social/banco.png",
+    "/herramientas/constructor-chatbots/": "/assets/social/chatbots.png",
+    "/experiencias/chatbots-offline/": "/assets/social/chatbots.png",
+    "/cronicas/lab-notes/ni-tanto-que-queme-al-santo/":
+        "/assets/cronicas/ln-007/ADL_LN007_open_graph_1200x630.png",
+}
+CONTACT = "https://www.linkedin.com/company/ariasdatalab/"
+CONTACT_PAGES = (
+    "/", "/institucional/", "/ia-al-dia/acerca/",
+    "/arias-data-lab/productos/acceso-escolar-inem.html",
+    "/arias-data-lab/productos/analitica-saber.html",
+    "/arias-data-lab/productos/prestamos-saas.html",
+)
+MASTER_LOGO = "/assets/brand/logo/v4.0/ADL_logo-maestro-color_EDITABLE_v4.0.svg"
 NOINDEX_PAGES = {
     "/arias-data-lab/": "/",
     "/acerca/": "/ia-al-dia/acerca/",
@@ -40,6 +75,7 @@ class PageMetadata(HTMLParser):
         super().__init__()
         self.canonicals = []
         self.metadata = {}
+        self.duplicate_social_tags = set()
         self.urls = []
         self.resources = []
         self.feed(html)
@@ -50,8 +86,10 @@ class PageMetadata(HTMLParser):
             self.canonicals.append(attributes.get("href"))
         if tag == "meta":
             key = attributes.get("property") or attributes.get("name")
-            if key and attributes.get("content"):
-                self.metadata[key] = attributes["content"]
+            if key and key.startswith(("og:", "twitter:")) and key in self.metadata:
+                self.duplicate_social_tags.add(key)
+            if key:
+                self.metadata[key] = attributes.get("content") or ""
         for attr in ("href", "src"):
             value = attributes.get(attr)
             if value:
@@ -60,9 +98,17 @@ class PageMetadata(HTMLParser):
                     self.resources.append(value)
 
 
+def png_size(path: Path) -> tuple[int, int]:
+    with path.open("rb") as image:
+        header = image.read(24)
+    assert header[:8] == b"\x89PNG\r\n\x1a\n" and header[12:16] == b"IHDR", path
+    return unpack(">II", header[16:24])
+
+
 def verify_source() -> None:
     assert f'url: "{PORTAL_URL}"' in (ROOT / "_config.yml").read_text(encoding="utf-8")
     assert (ROOT / "CNAME").read_text(encoding="utf-8").strip() == PORTAL_HOST
+    assert png_size(ROOT / FALLBACK_IMAGE.lstrip("/")) == (1200, 630)
     cases = {
         "http://ljarias.github.io/ia-al-dia/?busca=a%2Fb&orden=1#ultimas": f"{PORTAL_URL}/ia-al-dia/?busca=a%2Fb&orden=1#ultimas",
         "[archivo](https://ljarias.github.io/2026/09/15/bienvenida/#intro)": f"[archivo]({PORTAL_URL}/2026/09/15/bienvenida/#intro)",
@@ -73,7 +119,7 @@ def verify_source() -> None:
             "https://externo.example/ruta?destino=https://ljarias.github.io/ia-al-dia/",
         "https://ljarias.github.io/red-piezometrica-corpocesar/?s=1#mapa": "https://ljarias.github.io/red-piezometrica-corpocesar/?s=1#mapa",
         "https://ljarias.github.io/tablero-icfes-inem/": "https://ljarias.github.io/tablero-icfes-inem/",
-        "https://otro.example/fuente y contacto@ariasdatalab.com": "https://otro.example/fuente y contacto@ariasdatalab.com",
+        "https://otro.example/fuente y ejemplo@ariasdatalab.com": "https://otro.example/fuente y ejemplo@ariasdatalab.com",
     }
     for value, expected in cases.items():
         assert canonicalize_portal_urls(value) == expected, value
@@ -120,10 +166,27 @@ def verify_build(built: Path) -> None:
                     assert value == url, (url, key, value)
                 else:
                     assert output_path(built, urlsplit(value).path).is_file(), (url, key, value)
-        if path in KEY_PAGES:
-            assert page.metadata.get("og:url") == url and page.metadata.get("twitter:card"), url
+        assert not page.duplicate_social_tags, (url, page.duplicate_social_tags)
+        if path in KEY_PAGES or path in SHARE_IMAGES or "og:url" in page.metadata:
+            metadata = page.metadata
+            assert metadata.get("og:url") == url, url
+            assert metadata.get("twitter:card") == "summary_large_image", url
+            for name in ("og:title", "og:description", "twitter:title", "twitter:description"):
+                assert metadata.get(name), (url, name)
+            assert metadata.get("og:image") and metadata["og:image"] == metadata.get("twitter:image"), url
+            assert metadata.get("og:image:alt") and metadata["og:image:alt"] == metadata.get("twitter:image:alt"), url
+            if path in SHARE_IMAGES:
+                assert metadata["og:image"] == PORTAL_URL + SHARE_IMAGES[path], url
+                assert metadata.get("og:image:type") == "image/png", url
+                assert metadata.get("og:image:width") == "1200" and metadata.get("og:image:height") == "630", url
+                assert png_size(output_path(built, SHARE_IMAGES[path])) == (1200, 630), url
+        if path in ("/portafolio/", "/arias-data-lab/productos/"):
+            icon_path = "/arias-data-lab/ui-icons.svg"
+            assert output_path(built, icon_path).is_file(), url
+            for symbol in ("graduation-cap", "building-2", "book-open"):
+                assert f"{icon_path}#{symbol}" in page.urls, (url, symbol)
 
-    assert KEY_PAGES.issubset(paths), paths
+    assert (KEY_PAGES | SHARE_IMAGES.keys()).issubset(paths), paths
     assert any("-aula-inteligente" in path or path.endswith("/aula-inteligente/") and path != "/aula-inteligente/"
                for path in paths), "El sitemap omite las ediciones de Aula Inteligente"
     assert any(path.endswith("/ia-al-dia/") and path != "/ia-al-dia/" for path in paths), (
@@ -138,14 +201,26 @@ def verify_build(built: Path) -> None:
             assert page.canonicals == [PORTAL_URL + target], (path, page.canonicals)
             assert "location.search+location.hash" in html, path
 
-    organization = PageMetadata(output_path(built, "/").read_text(encoding="utf-8"))
+    for path in CONTACT_PAGES:
+        html = output_path(built, path).read_text(encoding="utf-8")
+        assert f"@{PORTAL_HOST}" not in html.lower(), path
+        assert CONTACT in PageMetadata(html).urls, path
+
+    root_html = output_path(built, "/").read_text(encoding="utf-8")
+    organization = PageMetadata(root_html)
     assert any(resource.endswith("/ADL_isotipo-cuadrado_EDITABLE_v4.0.svg")
                for resource in organization.resources), "Favicon maestro de portada ausente"
-    root_html = output_path(built, "/").read_text(encoding="utf-8")
-    organization_data = json.loads(root_html.split('<script type="application/ld+json">', 1)[1].split("</script>", 1)[0])
+    json_ld = '<script type="application/ld+json">'
+    assert root_html.count(json_ld) == 1, "Portada debe declarar una sola organización"
+    organization_data = json.loads(root_html.split(json_ld, 1)[1].split("</script>", 1)[0])
+    assert organization_data["@context"] == "https://schema.org"
+    assert organization_data["@type"] == "Organization"
+    assert organization_data["@id"] == f"{PORTAL_URL}/#organizacion"
     assert organization_data["url"] == f"{PORTAL_URL}/"
-    logo = urlsplit(organization_data["logo"])
-    assert logo.scheme == "https" and logo.netloc == PORTAL_HOST and output_path(built, logo.path).is_file()
+    assert organization_data["logo"] == PORTAL_URL + MASTER_LOGO
+    assert organization_data["sameAs"] == [CONTACT]
+    logo = ElementTree.parse(output_path(built, MASTER_LOGO)).getroot()
+    assert (logo.get("width"), logo.get("height")) == ("1254", "1254")
     print(f"OK: {len(paths)} URL canónicas de sitemap, {len(NOINDEX_PAGES)} rutas no indexables, recursos y metadatos compilados.")
 
 
