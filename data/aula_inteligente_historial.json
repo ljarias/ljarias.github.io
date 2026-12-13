@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "title": "Aula Inteligente — Tamaño de las muestras en dos estudios recientes sobre IA educativa",
-    "source": "https://doi.org/10.3389/fpsyg.2026.1954986",
-    "chart": "assets/infografias/aula-2026-11-30.svg"
-  },
-  {
     "date": "2026-12-02",
     "title": "Aula Inteligente — Calendario propuesto para la reforma curricular inglesa",
     "source": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/hcws519",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Resultados internos comunicados por Alpha School",
     "source": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
     "chart": "assets/infografias/aula-2026-12-12.svg"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Aula Inteligente — Oferta y participación en cursos de IA o computación en secundaria de EE. UU.",
+    "source": "https://contentful-assets.code.org/90t6bu6vlf76/3hSWkRhdMHIbOT1DYP7d8P/2026_State_of_Digital_Fluency_Report.pdf",
+    "chart": "assets/infografias/aula-2026-12-13.svg"
   }
 ]
