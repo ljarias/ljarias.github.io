@@ -1,38 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
-<title id="title">Oferta y participación en cursos de IA o computación en secundaria de EE. UU.</title>
-<desc id="desc">Porcentaje de escuelas secundarias que ofrecieron cursos de IA o ciencias de la computación; no mide calidad, matrícula ni aprendizaje estudiantil.</desc>
+<title id="title">Respuesta institucional de distritos californianos ante la IA</title>
+<desc id="desc">Distribución de los niveles de respuesta institucional reportados por líderes distritales; son datos de entrevistas autodeclaradas de California y los porcentajes pueden no sumar exactamente 100 por redondeo.</desc>
 <rect width="100%" height="100%" fill="#F7F8FC"/>
-<text x="80" y="78" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#132238">Oferta y participación en cursos de IA o computación en secundaria de EE. UU.</text>
+<text x="80" y="78" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#132238">Respuesta institucional de distritos californianos ante la IA</text>
 <text x="80" y="118" font-family="Arial,sans-serif" font-size="21" fill="#667085">Aula Inteligente · 2026-12-13</text>
 <line x1="105" y1="650.0" x2="1110" y2="650.0" stroke="#D0D5DD" stroke-width="1"/>
-<text x="82" y="657.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">0%</text>
+<text x="82" y="657.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">0% de distritos</text>
 <line x1="105" y1="547.5" x2="1110" y2="547.5" stroke="#D0D5DD" stroke-width="1"/>
-<text x="82" y="554.5" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">19%</text>
+<text x="82" y="554.5" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">12% de distritos</text>
 <line x1="105" y1="445.0" x2="1110" y2="445.0" stroke="#D0D5DD" stroke-width="1"/>
-<text x="82" y="452.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">37%</text>
+<text x="82" y="452.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">23% de distritos</text>
 <line x1="105" y1="342.5" x2="1110" y2="342.5" stroke="#D0D5DD" stroke-width="1"/>
-<text x="82" y="349.5" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">56%</text>
+<text x="82" y="349.5" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">34% de distritos</text>
 <line x1="105" y1="240.0" x2="1110" y2="240.0" stroke="#D0D5DD" stroke-width="1"/>
-<text x="82" y="247.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">75%</text>
-<rect x="152.3" y="370.3" width="72.0" height="279.7" rx="12" fill="#2F6BFF"/>
-<text x="188.3" y="356.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#2F6BFF">51%</text>
-<text x="188.3" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2021</text>
-<rect x="319.0" y="359.3" width="72.0" height="290.7" rx="12" fill="#16A6A0"/>
-<text x="355.0" y="345.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#16A6A0">53%</text>
-<text x="355.0" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2022</text>
-<rect x="485.7" y="331.9" width="72.0" height="318.1" rx="12" fill="#F26B5E"/>
-<text x="521.7" y="317.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F26B5E">58%</text>
-<text x="521.7" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2023</text>
-<rect x="652.3" y="320.9" width="72.0" height="329.1" rx="12" fill="#7C5CFC"/>
-<text x="688.3" y="306.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#7C5CFC">60%</text>
-<text x="688.3" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2024</text>
-<rect x="819.0" y="320.9" width="72.0" height="329.1" rx="12" fill="#F2B84B"/>
-<text x="855.0" y="306.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F2B84B">60%</text>
-<text x="855.0" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2025</text>
-<rect x="985.7" y="293.5" width="72.0" height="356.5" rx="12" fill="#3BA272"/>
-<text x="1021.7" y="279.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#3BA272">65%</text>
-<text x="1021.7" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">2026</text>
-<text x="80" y="760" font-family="Arial,sans-serif" font-size="16" fill="#344054">Porcentaje de escuelas secundarias que ofrecieron cursos de IA o ciencias de la computación;</text>
-<text x="80" y="782" font-family="Arial,sans-serif" font-size="16" fill="#344054">no mide calidad, matrícula ni aprendizaje estudiantil.</text>
-<text x="80" y="825" font-family="Arial,sans-serif" font-size="14" fill="#667085">Fuente: https://contentful-assets.code.org/90t6bu6vlf76/3hSWkRhdMHIbOT1DYP7d8P/2026_State_of_Digital_Fluency_Report.pdf · Datos estatales compilados por CodeAI; no aplica una muestra individual única</text>
+<text x="82" y="247.0" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#667085">46% de distritos</text>
+<rect x="235.7" y="302.4" width="72.0" height="347.6" rx="12" fill="#2F6BFF"/>
+<text x="271.7" y="288.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#2F6BFF">39% de distritos</text>
+<text x="271.7" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">Sin respuesta</text>
+<text x="271.7" y="711" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">organizada</text>
+<rect x="569.0" y="293.5" width="72.0" height="356.5" rx="12" fill="#16A6A0"/>
+<text x="605.0" y="279.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#16A6A0">40% de distritos</text>
+<text x="605.0" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">Respuesta</text>
+<text x="605.0" y="711" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">inicial</text>
+<rect x="902.3" y="471.7" width="72.0" height="178.3" rx="12" fill="#F26B5E"/>
+<text x="938.3" y="457.7" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F26B5E">20% de distritos</text>
+<text x="938.3" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">Respuesta</text>
+<text x="938.3" y="711" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#1D2939">organizativa</text>
+<text x="80" y="760" font-family="Arial,sans-serif" font-size="16" fill="#344054">Distribución de los niveles de respuesta institucional reportados por líderes distritales;</text>
+<text x="80" y="782" font-family="Arial,sans-serif" font-size="16" fill="#344054">son datos de entrevistas autodeclaradas de California y los porcentajes pueden no sumar</text>
+<text x="80" y="825" font-family="Arial,sans-serif" font-size="14" fill="#667085">Fuente: https://edpolicyinca.org/publications/when-ai-use-outpaces-district-strategy · n=83 entrevistas de distritos con información clasificable, dentro de una muestra de 94 distritos</text>
 </svg>
