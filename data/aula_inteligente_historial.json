@@ -58,5 +58,11 @@
     "title": "Aula Inteligente — Respuesta institucional de distritos californianos ante la IA",
     "source": "https://edpolicyinca.org/publications/when-ai-use-outpaces-district-strategy",
     "chart": "assets/infografias/aula-2026-12-13.svg"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Aula Inteligente — Puntuación de seguridad infantil de KORA por proveedor",
+    "source": "https://korabench.ai/insights",
+    "chart": "assets/infografias/aula-2026-12-15.svg"
   }
 ]
