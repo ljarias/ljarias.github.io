@@ -1,44 +1,60 @@
 ---
 layout: post
-title: "Aula Inteligente — Edades incluidas en los estudios de IA y desarrollo"
-date: 2026-12-16 01:34:44 -0500
+title: "Aula Inteligente — Tamaño de los grupos en el estudio longitudinal de retroalimentación con IA"
+date: 2026-12-16 16:45:36 -0500
 summary: "Noticias diarias sobre inteligencia artificial y educación, con fuentes verificables, contexto pedagógico y una gráfica de datos."
 reading_time: "5–8 min"
 categories: ["aula-inteligente", "ia", "educacion", "diario"]
 chart_image: "/assets/infografias/aula-2026-12-16.svg"
-chart_alt: "Edades incluidas en los estudios de IA y desarrollo. Porcentaje de estudios del mapa de Harvard que incluyen cada grupo de edad; las categorías pueden solaparse, por lo que no forman una distribución exclusiva."
+chart_alt: "Tamaño de los grupos en el estudio longitudinal de retroalimentación con IA. Compara los tamaños de los dos grupos del estudio; no representa resultados de aprendizaje ni permite generalizar por sí solo."
 ---
 
-# Aula Inteligente — La evidencia reciente apunta a una IA más útil para docentes que para sustituir el aprendizaje
+# Aula Inteligente — Google devuelve a las escuelas el control sobre la búsqueda con IA
 
-Entre el 14 y el 16 de diciembre de 2026 aparecieron tres novedades relevantes para la educación. La más sólida es un *working paper* del National Bureau of Economic Research que relaciona la compra de herramientas de IA para docentes con mejoras modestas en resultados de matemáticas y lengua, aunque no demuestra que la tecnología por sí sola cause esos avances. Un mapa de casi 2.000 estudios de Harvard muestra, al mismo tiempo, que la investigación se concentra en universitarios y deja poco estudiadas a las edades escolares. En educación superior, nuevas preocupaciones vinculan el uso intensivo de chatbots con salud mental y reducción de interacciones presenciales. El patrón común es claro: la cuestión ya no es si la IA ha llegado, sino bajo qué condiciones produce aprendizaje verificable.
+La novedad educativa más relevante de las últimas 24–48 horas no es una nueva función de aula, sino un repliegue regulatorio: Google permitirá que escuelas y familias desactiven las funciones generativas integradas en su buscador, después de acordar un pago de 1.000 millones de dólares con la Comisión Federal de Comercio de Estados Unidos. El movimiento reabre una cuestión central para los centros: ¿la IA debe incorporarse por defecto a las herramientas escolares o activarse solo cuando exista una decisión pedagógica explícita? En paralelo, nuevas evidencias sobre formación docente y retroalimentación automatizada muestran que el problema ya no es únicamente acceder a la IA, sino aprender a usarla sin confundir ayuda inmediata con aprendizaje duradero.
 
-## 1. Las herramientas para docentes se asocian con mejores resultados, pero el estudio no es un ensayo aleatorizado
+## 1. Google permitirá desactivar la IA en las búsquedas escolares
 
-Un nuevo estudio del [NBER](https://www.nber.org/papers/w36146) analizó registros de compras de plataformas de IA para docentes, resultados escolares y datos de uso en 4.243 escuelas de 36 estados de Estados Unidos. Sus autores estiman que la adopción de estas herramientas se relacionó con una mejora de hasta **0,066 desviaciones estándar** en matemáticas y lengua inglesa dos años después. En las escuelas intermedias, la estimación alcanzó **0,136 desviaciones estándar**.
+Google acordó pagar 1.000 millones de dólares para resolver cargos de la FTC relacionados con la activación predeterminada de Gemini y otros servicios de IA para menores sin una comunicación clara ni consentimiento parental suficiente. El acuerdo también contempla que administradores escolares y familias puedan usar una versión del buscador sin AI Overviews, AI Mode y otras funciones generativas. La FTC calificó el pago como el mayor acuerdo de este tipo vinculado con la privacidad infantil. ([FTC](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law))
 
-El hallazgo importa porque estudia herramientas orientadas al trabajo docente —por ejemplo, adaptación de materiales, diferenciación y apoyo a grupos pequeños—, no únicamente chatbots entregados directamente al alumnado. Las encuestas a directores y los registros de una plataforma sugieren que la adopción estuvo acompañada por más diferenciación de la enseñanza y más formación profesional. ([nber.org](https://www.nber.org/papers/w36146?utm_source=openai))
+**Por qué importa:** muchas escuelas dependen de Google Search, Chromebooks, Classroom y otros servicios integrados. Hasta ahora, la discusión no era simplemente si utilizar IA, sino si los centros podían conservar el buscador convencional sin aceptar funciones generativas incorporadas.
 
-La limitación principal es causal: se trata de un *working paper*, todavía no de una investigación revisada por pares, y aunque utiliza diferencias en el momento de adopción, las escuelas que compraron las herramientas podían distinguirse de las demás en recursos, liderazgo, formación o capacidad de innovación. Además, el análisis estima el efecto de comprar una plataforma, no el de una función concreta ni el de un uso individual del profesorado. No debe interpretarse como prueba de que cualquier producto de IA elevará las calificaciones.
+**Evidencia:** el anuncio regulatorio y la cobertura de Associated Press describen tanto el acuerdo económico como la futura posibilidad de desactivar las funciones de IA. ([AP](https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27))
 
-## 2. Casi toda la investigación sobre IA y desarrollo estudia a mayores de edad
+**Limitación principal:** el acuerdo no demuestra que las funciones de búsqueda con IA sean perjudiciales en todos los contextos ni resuelve por sí mismo los problemas de exactitud, privacidad o dependencia cognitiva. Además, la implementación técnica y las fechas concretas para cada cuenta escolar todavía deben materializarse.
 
-La iniciativa [Compass Collaborative, de la Harvard Graduate School of Education](https://compass.gse.harvard.edu/explore-the-evidence/), publicó un mapa que reúne **1.965 estudios** seleccionados sobre IA, aprendizaje y desarrollo humano. El análisis indica que cuatro de cada cinco trabajos incluyen participantes de **18 a 25 años**, mientras que solo una fracción estudia a niños menores de 12 años. La plataforma clasifica las investigaciones por edad y por ámbitos como lenguaje, razonamiento, metacognición, motivación, relaciones e identidad. ([compass.gse.harvard.edu](https://compass.gse.harvard.edu/?utm_source=openai))
+## 2. La preparación de futuros docentes avanza, pero con apoyo desigual
 
-La importancia educativa es metodológica: una herramienta que parece beneficiosa en estudiantes universitarios no puede trasladarse automáticamente a primaria. Las necesidades de un niño que todavía desarrolla lectura, autorregulación y habilidades sociales son distintas de las de un adulto que usa IA para redactar, programar o aprender un idioma. El mapa también ofrece una forma práctica de pedir a los proveedores evidencia correspondiente a la edad real de sus usuarios.
+Education Week publicó el 15 de diciembre los resultados de una encuesta del EdWeek Research Center a **268 formadores de docentes** de universidades y centros de preparación profesional. El estudio analiza cómo se prepara a los futuros profesores para usar —o evitar— la IA en sus aulas, qué formación reciben los propios docentes universitarios y qué obstáculos encuentran los programas. ([Education Week](https://www.edweek.org/technology/what-student-teachers-are-learning-about-using-ai-in-the-classroom/2026/12))
 
-Su principal limitación es que el recurso es un mapa de investigaciones, no una síntesis causal de resultados. Que un estudio aparezca incluido no significa que encuentre beneficios ni que tenga diseños comparables. Además, las categorías de edad pueden solaparse y la base refleja la literatura disponible, que cambia rápidamente.
+**Por qué importa:** la actualización de los programas de formación docente es más lenta que la evolución de las herramientas. Un curso centrado en una plataforma concreta puede quedar obsoleto antes de que sus estudiantes lleguen a las prácticas escolares. La formación más útil parece orientarse a competencias transferibles: verificar resultados, diseñar actividades, proteger datos y decidir cuándo no usar IA.
 
-## 3. En los campus, la IA se incorpora mientras crecen las dudas sobre salud mental y relaciones educativas
+**Evidencia:** la encuesta recoge percepciones y prácticas de los formadores, no solo opiniones de estudiantes. Un análisis anterior de la misma investigación señala que cerca de una cuarta parte de los formadores describió una actitud muy o algo negativa entre los futuros docentes hacia el uso de IA para la enseñanza. ([Education Week Research Center](https://www.edweek.org/research-center/reports/ai-and-teacher-preparation-results-of-a-national-survey))
 
-Un reportaje de [Associated Press](https://apnews.com/article/e0bc8b4f3849b02294d5303cf2d61b85) publicado el 16 de diciembre recoge cómo universidades estadounidenses están incorporando IA en sus clases mientras aumentan las preocupaciones por salud mental, dependencia y pérdida de interacción presencial. El artículo menciona el uso de tutores basados en modelos de lenguaje y conecta el debate con investigaciones de Stanford y MIT sobre soledad y chatbots. También describe una caída de la asistencia a algunas horas de consulta en Stanford, según declaraciones institucionales. ([apnews.com](https://apnews.com/article/e0bc8b4f3849b02294d5303cf2d61b85?utm_source=openai))
+**Limitación principal:** se trata de una encuesta autodeclarada a formadores de docentes; no mide directamente si los programas producen mejores decisiones pedagógicas ni si sus egresados logran mejores resultados de aprendizaje.
 
-El asunto importa porque la tutoría automática puede ampliar el acceso a explicaciones inmediatas, pero no sustituye necesariamente la conversación con docentes, compañeros y orientadores. En educación superior, la interacción social forma parte del aprendizaje y del bienestar, no es solo un coste operativo.
+## 3. La retroalimentación generada por IA se asocia con mejoras limitadas en escritura
 
-La limitación es especialmente importante: el reportaje combina testimonios, observaciones institucionales y referencias a estudios distintos. No demuestra que los chatbots hayan causado la reducción de las horas de consulta ni que el uso de IA produzca por sí mismo soledad o deterioro mental. Para tomar decisiones, las universidades necesitan medir simultáneamente aprendizaje, bienestar, participación y uso real.
+Un estudio longitudinal publicado en *Frontiers in Psychology* examinó durante 35 semanas a **69 estudiantes chinos de secundaria que aprendían inglés como lengua extranjera**. Un grupo de 33 estudiantes recibió puntuación automatizada, modelos de redacción y retroalimentación adicional generada por IA; otro grupo de 36 recibió puntuación automatizada y modelos, pero no ese componente adicional. Los autores observaron una mejora más pronunciada en la precisión gramatical global del primer grupo, aunque el efecto fue consistente solo para uno de diez tipos de errores analizados. ([Artículo y PDF](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1892877/pdf))
+
+**Por qué importa:** el resultado sugiere que la IA puede ser útil como capa suplementaria de práctica y revisión, especialmente cuando el estudiante recibe oportunidades repetidas para corregir errores. No equivale, sin embargo, a que un chatbot pueda sustituir la explicación docente o la interacción lingüística.
+
+**Evidencia:** el diseño fue cuasiexperimental y longitudinal, con comparación entre grupos y seguimiento durante un curso académico. El estudio también recogió entrevistas sobre cómo los estudiantes utilizaban la retroalimentación.
+
+**Limitación principal:** la muestra fue pequeña, procedía de una sola escuela y no hubo asignación aleatoria completa. Por tanto, el estudio muestra una asociación compatible con un beneficio, no una prueba causal generalizable a otras edades, lenguas o sistemas educativos.
+
+## 4. La universidad debate si la IA acompaña o desplaza las relaciones educativas
+
+Associated Press informó el 16 de diciembre sobre el uso creciente de chatbots como tutores en campus universitarios y las preocupaciones asociadas con la salud mental y la reducción de las consultas presenciales a docentes. El reportaje recoge experiencias de estudiantes y profesores, además de referencias a investigaciones de MIT y Stanford sobre posibles vínculos entre uso de chatbots, aislamiento y soledad. ([AP](https://apnews.com/article/e0bc8b4f3849b02294d5303cf2d61b85))
+
+**Por qué importa:** una herramienta puede facilitar explicaciones inmediatas y, al mismo tiempo, reducir oportunidades de conversación con profesores y compañeros. La tutoría con IA no debería evaluarse solo por rapidez o satisfacción, sino también por su efecto en la autonomía, la motivación y la participación social.
+
+**Evidencia:** la información combina testimonios, observación periodística y referencias a investigaciones universitarias.
+
+**Limitación principal:** no es un estudio experimental ni una encuesta representativa sobre salud mental. Los testimonios ilustran un fenómeno, pero no permiten atribuir causalidad a los chatbots.
 
 ## Qué significa para el aula
 
-La evidencia reciente favorece una estrategia prudente: priorizar usos de IA que aumenten la capacidad del docente para diferenciar, preparar materiales y ofrecer retroalimentación, en lugar de delegar el razonamiento del estudiante. Antes de comprar una plataforma, conviene exigir resultados independientes, población estudiada, duración de la evaluación, tratamiento de datos y formación incluida.
+La decisión más prudente es pasar de “usar o prohibir IA” a establecer **condiciones de uso**. En primaria y secundaria, los centros deberían exigir controles administrativos claros, consentimiento y alternativas sin IA cuando la herramienta esté integrada por defecto. En clase, conviene separar tres momentos: resolver con apoyo, explicar cómo se llegó a la respuesta y demostrar después el aprendizaje sin asistencia.
 
-También hace falta distinguir entre edades. La escasez de estudios con niños y adolescentes justifica pilotos pequeños, objetivos explícitos y revisión humana frecuente. En cualquier nivel, las tareas deberían conservar momentos de lectura, argumentación, resolución y conversación sin asistencia automática. La métrica central no es cuántas personas usan IA, sino si aprenden más, comprenden mejor y pueden desempeñarse cuando la herramienta no está disponible.
+Para la formación docente, la prioridad no es dominar una marca, sino practicar verificación, diseño de consignas, protección de datos, accesibilidad y evaluación auténtica. Y cuando se use retroalimentación automática, debe quedar claro qué corrige la herramienta, qué interpreta el estudiante y qué sigue necesitando explicación humana.

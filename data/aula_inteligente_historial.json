@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "title": "Aula Inteligente — Tipos de pensamiento solicitados en espacios docentes con IA",
-    "source": "https://www.eschoolnews.com/digital-learning/2026/12/04/confronting-fears-about-ai-in-the-classroom/",
-    "chart": "assets/infografias/aula-2026-12-04.svg"
-  },
-  {
     "date": "2026-12-05",
     "title": "Aula Inteligente — Consultas de estudiantes al chatbot por función cognitiva",
     "source": "https://doi.org/10.1007/s10639-026-14189-5",
@@ -61,8 +55,8 @@
   },
   {
     "date": "2026-12-16",
-    "title": "Aula Inteligente — Edades incluidas en los estudios de IA y desarrollo",
-    "source": "https://compass.gse.harvard.edu/explore-the-evidence/",
+    "title": "Aula Inteligente — Tamaño de los grupos en el estudio longitudinal de retroalimentación con IA",
+    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1892877/pdf",
     "chart": "assets/infografias/aula-2026-12-16.svg"
   }
 ]
