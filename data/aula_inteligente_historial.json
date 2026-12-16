@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "title": "Aula Inteligente — Precisión del tutor de IA en el estudio de Cambridge",
-    "source": "https://www.cambridge.org/news-and-insights/AI-mathematics-tutors-weaker-than-human-counterparts",
-    "chart": "assets/infografias/aula-2026-12-03.svg"
-  },
-  {
     "date": "2026-12-04",
     "title": "Aula Inteligente — Tipos de pensamiento solicitados en espacios docentes con IA",
     "source": "https://www.eschoolnews.com/digital-learning/2026/12/04/confronting-fears-about-ai-in-the-classroom/",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Puntuación de seguridad infantil de KORA por proveedor",
     "source": "https://korabench.ai/insights",
     "chart": "assets/infografias/aula-2026-12-15.svg"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Aula Inteligente — Edades incluidas en los estudios de IA y desarrollo",
+    "source": "https://compass.gse.harvard.edu/explore-the-evidence/",
+    "chart": "assets/infografias/aula-2026-12-16.svg"
   }
 ]
