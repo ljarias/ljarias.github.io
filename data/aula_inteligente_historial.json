@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "title": "Aula Inteligente — Consultas de estudiantes al chatbot por función cognitiva",
-    "source": "https://doi.org/10.1007/s10639-026-14189-5",
-    "chart": "assets/infografias/aula-2026-12-05.svg"
-  },
-  {
     "date": "2026-12-06",
     "title": "Aula Inteligente — Metaanálisis positivos auditados sobre IA educativa",
     "source": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Efecto estimado de adoptar IA para docentes tras dos años",
     "source": "https://bfi.uchicago.edu/wp-content/uploads/2026/12/BFI_WP_2026-159-1.pdf",
     "chart": "assets/infografias/aula-2026-12-17.svg"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Aula Inteligente — Funciones que Google permitirá controlar en Search escolar",
+    "source": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "chart": "assets/infografias/aula-2026-12-18.svg"
   }
 ]
