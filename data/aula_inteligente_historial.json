@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "title": "Aula Inteligente — Metaanálisis positivos auditados sobre IA educativa",
-    "source": "https://hechingerreport.org/proof-points-ai-education-meta-analysis/",
-    "chart": "assets/infografias/aula-2026-12-06.svg"
-  },
-  {
     "date": "2026-12-07",
     "title": "Aula Inteligente — Alcance inicial del currículo AI User de Carnegie Mellon",
     "source": "https://www.cmu.edu/teel/projects/ai-user.html",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Funciones que Google permitirá controlar en Search escolar",
     "source": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
     "chart": "assets/infografias/aula-2026-12-18.svg"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Aula Inteligente — Tipos de evidencia reciente sobre IA educativa",
+    "source": "https://edtechdev.github.io/aied/news/2026-12-19/",
+    "chart": "assets/infografias/aula-2026-12-19.svg"
   }
 ]
