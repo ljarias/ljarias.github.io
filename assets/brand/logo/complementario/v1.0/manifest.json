@@ -1,0 +1,42 @@
+{
+  "schema": "adl-monograma/1.0",
+  "date": "2026-12-01",
+  "version": "1.0",
+  "status": "concepto_aprobado_vector_candidato",
+  "source_sha256": "5791be6b234acd9de77233ca4ff31237edf7e9c2c8aa0e95838848e7d7de50f9",
+  "kit_sha256": "76ce1546f0c5627c7b89de670098fda5b190d68c64f0015c8b963ff9d2aba502",
+  "canonical": "ADL_monograma-color_v1.0.svg",
+  "reference_mask_iou": 0.970553,
+  "files": [
+    {
+      "name": "ADL_monograma-color_v1.0.png",
+      "bytes": 73970,
+      "sha256": "0a28c13aac4594eef0c1cba71fb4623ed9f32eaabda9c0aa3288da9b0326b5b8"
+    },
+    {
+      "name": "ADL_monograma-color_v1.0.svg",
+      "bytes": 2364,
+      "sha256": "07fad167f910acc7a6e94f798cfef8a0dc7bfdf0523e5f63172821bcf20982e1"
+    },
+    {
+      "name": "ADL_monograma-una-tinta-azul_v1.0.png",
+      "bytes": 36647,
+      "sha256": "ad43134c2eee12203926912a2ddb4edda06acb6ee50aeffb48aa02b78ede065b"
+    },
+    {
+      "name": "ADL_monograma-una-tinta-azul_v1.0.svg",
+      "bytes": 1135,
+      "sha256": "47e27b659d46cb89f423c1c629767be972b1300b7244f69f7f9d4a1ef27ac3bf"
+    },
+    {
+      "name": "ADL_monograma-una-tinta-blanco_v1.0.png",
+      "bytes": 31307,
+      "sha256": "c64f5e2d42014caaff45911ef212b0020d5378d5c517e7c167c0827e582594c6"
+    },
+    {
+      "name": "ADL_monograma-una-tinta-blanco_v1.0.svg",
+      "bytes": 1135,
+      "sha256": "38f66e0d043ee6fd3ea5dbb93ae6789441f5b0a8ca9b00446a5d5688a02e3829"
+    }
+  ]
+}

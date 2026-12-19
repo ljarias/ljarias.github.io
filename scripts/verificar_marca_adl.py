@@ -60,6 +60,70 @@ for record in manifest.get("files", []):
         verify(tags.count("path") == 25 and tags.count("linearGradient") == 13,
                "El maestro no conserva los 25 trazados y 13 degradados")
 
+COMPLEMENTARY = ROOT / "assets/brand/logo/complementario/v1.0"
+VARIANTS = {"color": None, "una-tinta-azul": "#102A43", "una-tinta-blanco": "#FFFFFF"}
+expected_files = {
+    f"ADL_monograma-{variant}_v1.0.{suffix}"
+    for variant in VARIANTS for suffix in ("svg", "png")
+}
+monogram = json.loads((COMPLEMENTARY / "manifest.json").read_text(encoding="utf-8"))
+records = {item["name"]: item for item in monogram["files"]}
+verify(monogram["canonical"] == "ADL_monograma-color_v1.0.svg", "Maestro complementario incorrecto")
+verify(set(records) == expected_files and len(monogram["files"]) == 6, "Inventario complementario inesperado")
+verify({p.name for p in COMPLEMENTARY.iterdir()} == expected_files | {"manifest.json"},
+       "La carpeta complementaria debe contener solo los seis activos y su manifiesto")
+
+geometry = []
+svg_ns = "{http://www.w3.org/2000/svg}"
+for name in sorted(expected_files & records.keys()):
+    path = COMPLEMENTARY / name
+    verify(path.is_file(), f"Falta activo complementario: {name}")
+    if not path.is_file():
+        continue
+    data = path.read_bytes()
+    record = records[name]
+    verify(len(data) == record["bytes"] and hashlib.sha256(data).hexdigest() == record["sha256"],
+           f"El activo complementario difiere del kit: {name}")
+    if path.suffix == ".png":
+        verify(data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR",
+               f"Firma PNG inválida: {name}")
+        verify(int.from_bytes(data[16:20], "big") == 1554 and
+               int.from_bytes(data[20:24], "big") == 618 and data[24:26] == b"\x08\x06",
+               f"El PNG no conserva resolución y canal alfa: {name}")
+        continue
+
+    if re.search(br"<!\s*(?:DOCTYPE|ENTITY)", data, re.I):
+        errors.append(f"SVG complementario con declaración no permitida: {name}")
+        continue
+    try:
+        root = ET.fromstring(data)
+    except ET.ParseError as exc:
+        errors.append(f"SVG complementario inválido: {name} ({exc})")
+        continue
+    verify(root.tag == svg_ns + "svg" and root.get("viewBox") == "12 18 518 206",
+           f"Proporción o raíz SVG incorrecta: {name}")
+    verify(bool(root.findtext(svg_ns + "title") and root.findtext(svg_ns + "desc")),
+           f"Falta título o descripción SVG: {name}")
+    allowed = {"svg", "title", "desc", "defs", "linearGradient", "stop", "g", "path", "rect"}
+    for node in root.iter():
+        verify(node.tag.startswith(svg_ns) and node.tag.removeprefix(svg_ns) in allowed,
+               f"Elemento SVG no permitido: {name} ({node.tag})")
+        for key, value in node.attrib.items():
+            verify(not key.lower().startswith("on") and not key.endswith("href") and
+                   ("url(" not in value or bool(re.fullmatch(r"url\(#[\w.-]+\)", value))),
+                   f"Referencia o evento SVG no permitido: {name} ({key})")
+    shapes = [node for node in root.iter() if node.tag in {svg_ns + "path", svg_ns + "rect"}]
+    verify(len(shapes) == 6 and sum(node.tag == svg_ns + "path" for node in shapes) == 3,
+           f"El monograma debe conservar tres letras y tres barras: {name}")
+    variant = name.removeprefix("ADL_monograma-").removesuffix("_v1.0.svg")
+    color = VARIANTS[variant]
+    if color:
+        verify(all(node.get("fill") == color for node in shapes), f"Tinta incorrecta: {name}")
+    geometry.append([(node.tag, {k: v for k, v in node.attrib.items() if k != "fill"}) for node in shapes])
+
+verify(len(geometry) == 3 and geometry[0] == geometry[1] == geometry[2],
+       "Las tres variantes SVG deben conservar la misma geometría")
+
 for page in PAGES:
     p = ROOT / page
     verify(p.is_file(), f"Falta página: {page}")
@@ -87,3 +151,4 @@ if errors:
         print(f" - {error}", file=sys.stderr)
     sys.exit(1)
 print(f"OK: {len(manifest['files'])} SVG oficiales íntegros y {len(PAGES)} páginas migradas; repositorios privados no enlazados.")
+print("OK: 6 activos complementarios íntegros; 3 SVG con geometría común y 3 PNG RGBA.")
