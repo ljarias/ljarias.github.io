@@ -520,5 +520,49 @@
       "https://www.fidelity.com/news/article/default/202612102052RTRSNEWSCOMBINED_L4N47M02Y_1?utm_source=openai"
     ],
     "model": "gpt-5.6-luna"
+  },
+  {
+    "date": "2026-12-20",
+    "edition_type": "weekly",
+    "period_start": "2026-12-14",
+    "period_end": "2026-12-20",
+    "post": "_posts/2026-12-20-ia-al-dia.md",
+    "titles": [
+      "Cuatro estados de EE. UU. demandan a empresas de IA para frenar modelos de alto riesgo",
+      "La FTC exige a Google pagar 1.000 millones de dólares por el uso predeterminado de Gemini con menores",
+      "Naciones Unidas identifica diez riesgos prioritarios de la IA para niños y adolescentes",
+      "OpenAI presenta Skydive, un agente que controla la computadora mediante voz o texto",
+      "Los líderes del G20 coinciden en la necesidad de establecer límites para la IA",
+      "Google afirma que Gemini Titanium encontró más de cien vulnerabilidades de día cero",
+      "Anthropic publica un catálogo de hipótesis biológicas generadas con apoyo de Claude",
+      "Un investigador usa GPT-6.3 Astra para proponer un ataque teórico contra la criptografía de curva elíptica"
+    ],
+    "urls": [
+      "https://ai.info/daily/2026-12-18",
+      "https://apnews.com/article/16f0bec01ed72b81d1e79657cd195fb4",
+      "https://apnews.com/article/16f0bec01ed72b81d1e79657cd195fb4?utm_source=openai",
+      "https://apple.news/A9vQJhZNJTTSO3UxyvFaUjA",
+      "https://apple.news/A9vQJhZNJTTSO3UxyvFaUjA?utm_source=openai",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=openai",
+      "https://conjectures.claude.com/grant-terms",
+      "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf",
+      "https://openai.com/index/meet-skydive/",
+      "https://openai.com/index/meet-skydive/?_bhlid=14d9e229d27ecd5ac658ed72bdd9342501bb46b1&utm_source=openai",
+      "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang",
+      "https://www.anthropic.com/conjectures",
+      "https://www.anthropic.com/conjectures?from=bd_signal&utm_source=openai",
+      "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+      "https://www.axios.com/newsletters/axios-am-9d5b63e3-ef22-4a15-ae2c-0cc046d597d4",
+      "https://www.democracynow.org/2026/12/17/headlines",
+      "https://www.democracynow.org/2026/12/17/headlines?utm_source=openai",
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law?utm_source=openai",
+      "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+      "https://www.un.org/uk/unis-nairobi/mounting-evidence-shows-ai-harming-childrens-rights-and-safety-independent-scientific",
+      "https://www.un.org/uk/unis-nairobi/mounting-evidence-shows-ai-harming-childrens-rights-and-safety-independent-scientific?utm_source=openai"
+    ],
+    "model": "gpt-5.6-luna"
   }
 ]
