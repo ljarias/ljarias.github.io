@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "title": "Aula Inteligente — Días de publicación de las novedades educativas destacadas",
-    "source": "https://doi.org/10.1016/j.compedu.2026.105817",
-    "chart": "assets/infografias/aula-2026-12-11.svg"
-  },
-  {
     "date": "2026-12-12",
     "title": "Aula Inteligente — Resultados internos comunicados por Alpha School",
     "source": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Qué tipo de evidencia ética midieron los estudios de formación docente",
     "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2042427/full",
     "chart": "assets/infografias/aula-2026-12-22.svg"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Aula Inteligente — Instituciones del AI in Education Observatory",
+    "source": "https://www.elon.edu/u/news/2026/12/03/google-and-four-leading-business-schools-launch-the-ai-in-education-observatory-to-rethink-learning-in-the-age-of-ai/",
+    "chart": "assets/infografias/aula-2026-12-23.svg"
   }
 ]
