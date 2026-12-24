@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "title": "Aula Inteligente — Resultados internos comunicados por Alpha School",
-    "source": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
-    "chart": "assets/infografias/aula-2026-12-12.svg"
-  },
-  {
     "date": "2026-12-13",
     "title": "Aula Inteligente — Respuesta institucional de distritos californianos ante la IA",
     "source": "https://edpolicyinca.org/publications/when-ai-use-outpaces-district-strategy",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Instituciones del AI in Education Observatory",
     "source": "https://www.elon.edu/u/news/2026/12/03/google-and-four-leading-business-schools-launch-the-ai-in-education-observatory-to-rethink-learning-in-the-age-of-ai/",
     "chart": "assets/infografias/aula-2026-12-23.svg"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Aula Inteligente — Categorías de uso de IA previstas por KAIST",
+    "source": "https://www.kaist.ac.kr/newsen/html/news/?GotoPage=1&list_e_date=&list_s_date=&skey=category&sval=etc",
+    "chart": "assets/infografias/aula-2026-12-24.svg"
   }
 ]
