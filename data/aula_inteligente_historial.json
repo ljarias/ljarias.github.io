@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "title": "Aula Inteligente — Respuesta institucional de distritos californianos ante la IA",
-    "source": "https://edpolicyinca.org/publications/when-ai-use-outpaces-district-strategy",
-    "chart": "assets/infografias/aula-2026-12-13.svg"
-  },
-  {
     "date": "2026-12-15",
     "title": "Aula Inteligente — Puntuación de seguridad infantil de KORA por proveedor",
     "source": "https://korabench.ai/insights",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Categorías de uso de IA previstas por KAIST",
     "source": "https://www.kaist.ac.kr/newsen/html/news/?GotoPage=1&list_e_date=&list_s_date=&skey=category&sval=etc",
     "chart": "assets/infografias/aula-2026-12-24.svg"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Aula Inteligente — Uso declarado de IA entre docentes de K-12",
+    "source": "https://www.paloaltoonline.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/",
+    "chart": "assets/infografias/aula-2026-12-25.svg"
   }
 ]
