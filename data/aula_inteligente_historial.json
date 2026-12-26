@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "title": "Aula Inteligente — Puntuación de seguridad infantil de KORA por proveedor",
-    "source": "https://korabench.ai/insights",
-    "chart": "assets/infografias/aula-2026-12-15.svg"
-  },
-  {
     "date": "2026-12-16",
     "title": "Aula Inteligente — Tamaño de los grupos en el estudio longitudinal de retroalimentación con IA",
     "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1892877/pdf",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Uso declarado de IA entre docentes de K-12",
     "source": "https://www.paloaltoonline.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/",
     "chart": "assets/infografias/aula-2026-12-25.svg"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Aula Inteligente — Brecha entre desempeño asistido y prueba independiente con Guided Learning",
+    "source": "https://arxiv.org/abs/2612.22620",
+    "chart": "assets/infografias/aula-2026-12-26.svg"
   }
 ]
