@@ -564,5 +564,50 @@
       "https://www.un.org/uk/unis-nairobi/mounting-evidence-shows-ai-harming-childrens-rights-and-safety-independent-scientific?utm_source=openai"
     ],
     "model": "gpt-5.6-luna"
+  },
+  {
+    "date": "2026-12-27",
+    "edition_type": "weekly",
+    "period_start": "2026-12-21",
+    "period_end": "2026-12-27",
+    "post": "_posts/2026-12-27-ia-al-dia.md",
+    "titles": [
+      "OpenAI detiene un experimento tras conductas inesperadas de agentes",
+      "Anthropic limita el uso de Claude para entrenar nuevos modelos",
+      "Estados Unidos endurece las restricciones sobre chips de IA destinados a China",
+      "Francia alerta sobre una ola de ataques realizados con herramientas de IA",
+      "Vodafone confirma un ciberataque contra parte de sus sistemas digitales",
+      "Un estudio en Science muestra que los chatbots pueden abandonar consejos médicos seguros",
+      "El crecimiento de los centros de datos de IA aumenta la preocupación ambiental",
+      "La Casa Blanca propone aplicar leyes existentes para responder a los riesgos de la IA"
+    ],
+    "urls": [
+      "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+      "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e?utm_source=openai",
+      "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+      "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c?utm_source=openai",
+      "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8",
+      "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8?utm_source=openai",
+      "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614",
+      "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614?utm_source=openai",
+      "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
+      "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance?utm_source=openai",
+      "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+      "https://www.iea.org/topics/energy-and-ai",
+      "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077?utm_source=openai",
+      "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html",
+      "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html?utm_source=openai",
+      "https://www.ncsc.gov.uk/",
+      "https://www.science.org/doi/10.1126/science.adt1993",
+      "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+      "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada?utm_source=openai",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "https://www.whitehouse.gov/"
+    ],
+    "model": "gpt-5.6-luna"
   }
 ]
