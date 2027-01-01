@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "title": "Aula Inteligente — Resultado posterior en una prueba según uso de IA",
-    "source": "https://www.aieducator.tools/ai-in-education-news",
-    "chart": "assets/infografias/aula-2026-12-21.svg"
-  },
-  {
     "date": "2026-12-22",
     "title": "Aula Inteligente — Qué tipo de evidencia ética midieron los estudios de formación docente",
     "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2042427/full",
@@ -64,5 +58,11 @@
     "title": "Aula Inteligente — Componentes exigidos por la política de IA de SUNY",
     "source": "https://www.suny.edu/about/leadership/board-of-trustees/meetings/webcastdocs/Reso_Responsible_AI_Leadership.pdf",
     "chart": "assets/infografias/aula-2026-12-31.svg"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Aula Inteligente — Uso institucional de IA frente a estrategia formal",
+    "source": "https://www.unesco.org/en/articles/are-universities-ready-age-artificial-intelligence-regional-dialogue-artificial-intelligence-higher",
+    "chart": "assets/infografias/aula-2027-01-01.svg"
   }
 ]
